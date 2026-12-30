@@ -214,6 +214,10 @@
   <h3>专著</h3>
   <ul class="item-list">
     <li>
+      <a href="./from-rbc-to-hank/zh/index.html">从 RBC 到 HANK：用搭积木的方法学习动态随机一般均衡模型</a>（<a href="./from-rbc-to-hank/en/index.html">English</a>）
+      <p class="item-note">简介：从实际经济周期模型出发，每章加一块积木，直到两资产的异质性家庭模型。网页版可切换中英文，书中的 Dynare 代码能在浏览器里直接运行。英文版 PDF 见 <a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7880598">SSRN</a>，代码与数据见 <a href="https://github.com/wenddymacro/from_rbc_to_hank">GitHub</a>。</p>
+    </li>
+    <li>
       <a href="https://books.google.com/books/about/%E6%8E%A8%E5%8A%A8%E7%BB%BF%E8%89%B2%E5%8F%91%E5%B1%95_%E4%B8%AD%E5%9B%BD%E7%8E%AF%E5%A2%83%E5%AE%8F%E8%A7%82%E7%BB%8F.html?id=v5b-EAAAQBAJ">推动绿色发展：中国环境宏观经济学</a>
       <p class="item-note">简介：围绕中国绿色转型与宏观政策协同，系统讨论环境约束下的增长机制与政策框架。</p>
     </li>
@@ -240,6 +244,10 @@
   <h2>Book</h2>
   <h3>Monographs</h3>
   <ul class="item-list">
+    <li>
+      <a href="./from-rbc-to-hank/en/index.html">From RBC to HANK: Building Dynamic Stochastic General Equilibrium Models Block by Block</a> (<a href="./from-rbc-to-hank/zh/index.html">中文</a>)
+      <p class="item-note">Summary: Starts from the real business cycle model and adds one block per chapter, ending with a heterogeneous-household model with two assets. The web edition comes in English and Chinese, and its Dynare code runs in the browser. The English PDF is on <a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7880598">SSRN</a>; code and data are on <a href="https://github.com/wenddymacro/from_rbc_to_hank">GitHub</a>.</p>
+    </li>
     <li>
       <a href="https://books.google.com/books/about/%E6%8E%A8%E5%8A%A8%E7%BB%BF%E8%89%B2%E5%8F%91%E5%B1%95_%E4%B8%AD%E5%9B%BD%E7%8E%AF%E5%A2%83%E5%AE%8F%E8%A7%82%E7%BB%8F.html?id=v5b-EAAAQBAJ">Promoting Green Development: China's Environmental Macroeconomics</a>
       <p class="item-note">Summary: This book discusses China's green transition and macro policy coordination under environmental constraints.</p>

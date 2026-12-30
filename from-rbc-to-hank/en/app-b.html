@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Appendix B Running the Code · From RBC to HANK</title>
+<meta name="description" content="B.1 Preparation# The code runs in Dynare, so begin by installing Dynare 7 or later (Dynare Team 2026) from www.dynare.org, and MATLAB or GNU Octave. T">
+<meta name="author" content="Wenli Xu">
+<link rel="alternate" hreflang="zh" href="../zh/app-b.html">
+<link rel="stylesheet" href="../assets/math/katex.min.css">
+<link rel="stylesheet" href="../assets/book.css">
+<script>try{const t=localStorage.getItem("book-theme");if(t)document.documentElement.dataset.theme=t}catch{}</script>
+<script src="../assets/book.js" defer></script><script src="../assets/lab.js" defer></script>
+</head>
+<body class="part0">
+<a class="skip" href="#main">Skip to content</a>
+<header class="bar"><button type="button" class="menu" data-act="menu" aria-expanded="false" aria-label="Contents"><svg viewBox="0 0 18 18"><path d="M2 4h14M2 9h14M2 14h14"/></svg></button>
+<a class="brand" href="index.html"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="17" width="20" height="5" fill="var(--p1)"/><rect x="2" y="11" width="20" height="5" fill="var(--p2)"/><rect x="2" y="2" width="9.5" height="8" fill="var(--p3)"/><rect x="12.5" y="2" width="9.5" height="8" fill="var(--p4)"/></svg><span>From RBC to HANK</span></a>
+<nav aria-label="Tools"><a class="labword" href="lab.html">Code laboratory</a><button type="button" data-act="search" aria-label="Search"><svg viewBox="0 0 18 18"><circle cx="7.5" cy="7.5" r="5"/><path d="M11.5 11.5 16 16"/></svg><span>Search</span></button><span class="langs" aria-label="Language"><a href="../zh/app-b.html" hreflang="zh" lang="zh-CN" data-act="lang" title="中文">中</a><span aria-current="true" lang="en">EN</span></span><button type="button" data-act="theme"><svg viewBox="0 0 18 18"><circle cx="9" cy="9" r="6.5"/><path d="M9 2.5v13A6.5 6.5 0 0 0 9 2.5" fill="currentColor"/></svg></button></nav></header>
+<div class="shell"><nav class="side" aria-label="Contents"><ol><li class="part0"><a href="preface.html"><span>Preface</span></a></li><li class="group part1">Goods, Capital and Labour</li><li class="part1"><a href="ch01.html"><span>1</span><span>The Real Business Cycle Model</span></a></li><li class="part1"><a href="ch02.html"><span>2</span><span>Real Frictions: Habits, Adjustment Costs and Utilisation</span></a></li><li class="group part2">Nominal Rigidities and Monetary Policy</li><li class="part2"><a href="ch03.html"><span>3</span><span>Sticky Prices and Monetary Policy</span></a></li><li class="part2"><a href="ch04.html"><span>4</span><span>Sticky Wages: A Complete Medium-Scale Model</span></a></li><li class="group part3">Government, Banks, the World and the Climate</li><li class="part3"><a href="ch05.html"><span>5</span><span>Fiscal Policy: Taxes and Public Debt</span></a></li><li class="part3"><a href="ch06.html"><span>6</span><span>Banks and Financial Frictions</span></a></li><li class="part3"><a href="ch07.html"><span>7</span><span>The Open Economy: Two Countries and Tariffs</span></a></li><li class="part3"><a href="ch08.html"><span>8</span><span>Climate and Carbon Pricing</span></a></li><li class="group part4">Heterogeneous Households</li><li class="part4"><a href="ch09.html"><span>9</span><span>Hand-to-Mouth Households: The Two-Agent Model</span></a></li><li class="part4"><a href="ch10.html"><span>10</span><span>Income Risk: A Tractable HANK Model</span></a></li><li class="part4"><a href="ch11.html"><span>11</span><span>A Wealth Distribution: The One-Asset HANK Model</span></a></li><li class="part4"><a href="ch12.html"><span>12</span><span>Two Assets: The Full HANK Model</span></a></li><li class="group part0">Appendices</li><li class="part0"><a href="app-a.html"><span>A</span><span>Solution Methods</span></a></li><li class="part0"><a href="app-b.html" aria-current=page><span>B</span><span>Running the Code</span></a><ol class="sections"><li><a href="#sb-1"><span>B.1</span><span>Preparation</span></a></li><li><a href="#sb-2"><span>B.2</span><span>Variants</span></a></li><li><a href="#sb-3"><span>B.3</span><span>Reproducing the Whole Book</span></a></li><li><a href="#sb-4"><span>B.4</span><span>Common Problems</span></a></li><li><a href="#sb-5"><span>B.5</span><span>Steady State of the Two-Asset Model</span></a></li><li><a href="#further"><span>Further Reading</span></a></li></ol></li><li class="part0"><a href="app-c.html"><span>C</span><span>Alternative Price and Wage Setting</span></a></li><li class="part0"><a href="app-d.html"><span>D</span><span>Alternative Households and Firms</span></a></li><li class="part0"><a href="app-e.html"><span>E</span><span>Growth and Alternative Open Economies</span></a></li><li class="part0"><a href="app-f.html"><span>F</span><span>Alternative Policies</span></a></li><li class="part0"><a href="app-g.html"><span>G</span><span>Notation and Calibration</span></a></li><li class="part0"><a href="app-h.html"><span>H</span><span>Reproducing the Models in MacroForge</span></a></li><li class="group part0">More</li><li><a href="lab.html"><span>Code laboratory</span></a></li><li><a href="refs.html"><span>References</span></a></li></ol></nav>
+<main id="main">
+<article>
+<header class="opener" id="top"><div><p><b>Appendix B</b></p><h1>Running the Code</h1></div><a class="map" href="index.html" aria-label="Back to the tower of blocks"><svg viewBox="0 0 106 80" aria-hidden="true"><rect x="0" y="70" width="78.6" height="8.6"/><rect x="0" y="60" width="78.6" height="8.6"/><rect x="0" y="50" width="78.6" height="8.6"/><rect x="0" y="40" width="78.6" height="8.6"/><rect x="0" y="0" width="8.6" height="38.6"/><rect x="10" y="0" width="8.6" height="38.6"/><rect x="20" y="0" width="8.6" height="38.6"/><rect x="30" y="0" width="8.6" height="38.6"/><rect x="40" y="30" width="38.6" height="8.6"/><rect x="40" y="20" width="38.6" height="8.6"/><rect x="40" y="10" width="38.6" height="8.6"/><rect x="40" y="0" width="38.6" height="8.6"/><rect x="86" y="70" width="8.6" height="8.6"/><rect class=on x="96" y="70" width="8.6" height="8.6"/><rect x="86" y="60" width="8.6" height="8.6"/><rect x="96" y="60" width="8.6" height="8.6"/><rect x="86" y="50" width="8.6" height="8.6"/><rect x="96" y="50" width="8.6" height="8.6"/><rect x="86" y="40" width="8.6" height="8.6"/><rect x="96" y="40" width="8.6" height="8.6"/></svg></a></header>
+<h2 id="sb-1"><span class="num">B.1</span> Preparation<a class="here" href="#sb-1" aria-label="Link to this section">#</a></h2>
+<p>The code runs in Dynare, so begin by installing Dynare 7 or later (<a class="cite" href="#ref-dynare7">Dynare Team 2026</a>) from <code>www.dynare.org</code>, and MATLAB or GNU Octave. The code of Chapters 1 to 10 and of Appendices <a class="ref chapter" href="app-c.html">C</a> to <a class="ref chapter" href="app-f.html">F</a> uses basic features only; Chapters 11 and 12 require Dynare 7.</p>
+<p>Then download the book’s public repository, <a class="url" href="https://github.com/wenddymacro/from_rbc_to_hank" rel="noopener">https://github.com/wenddymacro/from_rbc_to_hank</a>: press “Code” on that page and choose “Download ZIP”, or use <code>git clone</code>. Everything needed to reproduce the results is in its folder <code>replication</code>. The models are in <code>dynare/en</code>, with English comments, and in <code>dynare/zh</code>, with Chinese ones; the code is the same. Keep the files of a folder together, because the case files and the replacement files of the appendices call the main file of each chapter. The header of every file states its purpose, how to run it, its options and the other files it needs.</p>
+<p>Start MATLAB or Octave, add Dynare’s <code>matlab</code> folder to the path, change to <code>dynare/en</code>, and run the commands below. If several versions of Dynare are installed, first run <code>restoredefaultpath</code> to clear the path and then add Dynare 7; otherwise an older version loaded by the startup file may be used by mistake. The command <code>dynare_version</code> displays the version in use.</p>
+<div class="snippet"><pre><code>addpath('/path/to/dynare/matlab')
+dynare ch01_rbc</code></pre></div>
+<p>Impulse responses are stored in <code>oo_.irfs</code>; <code>oo_.irfs.y_ea</code>, for instance, is the response of output to the productivity shock. Comments at the top of each file match variable names with the symbols in the text. The steady state is in <code>oo_.steady_state</code> and theoretical variances in <code>oo_.var</code>. The case files store their results in the structure <code>keep</code>.</p>
+<p>The first ten chapters and the models in the appendices run in a few seconds each. Chapter 11 takes about a minute and Chapter 12 two to three minutes, most of it for the dynamics.</p>
+<h2 id="sb-2"><span class="num">B.2</span> Variants<a class="here" href="#sb-2" aria-label="Link to this section">#</a></h2>
+<p>Some of the cases and of the alternatives in the appendices have several variants, selected with a macro variable. Add the option to the command, for example</p>
+<div class="snippet"><pre><code>dynare ch04_spain -DPEG=0 -DTHW=0.5</code></pre></div>
+<div class="scroll"><table><thead><tr><th>File</th><th>Option</th><th>Meaning</th></tr></thead><tbody><tr><td><a class="file" href="lab.html#ch01_japan"><code>ch01_japan</code></a></td><td><code>-DHOURS=1</code></td><td>adds the cut in statutory hours</td></tr><tr><td><a class="file" href="lab.html#ch03_fed"><code>ch03_fed</code></a></td><td><code>-DWAGES=1</code></td><td>uses the model of Chapter 4 with sticky wages</td></tr><tr><td><a class="file" href="lab.html#ch04_spain"><code>ch04_spain</code></a></td><td><code>-DPEG=8</code>, <code>-DPEG=0</code></td><td>quarters of a fixed interest rate; 0 follows the rule</td></tr><tr><td></td><td><code>-DTHW=0.75</code>, <code>-DTHW=0.5</code></td><td>probability of no wage change</td></tr><tr><td><a class="file" href="lab.html#ch05_vat"><code>ch05_vat</code></a></td><td><code>-DLAST=4</code></td><td>the tax cut lasts four quarters</td></tr><tr><td></td><td><code>-DFIRST=5</code></td><td>announced a year in advance</td></tr><tr><td><a class="file" href="lab.html#ch06_crisis"><code>ch06_crisis</code></a></td><td><code>-DPOLICY=10</code></td><td>response of central bank credit to the spread</td></tr><tr><td><a class="file" href="lab.html#ch07_tariff"><code>ch07_tariff</code></a></td><td><code>-DRETALIATE=0</code></td><td>the other country does not retaliate</td></tr><tr><td><a class="file" href="lab.html#ch08_ets"><code>ch08_ets</code></a></td><td><code>-DTARGET=200 -DYEARS=10</code></td><td>target price (yuan per ton) and years to reach it</td></tr><tr><td><a class="file" href="lab.html#ch09_tank"><code>ch09_tank</code></a></td><td><code>-DLH=0.001</code></td><td>share of the hand-to-mouth; near zero it is a representative household</td></tr><tr><td><a class="file" href="lab.html#ch10_thank"><code>ch10_thank</code></a></td><td><code>-DCYC=5</code>, <code>-DCYC=-5</code></td><td>cyclicality of risk <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>ζ</mi><mi>h</mi></msub></mrow><annotation encoding="application/x-tex">\zeta_h</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.8889em;vertical-align:-0.1944em;"></span><span class="mord"><span class="mord mathnormal" style="margin-right:0.0738em;">ζ</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3361em;"><span style="top:-2.55em;margin-left:-0.0738em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight">h</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span></span></span></span></td></tr><tr class="rule"><td><a class="file" href="lab.html#alt_largeshock"><code>alt_largeshock</code></a></td><td><code>-DROTEMBERG=0</code></td><td>Calvo contracts; the default is adjustment costs</td></tr><tr><td></td><td><code>-DSIZE=0.02</code></td><td>size and sign of the shock; positive is a rate rise, the default a cut</td></tr><tr><td><a class="file" href="lab.html#alt_gap"><code>alt_gap</code></a></td><td><code>-DGAPRULE=0</code></td><td>the rate responds to the level of output</td></tr><tr><td><a class="file" href="lab.html#alt_habits"><code>alt_habits</code></a></td><td><code>-DFIXED=1</code></td><td>steady-state consumption as a fixed reference</td></tr><tr><td><a class="file" href="lab.html#alt_publicgood"><code>alt_publicgood</code></a></td><td><code>-DTHG=-0.3</code></td><td>public services and consumption are complements</td></tr><tr><td><a class="file" href="lab.html#alt_utilisation"><code>alt_utilisation</code></a></td><td><code>-DWDEP=0.5</code></td><td>share of depreciation in marginal cost</td></tr><tr><td><a class="file" href="lab.html#alt_materials"><code>alt_materials</code></a></td><td><code>-DFIX=0</code>, <code>-DMAT=0</code></td><td>no fixed cost; no intermediate inputs</td></tr><tr><td><a class="file" href="lab.html#alt_money"><code>alt_money</code></a></td><td><code>-DMOTIVE=2</code>, <code>-DQUANTITY=1</code></td><td>money saves transaction costs; money-growth rule</td></tr><tr><td><a class="file" href="lab.html#alt_world"><code>alt_world</code></a></td><td><code>-DINVOICE=1</code>, <code>-DINVOICE=2</code></td><td>prices in the exporter’s or importer’s currency; the default is the reference currency</td></tr><tr><td><a class="file" href="lab.html#alt_cbam"><code>alt_cbam</code></a></td><td><code>-DCBAM=0</code>, <code>-DCBAM=2</code></td><td>no border adjustment; both countries charge or refund</td></tr><tr><td><a class="file" href="lab.html#alt_macropru"><code>alt_macropru</code></a></td><td><code>-DKMP=0</code></td><td>response of the levy; 0 gives Chapter 6</td></tr><tr><td><a class="file" href="lab.html#alt_carbon"><code>alt_carbon</code></a></td><td><code>-DTOOL=2</code></td><td>intensity target; the default is a cap</td></tr></tbody></table></div>
+<h2 id="sb-3"><span class="num">B.3</span> Reproducing the Whole Book<a class="here" href="#sb-3" aria-label="Link to this section">#</a></h2>
+<p>The folder <code>replication</code> of the public repository recomputes every result in this book. It does not depend on any other folder and contains the following.</p>
+<div class="scroll"><table><tbody><tr><td><code>README.md</code></td><td>instructions, and a table that links the code, variants, figures and tables of each chapter</td></tr><tr><td><code>run_all.m</code>, <code>variants.csv</code></td><td>program that runs all 73 variants, and the list of variants</td></tr><tr><td><code>dynare</code></td><td>42 model files and two steady-state programs</td></tr><tr><td><code>data</code></td><td>data for the figures and cases, and the program that downloads them</td></tr><tr><td><code>python</code></td><td>draws all the figures and recomputes the numbers in the tables and the text</td></tr><tr><td><code>reference</code></td><td>the author’s results, for comparison</td></tr><tr><td><code>workshop</code></td><td>configurations for <a class="href" href="https://www.infsum.com/zh/products/macroforge/workbench" rel="noopener">MacroForge</a>, see Appendix <a class="ref chapter" href="app-h.html">H</a></td></tr></tbody></table></div>
+<p>First, start MATLAB or Octave, add Dynare to the path, change to the replication folder and run</p>
+<div class="snippet"><pre><code>run_all                       % all variants
+run_all ch04                  % Chapter 4 only</code></pre></div>
+<p>The results of each variant are stored in <code>results</code> and compared with those in <code>reference</code>; the largest relative difference is displayed. With other software or another computer it is generally below <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mn>10</mn><mrow><mo>−</mo><mn>7</mn></mrow></msup></mrow><annotation encoding="application/x-tex">10^{-7}</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.8141em;"></span><span class="mord">1</span><span class="mord"><span class="mord">0</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.8141em;"><span style="top:-3.063em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mtight">−</span><span class="mord mtight">7</span></span></span></span></span></span></span></span></span></span></span></span>; only the model with intermediate goods in Appendix <a class="ref chapter" href="app-d.html">D</a> reaches <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>2</mn><mo>×</mo><msup><mn>10</mn><mrow><mo>−</mo><mn>5</mn></mrow></msup></mrow><annotation encoding="application/x-tex">2\times10^{-5}</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.7278em;vertical-align:-0.0833em;"></span><span class="mord">2</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">×</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:0.8141em;"></span><span class="mord">1</span><span class="mord"><span class="mord">0</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.8141em;"><span style="top:-3.063em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mtight">−</span><span class="mord mtight">5</span></span></span></span></span></span></span></span></span></span></span></span>. The program flags anything above <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mn>10</mn><mrow><mo>−</mo><mn>4</mn></mrow></msup></mrow><annotation encoding="application/x-tex">10^{-4}</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.8141em;"></span><span class="mord">1</span><span class="mord"><span class="mord">0</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.8141em;"><span style="top:-3.063em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mtight">−</span><span class="mord mtight">4</span></span></span></span></span></span></span></span></span></span></span></span>. A full run takes about five minutes in MATLAB and ten in Octave.</p>
+<p>Second, draw the figures and check the numbers with Python. NumPy, SciPy, pandas and Matplotlib are required.</p>
+<div class="snippet"><pre><code>python3 python/figures.py     # all figures
+python3 python/tables.py      # numbers in tables and text</code></pre></div>
+<h2 id="sb-4"><span class="num">B.4</span> Common Problems<a class="here" href="#sb-4" aria-label="Link to this section">#</a></h2>
+<dl><dt>“Blanchard &amp; Kahn conditions are not satisfied”:</dt><dd>see whether there are too many or too few unstable roots, then check timing and policy parameters as explained in Appendix <a class="ref chapter" href="app-a.html">A</a>.</dd><dt><code>num_procs</code> is not recognized:</dt><dd>Dynare has no MEX files for the program you are using. Versions installed with Homebrew or a Linux package manager are usually built for Octave only; for MATLAB use the installer from Dynare’s website.</dd><dt>The steady state cannot be found:</dt><dd>usually a parameter that is backed out no longer makes sense after a change of calibration. Go through <code>steady_state_model</code> line by line.</dd><dt>Comments:</dt><dd>statements between <code>verbatim;</code> and <code>end;</code> are MATLAB code, where comments start with <code>%</code> and not with <code>//</code>.</dd><dt>Changing the heterogeneous-agent models:</dt><dd>the steady state is computed by <a class="file" href="lab.html#hank1_steady"><code>hank1_steady.m</code></a> or <a class="file" href="lab.html#hank2_steady"><code>hank2_steady.m</code></a>. If you change the household equations in the <code>.mod</code> file, change the steady-state file too; otherwise <code>heterogeneity_load_steady_state</code> reports large residuals.</dd></dl>
+<h2 id="sb-5"><span class="num">B.5</span> Steady State of the Two-Asset Model<a class="here" href="#sb-5" aria-label="Link to this section">#</a></h2>
+<p>The household problem of Chapter 12 is solved by the program below. It takes five steps: compute the aggregates, discretise the income process, solve for decisions with the two-dimensional endogenous grid method, solve for the distribution with the histogram method, and search for the discount factor. The function <code>respond</code> computes how each group reacts to a stream of extra income, as used in the case study.</p>
+<section class="code" id="code-hank2_steady" data-file="hank2_steady.m" data-variants="[]"><header><a class="name" href="lab.html#hank2_steady">hank2_steady.m</a></header><pre tabindex="0"><code><span class="l"><i class="c">% ============================================================================</i>
+</span><span class="l"><i class="c">% Code for "From RBC to HANK: Building DSGE Models Block by Block"</i>
+</span><span class="l"><i class="c">% Chapter 12. Steady state of the two-asset HANK model</i>
+</span><span class="l"><i class="c">% Description: as hank1_steady.m, with a choice between liquid and illiquid assets solved by the two-dimensional endogenous grid method</i>
+</span><span class="l"><i class="c">% Usage: called by ch12_hank2.mod: [ss, par, more] = hank2_steady(p)</i>
+</span><span class="l"><i class="c">% Author: Wenli Xu, Faculty of Finance, City University of Macau, wlxu@cityu.edu.mo</i>
+</span><span class="l"><i class="c">% Version: December 2026, run with Dynare 7.1 under MATLAB R2021a and GNU Octave 11</i>
+</span><span class="l"><i class="c">% ============================================================================</i>
+</span><span class="l"><i class="k">function</i> [ss, par, more] = hank2_steady(p)
+</span><span class="l"><i class="c">% Steady state of the two-asset HANK model, arranged as Dynare requires</i>
+</span><span class="l"><i class="c">% Arrays are ordered as (efficiency, initial liquid assets b, initial illiquid assets a)</i>
+</span><span class="l">
+</span><span class="l"><i class="c">% Aggregates</i>
+</span><span class="l">R = 1/p.beta;  Rb = R-p.xib;  mc = (p.eps-1)/p.eps;  n = p.nss;  rk = R-1+p.delta;
+</span><span class="l">k = n*(p.alpha*mc/rk)^(1/(1-p.alpha));  y = k^p.alpha*n^(1-p.alpha);
+</span><span class="l">x = p.delta*k;  g = p.gy*y;  w = (1-p.alpha)*mc*y/n;
+</span><span class="l">d = y-w*n-x;  W = p.wy*y;  share = W*(R-1)/d;
+</span><span class="l">Z = w*n-g+(1-share)*d;                       <i class="c">% average non-asset income</i>
+</span><span class="l">
+</span><span class="l"><i class="c">% Income risk</i>
+</span><span class="l">ne = 3;  pr = (1+p.rhoe)/2;  P = 1;
+</span><span class="l"><i class="k">for</i> m = 2:ne
+</span><span class="l">  O = zeros(m-1,1);
+</span><span class="l">  P = pr*[P O; O<i class="s">' 0]+(1-pr)*[O P; 0 O'</i>]+(1-pr)*[O<i class="s">' 0; P O]+pr*[0 O'</i>; O P];
+</span><span class="l">  P(2:<i class="k">end</i>-1,:) = P(2:<i class="k">end</i>-1,:)/2;
+</span><span class="l"><i class="k">end</i>
+</span><span class="l">pe = arrayfun(@(j) nchoosek(ne-1,j), 0:ne-1)'/2^(ne-1);
+</span><span class="l">e = exp(linspace(-1,1,ne)<i class="s">'*p.sde*sqrt(ne-1));  e = e/(pe'</i>*e);
+</span><span class="l">
+</span><span class="l"><i class="c">% Grids, in units of average non-asset income</i>
+</span><span class="l">dense = @(top,n) logspace(log10(0.25),log10(top+0.25),n)-0.25;
+</span><span class="l">s.b = dense(max(50,4*W/Z),40);  s.a = dense(max(400,120*W/Z),50);
+</span><span class="l">s.m = fliplr(dense(1,40));                   <i class="c">% multiplier on the liquidity constraint</i>
+</span><span class="l">s.e = e;  s.P = P;  s.R = R;  s.Rb = Rb;  s.sigma = p.sigma;  s.chi1 = p.chi1;  s.chi0 = p.chi0;
+</span><span class="l">na = numel(s.a);  nb = numel(s.b);
+</span><span class="l">
+</span><span class="l"><i class="c">% Back out the discount factor so that both assets sum to W</i>
+</span><span class="l">[~,B,A] = ndgrid(e,s.b,s.a);
+</span><span class="l">V.a = 1./(0.6+1.1*B+A);  V.b = 1./(0.5+B+1.2*A);
+</span><span class="l">q = [log(0.0150) log(0.0145)];  f = [NaN NaN];
+</span><span class="l"><i class="k">for</i> it = 1:40
+</span><span class="l">  betah = (1-exp(q(2)))/R;
+</span><span class="l">  tol = 1e-10;  <i class="k">if</i> it &lt; 4, tol = 1e-7; <i class="k">end</i>
+</span><span class="l">  [V,c,ai,bi,fee,slope] = policy(V,betah,s,tol);
+</span><span class="l">  D = stationary(ai,bi,s);
+</span><span class="l">  f(2) = log((sum(D(:).*ai(:))+sum(D(:).*bi(:)))/(W/Z));
+</span><span class="l">  <i class="k">if</i> abs(f(2)) &lt; 1e-9 &amp;&amp; it &gt; 3, <i class="k">break</i>; <i class="k">end</i>
+</span><span class="l">  <i class="k">if</i> it == 1, step = 0.6*f(2); <i class="k">else</i>, step = -f(2)*(q(2)-q(1))/(f(2)-f(1)); <i class="k">end</i>
+</span><span class="l">  q = [q(2) q(2)+max(min(step,0.5),-0.5)];  f(1) = f(2);
+</span><span class="l"><i class="k">end</i>
+</span><span class="l">
+</span><span class="l"><i class="c">% MPC: extra liquid assets are equivalent to a one-time payment</i>
+</span><span class="l">dm = 1e-6;  [~,c1] = policy(V,betah,s,NaN,dm);
+</span><span class="l">mpc = (c1-c)/dm;
+</span><span class="l">poor = bi &lt;= 1e-9;  rich = poor &amp; A &gt; 0.01;  none = poor &amp; ~rich;
+</span><span class="l">group = [sum(D(none)) sum(D(rich)) sum(D(~poor)); ...
+</span><span class="l">         sum(D(none).*mpc(none))/sum(D(none)) sum(D(rich).*mpc(rich))/sum(D(rich)) sum(D(~poor).*mpc(~poor))/sum(D(~poor))];
+</span><span class="l">
+</span><span class="l"><i class="c">% Back to aggregate units</i>
+</span><span class="l">liq = Z*sum(D(:).*bi(:));  cost = Z*sum(D(:).*fee(:));
+</span><span class="l">C = Z*sum(D(:).*c(:));
+</span><span class="l">mui = e.*(Z*c).^(-p.sigma);  lamu = sum(D(:).*mui(:));
+</span><span class="l">par = struct(<i class="s">'share'</i>,share,<i class="s">'betah'</i>,betah,<i class="s">'rnss'</i>,R,<i class="s">'yss'</i>,y,<i class="s">'gss'</i>,g,<i class="s">'tss'</i>,g,<i class="s">'piv'</i>,p.chi0*Z, ...
+</span><span class="l">             <i class="s">'chi'</i>,(p.epsw-1)/p.epsw*lamu*w/n^p.phi);
+</span><span class="l">ss.agg = struct(<i class="s">'y'</i>,y,<i class="s">'c'</i>,C,<i class="s">'x'</i>,x,<i class="s">'n'</i>,n,<i class="s">'nd'</i>,n,<i class="s">'k'</i>,k,<i class="s">'w'</i>,w,<i class="s">'rk'</i>,rk,<i class="s">'rr'</i>,R,<i class="s">'rn'</i>,R,<i class="s">'a'</i>,0,<i class="s">'g'</i>,g,<i class="s">'z'</i>,0, ...
+</span><span class="l">  <i class="s">'q'</i>,1,<i class="s">'mc'</i>,mc,<i class="s">'infl'</i>,1,<i class="s">'pstar'</i>,1,<i class="s">'dp'</i>,1,<i class="s">'f1'</i>,y/(1-p.theta/R),<i class="s">'f2'</i>,mc*y/(1-p.theta/R), ...
+</span><span class="l">  <i class="s">'piw'</i>,1,<i class="s">'wstar'</i>,1,<i class="s">'dw'</i>,1,<i class="s">'h1'</i>,lamu*w*n/(1-p.beta*p.thetaw), ...
+</span><span class="l">  <i class="s">'h2'</i>,par.chi*n^(1+p.phi)/(1-p.beta*p.thetaw), ...
+</span><span class="l">  <i class="s">'lamu'</i>,lamu,<i class="s">'d'</i>,d,<i class="s">'v'</i>,W,<i class="s">'ra'</i>,R,<i class="s">'rb'</i>,Rb,<i class="s">'inc'</i>,Z,<i class="s">'b'</i>,0,<i class="s">'t'</i>,g,<i class="s">'tr'</i>,0,<i class="s">'liq'</i>,liq,<i class="s">'cost'</i>,cost,<i class="s">'atot'</i>,W-liq);
+</span><span class="l">u = (Z*c).^(-p.sigma);
+</span><span class="l">ss.pol.grids = struct(<i class="s">'ei'</i>,e,<i class="s">'bi'</i>,Z*s.b<i class="s">','</i>ai<i class="s">',Z*s.a'</i>);
+</span><span class="l">ss.pol.<i class="k">values</i> = struct(<i class="s">'ci'</i>,Z*c,<i class="s">'ai'</i>,Z*ai,<i class="s">'bi'</i>,Z*bi,<i class="s">'feei'</i>,Z*fee,<i class="s">'Va'</i>,(R-slope).*u,<i class="s">'Vb'</i>,Rb*u,<i class="s">'mui'</i>,mui);
+</span><span class="l">ss.pol.order = {<i class="s">'ei'</i>,<i class="s">'bi'</i>,<i class="s">'ai'</i>};
+</span><span class="l">ss.<i class="k">shocks</i> = struct(<i class="s">'grids'</i>,struct(<i class="s">'ei'</i>,e),<i class="s">'Pi'</i>,struct(<i class="s">'ei'</i>,P));
+</span><span class="l">ss.d = struct(<i class="s">'grids'</i>,ss.pol.grids,<i class="s">'hist'</i>,D);
+</span><span class="l">ss.d.order = {<i class="s">'ei'</i>,<i class="s">'bi'</i>,<i class="s">'ai'</i>};
+</span><span class="l">more = struct(<i class="s">'Z'</i>,Z,<i class="s">'share'</i>,group(1,:),<i class="s">'mpc'</i>,group(2,:), ...
+</span><span class="l">  <i class="s">'respond'</i>,@(flow) respond(flow,V,betah,s,D,c,ai,bi,{none,rich,~poor}));   <i class="c">% used by the case study</i>
+</span><span class="l">fprintf(<i class="s">'beta_h = %.6f, B/Y = %.3f, A/Y = %.2f, MPC = %.3f\n'</i>, betah, liq/y, (W-liq)/y, sum(D(:).*mpc(:)));
+</span><span class="l">fprintf(<i class="s">'share  poor HtM %.3f, wealthy HtM %.3f, others %.3f\n'</i>, group(1,:));
+</span><span class="l">fprintf(<i class="s">'MPC    poor HtM %.3f, wealthy HtM %.3f, others %.3f\n'</i>, group(2,:));
+</span><span class="l"><i class="k">end</i>
+</span><span class="l">
+</span><span class="l"><i class="k">function</i> [V,c,ai,bi,fee,slope] = policy(V,betah,s,tol,gift)
+</span><span class="l"><i class="c">% Two-dimensional endogenous grid method (Auclert et al., 2021, appendix)</i>
+</span><span class="l"><i class="k">if</i> nargin &lt; 5, gift = 0; <i class="k">end</i>
+</span><span class="l">ne = numel(s.e);  nb = numel(s.b);  na = numel(s.a);
+</span><span class="l">[E,B,A] = ndgrid(s.e,s.b,s.a);
+</span><span class="l">room = s.R*s.a+s.chi0;                       <i class="c">% denominator of the adjustment cost</i>
+</span><span class="l">marg = s.chi1*(s.a<i class="s">'-s.R*s.a)./room;          % marginal adjustment cost, by next a'</i> (rows) and current a (columns)
+</span><span class="l">before = NaN;
+</span><span class="l"><i class="k">for</i> it = 1:20000
+</span><span class="l">  Wa = reshape(betah*s.P*V.a(:,:),ne,nb,na);  Wb = reshape(betah*s.P*V.b(:,:),ne,nb,na);
+</span><span class="l">  <i class="c">% Liquidity constraint slack: solve at nodes of next-period b</i>
+</span><span class="l">  [a1,c1,b1] = invert(Wa./Wb,Wb,ones(1,nb),s.b,s,marg,room,gift);
+</span><span class="l">  <i class="c">% Liquidity constraint binding: solve at nodes of the multiplier, next-period b is zero</i>
+</span><span class="l">  f = 1+s.m;  edge = repmat(Wb(:,1,:),1,numel(f));
+</span><span class="l">  [a0,c0,b0] = invert(repmat(Wa(:,1,:)./Wb(:,1,:),1,numel(f))./f,edge,f,0*f,s,marg,room,gift);
+</span><span class="l">  bi = lookup1(b1,repmat(s.b,[ne 1 na]),s.b);
+</span><span class="l">  ai = lookup1(b1,a1,s.b);  low = lookup1(b0,a0,s.b);
+</span><span class="l">  tight = bi &lt;= 0;  bi(tight) = 0;  ai(tight) = low(tight);
+</span><span class="l">  r3 = reshape(room,1,1,na);  z = (ai-s.R*A)./r3;
+</span><span class="l">  fee = s.chi1/2*z.^2.*r3;  slope = -s.R*s.chi1*(z+z.^2/2);
+</span><span class="l">  c = E+s.Rb*B+s.R*A+gift-bi-ai-fee;
+</span><span class="l">  u = c.^(-s.sigma);
+</span><span class="l">  <i class="k">if</i> gift &gt; 0, V.a = (s.R-slope).*u;  V.b = s.Rb*u;  <i class="k">return</i>; <i class="k">end</i>
+</span><span class="l">  da = log((s.R-slope).*u)-log(V.a);  db = log(s.Rb*u)-log(V.b);
+</span><span class="l">  gap = max(max(abs(da(:))),max(abs(db(:))));
+</span><span class="l">  jump = 0;
+</span><span class="l">  <i class="k">if</i> mod(it,40) == 0 &amp;&amp; gap &gt; 10*tol, jump = min(gap/before,0.98);  jump = jump/(1-jump); <i class="k">end</i>
+</span><span class="l">  V.a = V.a.*exp(da*(1+jump));  V.b = V.b.*exp(db*(1+jump));  before = gap;
+</span><span class="l">  <i class="k">if</i> gap &lt; tol, <i class="k">break</i>; <i class="k">end</i>
+</span><span class="l"><i class="k">end</i>
+</span><span class="l"><i class="k">end</i>
+</span><span class="l">
+</span><span class="l"><i class="k">function</i> [a1,c,b0] = invert(ratio,Wb,f,b1,s,marg,room,gift)
+</span><span class="l"><i class="c">% Next-period a from "ratio of marginal values = 1 + marginal adjustment cost"; then consumption and current b</i>
+</span><span class="l">[ne,nn,na] = size(Wb);
+</span><span class="l">gap = reshape(ratio,ne*nn,na,1)-1-reshape(marg,1,na,na);    <i class="c">% (node, next a, current a)</i>
+</span><span class="l">i = min(max(sum(gap &gt; 0,2),1),na-1);                        <i class="c">% position of the sign change</i>
+</span><span class="l">col = reshape(0:na-1,1,1,na);  row = repmat((1:ne*nn)',[1 1 na]);
+</span><span class="l">lo = gap(row+(i-1)*ne*nn+col*ne*nn*na);  hi = gap(row+i*ne*nn+col*ne*nn*na);
+</span><span class="l">w = min(max(lo./(lo-hi),0),1);
+</span><span class="l">a1 = (1-w).*reshape(s.a(i),size(i))+w.*reshape(s.a(i+1),size(i));
+</span><span class="l">val = (1-w).*Wb(row+(i-1)*ne*nn)+w.*Wb(row+i*ne*nn);
+</span><span class="l">a1 = reshape(a1,ne,nn,na);
+</span><span class="l">c = (f.*reshape(val,ne,nn,na)).^(-1/s.sigma);
+</span><span class="l">r3 = reshape(room,1,1,na);  A = reshape(s.a,1,1,na);
+</span><span class="l">b0 = (c+a1+s.chi1/2*((a1-s.R*A)./r3).^2.*r3+b1-s.e-s.R*A-gift)/s.Rb;
+</span><span class="l"><i class="k">end</i>
+</span><span class="l">
+</span><span class="l"><i class="k">function</i> out = lookup1(x,v,grid)
+</span><span class="l"><i class="c">% Linear interpolation along the second dimension for every (efficiency, a)</i>
+</span><span class="l">[ne,nn,na] = size(x);  nb = numel(grid);
+</span><span class="l">x = reshape(permute(x,[2 1 3]),nn,[]);  v = reshape(permute(v,[2 1 3]),nn,[]);  m = ne*na;
+</span><span class="l">i = zeros(nb,m);
+</span><span class="l"><i class="k">for</i> j = 1:nb, i(j,:) = sum(x &lt;= grid(j)+1e-15,1); <i class="k">end</i>
+</span><span class="l">i = min(max(i,1),nn-1)+nn*(0:m-1);
+</span><span class="l">w = min(max((grid'-x(i))./(x(i+1)-x(i)),0),1);
+</span><span class="l">out = permute(reshape((1-w).*v(i)+w.*v(i+1),nb,ne,na),[2 1 3]);
+</span><span class="l"><i class="k">end</i>
+</span><span class="l">
+</span><span class="l"><i class="k">function</i> path = respond(flow,V,betah,s,D,c,ai,bi,masks)
+</span><span class="l"><i class="c">% Consumption response of each group to a pre-announced stream of extra income</i>
+</span><span class="l">T = numel(flow);  cc = cell(1,T);  K = cell(1,T);  W = V;
+</span><span class="l"><i class="k">for</i> t = T:-1:1                               <i class="c">% solve backwards, one period at a time</i>
+</span><span class="l">  [W,cc{t},a1,b1] = policy(W,betah,s,NaN,max(flow(t),1e-12));
+</span><span class="l">  K{t} = kernel(a1,b1,s);
+</span><span class="l"><i class="k">end</i>
+</span><span class="l">K0 = kernel(ai,bi,s);  path = zeros(numel(masks),T);
+</span><span class="l"><i class="k">for</i> j = 1:numel(masks)
+</span><span class="l">  H = D(:).*masks{j}(:);  H = H/sum(H);  G = H;
+</span><span class="l">  <i class="k">for</i> t = 1:T
+</span><span class="l">    path(j,t) = sum(G.*cc{t}(:))-sum(H.*c(:));
+</span><span class="l">    G = K{t}*G;  H = K0*H;
+</span><span class="l">  <i class="k">end</i>
+</span><span class="l"><i class="k">end</i>
+</span><span class="l"><i class="k">end</i>
+</span><span class="l">
+</span><span class="l"><i class="k">function</i> T = kernel(ai,bi,s)
+</span><span class="l"><i class="c">% Histogram method: every household is split between four neighbouring nodes</i>
+</span><span class="l">[ne,nb,na] = size(ai);  N = ne*nb*na;
+</span><span class="l">[i,u] = locate(bi,s.b);  [j,w] = locate(ai,s.a);
+</span><span class="l">from = repmat((1:ne)<i class="s">',[1 nb na]);  col = (1:N)'</i>;  T = sparse(N,N);
+</span><span class="l"><i class="k">for</i> h = 1:ne
+</span><span class="l">  pj = reshape(s.P(from(:),h),[],1);
+</span><span class="l">  at = @(di,dj) h+(i(:)+di-1)*ne+(j(:)+dj-1)*ne*nb;
+</span><span class="l">  T = T+sparse([at(0,0); at(1,0); at(0,1); at(1,1)],[col; col; col; col], ...
+</span><span class="l">      [(1-u(:)).*(1-w(:)).*pj; u(:).*(1-w(:)).*pj; (1-u(:)).*w(:).*pj; u(:).*w(:).*pj],N,N);
+</span><span class="l"><i class="k">end</i>
+</span><span class="l"><i class="k">end</i>
+</span><span class="l">
+</span><span class="l"><i class="k">function</i> D = stationary(ai,bi,s)
+</span><span class="l">[ne,nb,na] = size(ai);  N = ne*nb*na;
+</span><span class="l">M = kernel(ai,bi,s)-speye(N);  M(1,:) = 1;
+</span><span class="l">D = M\[1; zeros(N-1,1)];
+</span><span class="l">D = max(D,0);  D = reshape(D/sum(D),ne,nb,na);
+</span><span class="l"><i class="k">end</i>
+</span><span class="l">
+</span><span class="l"><i class="k">function</i> [i,w] = locate(x,grid)
+</span><span class="l">i = ones(size(x));
+</span><span class="l"><i class="k">for</i> m = 2:numel(grid)-1, i(x &gt;= grid(m)) = m; <i class="k">end</i>
+</span><span class="l">w = (x-reshape(grid(i),size(x)))./reshape(grid(i+1)-grid(i),size(x));
+</span><span class="l"><i class="k">end</i>
+</span></code></pre></section>
+<h2 id="further">Further Reading<a class="here" href="#further" aria-label="Link to this section">#</a></h2>
+<p><b class="theme">Can results be reproduced?</b>  <a class="cite" href="#ref-perignon2024">Pérignon et al. (2024)</a> asked 168 research teams to answer the same questions in finance and then ran their code on the same data. Only 52% of the results could be reproduced exactly. More complex code was harder to reproduce, and authors tended to overestimate how reproducible their own work was. <a class="cite" href="#ref-fisar2024">Fišar et al. (2024)</a> examined nearly 500 papers in management science. Once the journal required data and code to be disclosed, more than 95% of the papers for which data, hardware and software posed no obstacle were fully or largely reproducible. When papers whose data could not be accessed are counted as well, the share falls to 68%.</p>
+<p><b class="theme">Advice for readers of this book</b>  Some simple habits follow. State the software versions at the top of the code. Let a script produce every result and never copy numbers by hand. Run everything once more in a second program. The code of this book was run in both MATLAB and GNU Octave, which brought to light two expressions that only Octave accepts.</p>
+<section class="refs" id="refs"><h2>References in this chapter</h2><ol><li id="ref-dynare7">Dynare Team (2026). <em>Dynare Reference Manual, Version 7</em>. <a href="https://www.dynare.org/manual/" rel="noopener">dynare.org</a></li><li id="ref-fisar2024">Fišar, Miloš, Ben Greiner, Christoph Huber, Elena Katok, Ali I. Ozkes and Management Science Reproducibility Collaboration (2024). “Reproducibility in Management Science”. <em>Management Science</em> 70(3), 1343–1356. <a href="https://doi.org/10.1287/mnsc.2023.03556" rel="noopener">doi:10.1287/mnsc.2023.03556</a></li><li id="ref-perignon2024">Pérignon, Christophe et al. (2024). “Computational Reproducibility in Finance: Evidence from 1,000 Tests”. <em>Review of Financial Studies</em> 37(11), 3558–3593. <a href="https://doi.org/10.1093/rfs/hhae029" rel="noopener">doi:10.1093/rfs/hhae029</a></li></ol></section>
+<nav class="next" aria-label="Previous and next"><a class="back part0" href="app-a.html"><span>Previous</span><b>A Solution Methods</b></a><a class="to part0" href="app-c.html"><span>Next</span><b>C Alternative Price and Wage Setting</b></a></nav>
+</article>
+</main>
+</div>
+<dialog class="search" aria-label="Search the book"><form method="dialog"><input type="search" placeholder="Search the book: concepts, authors, variables" aria-label="Search"><button class="close" value="close">Close</button></form><p class="found" role="status"></p><ol></ol></dialog>
+</body>
+</html>

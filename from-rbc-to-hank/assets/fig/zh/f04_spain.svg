@@ -1,0 +1,3663 @@
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="439.2pt" height="252pt" viewBox="0 0 439.2 252" xmlns="http://www.w3.org/2000/svg" version="1.1">
+<defs>
+<style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+</defs>
+<g id="figure_1">
+<g id="patch_1">
+<path d="M 0 252 
+L 439.2 252 
+L 439.2 0 
+L 0 0 
+L 0 252 
+z
+" style="fill: none"/>
+</g>
+<g id="axes_1">
+<g id="patch_2">
+<path d="M 18.64 112.31 
+L 141.98 112.31 
+L 141.98 38.47 
+L 18.64 38.47 
+L 18.64 112.31 
+z
+" style="fill: none"/>
+</g>
+<g id="matplotlib.axis_1">
+<g id="xtick_1">
+<g id="line2d_1">
+<defs>
+<path id="ma866cd8be5" d="M 0 0 
+L 0 2.4 
+" style="stroke: #666666; stroke-width: 0.5"/>
+</defs>
+<g>
+<use xlink:href="#ma866cd8be5" x="24.24" y="112.31" style="fill: #666666; stroke: #666666; stroke-width: 0.5"/>
+</g>
+</g>
+<g id="text_1">
+<g style="fill: #666666" transform="translate(22.01 123.42) scale(0.068 -0.068)">
+<defs>
+<path id="HiraginoSansGB-W3-30" d="M 2099 -58 
+C 2688 -58 3136 166 3456 614 
+C 3738 1005 3904 1690 3904 2464 
+C 3904 2995 3821 3507 3661 3949 
+C 3584 4160 3456 4358 3277 4538 
+C 2989 4838 2579 4992 2106 4992 
+C 1472 4992 979 4723 672 4205 
+C 448 3834 301 3142 301 2464 
+C 301 1939 384 1434 544 986 
+C 621 768 755 570 928 397 
+C 1229 96 1626 -58 2099 -58 
+z
+M 2099 4550 
+C 2547 4550 2893 4352 3104 3968 
+C 3270 3667 3392 3034 3392 2477 
+C 3392 2003 3328 1581 3194 1184 
+C 3136 998 3034 832 2893 685 
+C 2701 486 2426 384 2106 384 
+C 1670 384 1338 570 1114 941 
+C 941 1242 813 1869 813 2464 
+C 813 2931 877 3366 1011 3757 
+C 1062 3917 1165 4077 1299 4224 
+C 1504 4442 1766 4550 2099 4550 
+z
+" transform="scale(0.01562)"/>
+</defs>
+<use xlink:href="#HiraginoSansGB-W3-30"/>
+</g>
+</g>
+</g>
+<g id="xtick_2">
+<g id="line2d_2">
+<g>
+<use xlink:href="#ma866cd8be5" x="47.61" y="112.31" style="fill: #666666; stroke: #666666; stroke-width: 0.5"/>
+</g>
+</g>
+<g id="text_2">
+<g style="fill: #666666" transform="translate(45.37 123.42) scale(0.068 -0.068)">
+<defs>
+<path id="HiraginoSansGB-W3-35" d="M 1261 4461 
+L 2765 4461 
+C 3066 4461 3270 4448 3514 4410 
+L 3514 4954 
+C 3258 4915 3110 4902 2765 4902 
+L 1446 4902 
+C 1069 4902 966 4909 768 4934 
+C 781 4774 781 4749 781 4659 
+C 781 4538 774 4461 762 4275 
+L 621 2829 
+C 595 2554 576 2419 525 2170 
+L 1005 2125 
+C 1075 2298 1146 2387 1299 2509 
+C 1530 2688 1811 2778 2138 2778 
+C 2816 2778 3258 2317 3258 1613 
+C 3258 877 2778 390 2061 390 
+C 1690 390 1370 525 1152 768 
+C 1056 877 1011 960 947 1139 
+L 422 986 
+C 576 678 666 544 826 384 
+C 1133 96 1549 -51 2048 -51 
+C 3104 -51 3776 608 3776 1638 
+C 3776 2112 3635 2490 3347 2765 
+C 3059 3046 2662 3200 2195 3200 
+C 1754 3200 1382 3053 1075 2758 
+C 1114 2931 1114 2931 1126 3046 
+L 1261 4461 
+z
+" transform="scale(0.01562)"/>
+</defs>
+<use xlink:href="#HiraginoSansGB-W3-35"/>
+</g>
+</g>
+</g>
+<g id="xtick_3">
+<g id="line2d_3">
+<g>
+<use xlink:href="#ma866cd8be5" x="70.97" y="112.31" style="fill: #666666; stroke: #666666; stroke-width: 0.5"/>
+</g>
+</g>
+<g id="text_3">
+<g style="fill: #666666" transform="translate(66.5 123.42) scale(0.068 -0.068)">
+<defs>
+<path id="HiraginoSansGB-W3-31" d="M 1030 4429 
+C 1216 4454 1382 4467 1587 4467 
+L 1933 4467 
+L 1933 762 
+C 1933 467 1920 262 1882 38 
+L 2490 38 
+C 2451 275 2438 461 2438 762 
+L 2438 3872 
+C 2438 4218 2458 4544 2496 4934 
+C 2285 4909 2182 4902 1965 4902 
+L 1562 4902 
+C 1318 4902 1197 4909 1030 4934 
+L 1030 4429 
+z
+" transform="scale(0.01562)"/>
+</defs>
+<use xlink:href="#HiraginoSansGB-W3-31"/>
+<use xlink:href="#HiraginoSansGB-W3-30" transform="translate(65.7 0)"/>
+</g>
+</g>
+</g>
+<g id="xtick_4">
+<g id="line2d_4">
+<g>
+<use xlink:href="#ma866cd8be5" x="94.33" y="112.31" style="fill: #666666; stroke: #666666; stroke-width: 0.5"/>
+</g>
+</g>
+<g id="text_4">
+<g style="fill: #666666" transform="translate(89.86 123.42) scale(0.068 -0.068)">
+<use xlink:href="#HiraginoSansGB-W3-31"/>
+<use xlink:href="#HiraginoSansGB-W3-35" transform="translate(65.7 0)"/>
+</g>
+</g>
+</g>
+<g id="xtick_5">
+<g id="line2d_5">
+<g>
+<use xlink:href="#ma866cd8be5" x="117.69" y="112.31" style="fill: #666666; stroke: #666666; stroke-width: 0.5"/>
+</g>
+</g>
+<g id="text_5">
+<g style="fill: #666666" transform="translate(113.22 123.42) scale(0.068 -0.068)">
+<defs>
+<path id="HiraginoSansGB-W3-32" d="M 3027 38 
+C 3347 38 3558 26 3814 0 
+L 3814 538 
+C 3571 506 3354 493 3034 493 
+L 992 493 
+C 1069 800 1158 973 1357 1235 
+C 1568 1504 1773 1683 2278 2022 
+C 3008 2509 3174 2630 3366 2848 
+C 3616 3123 3744 3430 3744 3757 
+C 3744 4512 3123 4998 2157 4998 
+C 1594 4998 1158 4832 870 4506 
+C 659 4269 563 4045 467 3584 
+L 1005 3494 
+C 1050 3814 1107 3968 1229 4141 
+C 1421 4416 1734 4557 2157 4557 
+C 2810 4557 3219 4243 3219 3757 
+C 3219 3366 3008 3085 2374 2656 
+C 1632 2150 1619 2144 1395 1952 
+C 992 1606 723 1254 563 851 
+C 467 608 448 512 378 6 
+C 582 32 678 38 1082 38 
+L 3027 38 
+z
+" transform="scale(0.01562)"/>
+</defs>
+<use xlink:href="#HiraginoSansGB-W3-32"/>
+<use xlink:href="#HiraginoSansGB-W3-30" transform="translate(65.7 0)"/>
+</g>
+</g>
+</g>
+<g id="xtick_6">
+<g id="line2d_6">
+<g>
+<use xlink:href="#ma866cd8be5" x="141.05" y="112.31" style="fill: #666666; stroke: #666666; stroke-width: 0.5"/>
+</g>
+</g>
+<g id="text_6">
+<g style="fill: #666666" transform="translate(136.58 123.42) scale(0.068 -0.068)">
+<use xlink:href="#HiraginoSansGB-W3-32"/>
+<use xlink:href="#HiraginoSansGB-W3-35" transform="translate(65.7 0)"/>
+</g>
+</g>
+</g>
+</g>
+<g id="matplotlib.axis_2">
+<g id="ytick_1">
+<g id="line2d_7">
+<path d="M 18.64 103.85 
+L 141.98 103.85 
+" clip-path="url(#p9354035755)" style="fill: none; stroke: #e4e4e4; stroke-width: 0.5; stroke-linecap: square"/>
+</g>
+<g id="line2d_8"/>
+<g id="text_7">
+<g style="fill: #666666" transform="translate(8.24 106.46) scale(0.068 -0.068)">
+<defs>
+<path id="HiraginoSansGB-W3-2d" d="M 179 1632 
+C 358 1658 506 1664 762 1664 
+L 1523 1664 
+C 1792 1664 1933 1658 2112 1632 
+L 2112 2170 
+C 1933 2144 1798 2138 1523 2138 
+L 762 2138 
+C 493 2138 358 2144 179 2170 
+L 179 1632 
+z
+" transform="scale(0.01562)"/>
+<path id="HiraginoSansGB-W3-33" d="M 288 1088 
+C 403 762 480 621 614 467 
+C 922 122 1402 -58 2048 -58 
+C 3117 -58 3782 480 3782 1344 
+C 3782 1754 3635 2093 3354 2310 
+C 3136 2477 2938 2547 2566 2586 
+C 2861 2643 3002 2694 3168 2816 
+C 3450 3014 3616 3360 3616 3750 
+C 3616 4518 3027 5005 2099 5005 
+C 1542 5005 1107 4845 826 4538 
+C 666 4371 589 4224 480 3898 
+L 1011 3782 
+C 1082 4019 1126 4122 1216 4237 
+C 1395 4467 1677 4576 2067 4576 
+C 2714 4576 3098 4256 3098 3706 
+C 3098 3475 3002 3238 2842 3085 
+C 2643 2886 2330 2790 1907 2790 
+C 1734 2790 1581 2803 1434 2829 
+L 1434 2323 
+C 1606 2342 1766 2355 1946 2355 
+C 2797 2355 3251 2010 3251 1376 
+C 3251 768 2784 384 2042 384 
+C 1715 384 1434 461 1216 614 
+C 1018 755 928 890 826 1222 
+L 288 1088 
+z
+" transform="scale(0.01562)"/>
+</defs>
+<use xlink:href="#HiraginoSansGB-W3-2d"/>
+<use xlink:href="#HiraginoSansGB-W3-33" transform="translate(35.8 0)"/>
+</g>
+</g>
+</g>
+<g id="ytick_2">
+<g id="line2d_9">
+<path d="M 18.64 83.52 
+L 141.98 83.52 
+" clip-path="url(#p9354035755)" style="fill: none; stroke: #e4e4e4; stroke-width: 0.5; stroke-linecap: square"/>
+</g>
+<g id="line2d_10"/>
+<g id="text_8">
+<g style="fill: #666666" transform="translate(8.24 86.12) scale(0.068 -0.068)">
+<use xlink:href="#HiraginoSansGB-W3-2d"/>
+<use xlink:href="#HiraginoSansGB-W3-32" transform="translate(35.8 0)"/>
+</g>
+</g>
+</g>
+<g id="ytick_3">
+<g id="line2d_11">
+<path d="M 18.64 63.18 
+L 141.98 63.18 
+" clip-path="url(#p9354035755)" style="fill: none; stroke: #e4e4e4; stroke-width: 0.5; stroke-linecap: square"/>
+</g>
+<g id="line2d_12"/>
+<g id="text_9">
+<g style="fill: #666666" transform="translate(8.24 65.78) scale(0.068 -0.068)">
+<use xlink:href="#HiraginoSansGB-W3-2d"/>
+<use xlink:href="#HiraginoSansGB-W3-31" transform="translate(35.8 0)"/>
+</g>
+</g>
+</g>
+<g id="ytick_4">
+<g id="line2d_13">
+<path d="M 18.64 42.84 
+L 141.98 42.84 
+" clip-path="url(#p9354035755)" style="fill: none; stroke: #e4e4e4; stroke-width: 0.5; stroke-linecap: square"/>
+</g>
+<g id="line2d_14"/>
+<g id="text_10">
+<g style="fill: #666666" transform="translate(10.67 45.44) scale(0.068 -0.068)">
+<use xlink:href="#HiraginoSansGB-W3-30"/>
+</g>
+</g>
+</g>
+</g>
+<g id="line2d_15">
+<path d="M 18.64 42.84 
+L 141.98 42.84 
+" clip-path="url(#p9354035755)" style="fill: none; stroke: #9a9a9a; stroke-width: 0.6; stroke-linecap: square"/>
+</g>
+<g id="patch_3">
+<path d="M 18.64 112.31 
+L 18.64 38.47 
+" style="fill: none; stroke: #b5b5b5; stroke-width: 0.6; stroke-linejoin: miter; stroke-linecap: square"/>
+</g>
+<g id="patch_4">
+<path d="M 18.64 112.31 
+L 141.98 112.31 
+" style="fill: none; stroke: #b5b5b5; stroke-width: 0.6; stroke-linejoin: miter; stroke-linecap: square"/>
+</g>
+<g id="line2d_16">
+<path d="M 24.24 42.84 
+L 28.92 62.31 
+L 33.59 73.05 
+L 38.26 77.54 
+L 42.93 77.65 
+L 47.61 74.84 
+L 52.28 70.85 
+L 56.95 66.19 
+L 61.62 61.28 
+L 66.29 56.5 
+L 70.97 52.77 
+L 75.64 49.93 
+L 80.31 47.8 
+L 84.98 46.23 
+L 89.65 45.09 
+L 94.33 44.27 
+L 99 43.68 
+L 103.67 43.27 
+L 108.34 42.99 
+L 113.02 42.79 
+L 117.69 42.65 
+L 122.36 42.55 
+L 127.03 42.48 
+L 131.7 42.43 
+L 136.38 42.4 
+" clip-path="url(#p9354035755)" style="fill: none; stroke: #257de0; stroke-width: 1.5; stroke-linecap: square"/>
+</g>
+<g id="text_11">
+<g style="fill: #191919" transform="translate(18.64 32.47) scale(0.08 -0.08)">
+<defs>
+<path id="HiraginoSansGB-W3-5229" d="M 1715 3539 
+L 1050 3539 
+C 742 3539 589 3546 442 3578 
+L 442 3142 
+C 614 3168 787 3181 1043 3181 
+L 1651 3181 
+C 1574 2938 1472 2701 1286 2342 
+C 1005 1811 730 1453 288 1037 
+C 390 934 461 838 550 672 
+C 1126 1293 1440 1805 1741 2611 
+C 1715 2118 1709 1882 1709 1523 
+L 1709 275 
+C 1709 -70 1696 -282 1664 -506 
+L 2138 -506 
+C 2106 -320 2099 -115 2099 275 
+L 2099 2528 
+C 2131 2490 2208 2394 2637 1843 
+C 2810 1619 2810 1619 2925 1434 
+L 3232 1702 
+C 2880 2157 2765 2278 2099 2970 
+L 2099 3181 
+L 2714 3181 
+C 2970 3181 3123 3174 3283 3149 
+L 3283 3571 
+C 3117 3546 2950 3539 2726 3539 
+L 2099 3539 
+L 2099 4538 
+C 2419 4627 2643 4704 2938 4813 
+C 3053 4851 3053 4851 3194 4902 
+L 2906 5242 
+C 2797 5171 2720 5133 2490 5056 
+C 1760 4794 1248 4672 461 4570 
+C 550 4442 595 4352 646 4205 
+C 1056 4275 1472 4365 1715 4429 
+L 1715 3539 
+z
+M 3731 4858 
+C 3757 4659 3770 4486 3770 4128 
+L 3770 1658 
+C 3770 1229 3763 1094 3738 915 
+L 4211 915 
+C 4186 1094 4179 1222 4179 1658 
+L 4179 4128 
+C 4179 4499 4186 4653 4211 4858 
+L 3731 4858 
+z
+M 5299 5216 
+C 5325 5011 5338 4774 5338 4410 
+L 5338 218 
+C 5338 58 5293 26 5037 26 
+C 4813 26 4557 45 4205 83 
+C 4275 -77 4307 -173 4339 -339 
+C 4557 -352 4794 -358 4986 -358 
+C 5606 -358 5754 -250 5754 205 
+L 5754 4410 
+C 5754 4768 5766 5005 5798 5216 
+L 5299 5216 
+z
+" transform="scale(0.01562)"/>
+<path id="HiraginoSansGB-W3-7387" d="M 2848 4448 
+C 2714 4224 2637 4109 2477 3910 
+C 2298 3680 2202 3610 2016 3546 
+L 2099 3226 
+C 2202 3232 2202 3232 2317 3251 
+C 2490 3270 2490 3270 2726 3283 
+C 2861 3290 2970 3302 3200 3322 
+C 2835 2906 2630 2701 2419 2534 
+C 2182 2355 2093 2310 1862 2253 
+L 1939 1914 
+C 2080 1926 2080 1926 2246 1952 
+C 2643 2016 2720 2022 3078 2054 
+C 3558 2099 3558 2099 4102 2163 
+C 4179 2054 4224 1971 4371 1722 
+L 4691 1971 
+C 4512 2246 4205 2630 3802 3059 
+L 3507 2835 
+C 3693 2675 3757 2611 3885 2464 
+C 3552 2413 3437 2400 2714 2336 
+C 3078 2669 3270 2861 3437 3066 
+C 3962 3699 3962 3699 4173 3949 
+L 3834 4154 
+C 3648 3885 3552 3750 3482 3661 
+C 3277 3642 3277 3642 2989 3616 
+C 2790 3597 2790 3597 2630 3578 
+C 2906 3885 2906 3885 3302 4448 
+L 5427 4448 
+C 5677 4448 5875 4435 6061 4416 
+L 6061 4858 
+C 5882 4832 5683 4819 5395 4819 
+L 3437 4819 
+C 3283 5101 3270 5114 3059 5382 
+L 2720 5222 
+C 2816 5107 2893 4998 3002 4819 
+L 1069 4819 
+C 781 4819 589 4832 403 4858 
+L 403 4416 
+C 589 4435 794 4448 1037 4448 
+L 2848 4448 
+z
+M 3334 998 
+L 5408 998 
+C 5677 998 5888 986 6074 960 
+L 6074 1414 
+C 5901 1389 5670 1370 5440 1370 
+L 3334 1370 
+L 3334 1472 
+C 3334 1658 3341 1773 3360 1888 
+L 2899 1888 
+C 2918 1766 2925 1651 2925 1478 
+L 2925 1370 
+L 966 1370 
+C 736 1370 486 1389 326 1414 
+L 326 960 
+C 544 986 723 998 986 998 
+L 2925 998 
+L 2925 32 
+C 2925 -173 2912 -326 2880 -525 
+L 3379 -525 
+C 3347 -346 3334 -179 3334 32 
+L 3334 998 
+z
+M 634 3942 
+C 1030 3642 1171 3501 1523 3078 
+L 1818 3347 
+C 1510 3686 1293 3885 922 4179 
+L 634 3942 
+z
+M 563 1773 
+C 704 1850 736 1869 832 1914 
+C 992 1997 1043 2022 1171 2093 
+C 1478 2266 1670 2394 2029 2662 
+L 1869 2982 
+C 1370 2586 864 2310 371 2163 
+L 563 1773 
+z
+M 5293 4205 
+C 4973 3834 4717 3603 4282 3322 
+L 4550 3059 
+C 4979 3360 5261 3603 5594 3962 
+L 5293 4205 
+z
+M 4467 2714 
+C 4986 2374 5274 2144 5658 1734 
+L 5933 2054 
+C 5498 2438 5242 2630 4717 2957 
+L 4467 2714 
+z
+" transform="scale(0.01562)"/>
+<path id="HiraginoSansGB-W3-56fa" d="M 3360 3622 
+L 3360 3942 
+C 3360 4198 3366 4333 3392 4480 
+L 2944 4480 
+C 2970 4326 2976 4186 2976 3942 
+L 2976 3622 
+L 1926 3622 
+C 1645 3622 1510 3629 1344 3654 
+L 1344 3251 
+C 1504 3277 1658 3283 1926 3283 
+L 2976 3283 
+L 2976 2477 
+L 2458 2477 
+C 2176 2477 2029 2483 1875 2502 
+C 1894 2342 1901 2202 1901 2010 
+L 1901 1235 
+C 1901 1037 1894 915 1875 749 
+C 2048 762 2234 768 2464 768 
+L 3936 768 
+C 4166 768 4352 762 4531 749 
+C 4512 877 4506 1018 4506 1235 
+L 4506 1990 
+C 4506 2214 4512 2336 4531 2502 
+C 4371 2483 4192 2477 3917 2477 
+L 3360 2477 
+L 3360 3283 
+L 4512 3283 
+C 4774 3283 4947 3277 5114 3251 
+L 5114 3654 
+C 4928 3629 4787 3622 4506 3622 
+L 3360 3622 
+z
+M 4122 2144 
+L 4122 1107 
+L 2278 1107 
+L 2278 2144 
+L 4122 2144 
+z
+M 5862 -493 
+C 5837 -320 5824 -122 5824 269 
+L 5824 4282 
+C 5824 4608 5837 4838 5862 5069 
+C 5638 5043 5421 5037 5101 5037 
+L 1312 5037 
+C 992 5037 781 5043 563 5069 
+C 589 4826 602 4602 602 4282 
+L 602 275 
+C 602 -96 589 -307 563 -493 
+L 1011 -493 
+L 1011 -109 
+L 5414 -109 
+L 5414 -493 
+L 5862 -493 
+z
+M 1011 4672 
+L 5414 4672 
+L 5414 256 
+L 1011 256 
+L 1011 4672 
+z
+" transform="scale(0.01562)"/>
+<path id="HiraginoSansGB-W3-5b9a" d="M 3507 4576 
+C 3386 4870 3226 5152 3046 5395 
+L 2707 5210 
+C 2867 4998 2989 4800 3091 4576 
+L 1203 4576 
+C 947 4576 762 4582 557 4602 
+C 576 4480 582 4333 582 4166 
+L 582 3763 
+C 582 3565 576 3450 557 3309 
+L 979 3309 
+L 979 4205 
+L 5446 4205 
+L 5446 3309 
+L 5862 3309 
+C 5843 3443 5837 3571 5837 3763 
+L 5837 4166 
+C 5837 4346 5843 4467 5862 4602 
+C 5658 4582 5472 4576 5222 4576 
+L 3507 4576 
+z
+M 3034 3072 
+L 3034 352 
+C 2733 467 2528 582 2342 742 
+C 2112 954 2016 1082 1837 1446 
+C 1882 1600 1978 1958 2010 2125 
+C 2067 2374 2067 2374 2086 2458 
+L 1638 2547 
+C 1638 2528 1638 2509 1638 2502 
+C 1638 2112 1478 1491 1248 1024 
+C 1030 570 826 301 384 -115 
+C 563 -237 608 -282 717 -416 
+C 1203 90 1421 416 1690 1037 
+C 2022 358 2656 -26 3654 -166 
+C 3981 -211 4102 -218 5005 -218 
+C 5197 -218 5414 -211 5830 -205 
+C 5856 -19 5888 83 5971 243 
+C 5421 205 5018 186 4467 186 
+C 4013 186 3667 205 3430 250 
+L 3430 1670 
+L 4666 1670 
+C 4928 1670 5094 1664 5280 1632 
+L 5280 2067 
+C 5114 2042 4941 2029 4666 2029 
+L 3430 2029 
+L 3430 3072 
+L 4550 3072 
+C 4832 3072 5005 3059 5184 3034 
+L 5184 3475 
+C 5011 3450 4832 3437 4550 3437 
+L 1901 3437 
+C 1619 3437 1440 3450 1267 3475 
+L 1267 3034 
+C 1459 3059 1626 3072 1901 3072 
+L 3034 3072 
+z
+" transform="scale(0.01562)"/>
+<path id="HiraginoSansGB-W3-ff1a" d="M 1722 3488 
+L 1088 3488 
+L 1088 2854 
+L 1722 2854 
+L 1722 3488 
+z
+M 1722 38 
+L 1722 672 
+L 1088 672 
+L 1088 38 
+L 1722 38 
+z
+" transform="scale(0.01562)"/>
+<path id="HiraginoSansGB-W3-4ea7" d="M 3501 4800 
+C 3456 4870 3456 4870 3450 4883 
+C 3213 5280 3213 5280 3098 5434 
+L 2746 5229 
+C 2842 5107 2842 5107 3027 4800 
+L 1370 4800 
+C 1062 4800 890 4813 717 4838 
+L 717 4422 
+C 915 4442 1062 4448 1363 4448 
+L 1990 4448 
+C 2131 4134 2170 4006 2323 3373 
+L 1542 3373 
+C 1152 3373 1011 3379 838 3405 
+C 858 3206 864 3072 864 2822 
+C 864 2010 819 1472 717 954 
+C 621 486 499 205 230 -192 
+C 371 -294 422 -352 544 -518 
+C 864 -26 992 301 1114 902 
+C 1229 1491 1261 1850 1267 3014 
+L 5146 3014 
+C 5549 3014 5722 3008 5933 2982 
+L 5933 3411 
+C 5715 3386 5523 3373 5152 3373 
+L 4282 3373 
+C 4410 3622 4474 3776 4602 4186 
+C 4646 4314 4659 4365 4691 4448 
+L 5197 4448 
+C 5498 4448 5658 4442 5875 4422 
+L 5875 4838 
+C 5683 4813 5504 4800 5197 4800 
+L 3501 4800 
+z
+M 2746 3373 
+C 2694 3539 2669 3622 2598 3872 
+C 2515 4192 2477 4307 2413 4448 
+L 4250 4448 
+C 4224 4365 4211 4333 4154 4134 
+C 4026 3706 3974 3571 3866 3373 
+L 2746 3373 
+z
+" transform="scale(0.01562)"/>
+<path id="HiraginoSansGB-W3-51fa" d="M 2944 3091 
+L 1382 3091 
+L 1382 4294 
+C 1382 4493 1389 4634 1408 4768 
+L 928 4768 
+C 947 4589 960 4435 960 4275 
+L 960 3008 
+C 960 2899 954 2803 947 2682 
+C 1082 2688 1229 2694 1344 2694 
+L 2944 2694 
+L 2944 294 
+L 1120 294 
+L 1120 1568 
+C 1120 1818 1126 1958 1152 2118 
+L 666 2118 
+C 691 1958 698 1792 698 1549 
+L 698 339 
+C 698 154 691 26 672 -134 
+C 826 -115 973 -109 1178 -109 
+L 5280 -109 
+L 5280 -480 
+L 5741 -480 
+C 5715 -314 5702 -173 5702 58 
+L 5702 1549 
+C 5702 1798 5709 1952 5734 2118 
+L 5248 2118 
+C 5274 1958 5280 1798 5280 1574 
+L 5280 294 
+L 3373 294 
+L 3373 2694 
+L 5094 2694 
+C 5216 2694 5363 2688 5491 2682 
+C 5485 2790 5478 2880 5478 3008 
+L 5478 4282 
+C 5478 4461 5485 4582 5510 4768 
+L 5030 4768 
+C 5050 4621 5056 4480 5056 4301 
+L 5056 3091 
+L 3373 3091 
+L 3373 4710 
+C 3373 4979 3386 5114 3418 5293 
+L 2899 5293 
+C 2931 5146 2944 4998 2944 4710 
+L 2944 3091 
+z
+" transform="scale(0.01562)"/>
+<path id="HiraginoSansGB-W3-ff08" d="M 6157 -518 
+C 5619 26 5408 314 5184 806 
+C 4954 1318 4838 1850 4838 2432 
+C 4838 3014 4954 3546 5184 4058 
+C 5408 4550 5619 4838 6157 5382 
+L 5587 5382 
+C 5107 4832 4909 4525 4698 4006 
+C 4486 3494 4390 2989 4390 2432 
+C 4390 1875 4486 1370 4698 858 
+C 4909 339 5107 32 5587 -518 
+L 6157 -518 
+z
+" transform="scale(0.01562)"/>
+<path id="HiraginoSansGB-W3-25" d="M 1382 2266 
+C 1683 2266 1946 2368 2138 2554 
+C 2368 2778 2490 3155 2490 3629 
+C 2490 4493 2080 4992 1382 4992 
+C 678 4992 269 4486 269 3629 
+C 269 3155 390 2778 621 2554 
+C 813 2368 1075 2266 1382 2266 
+z
+M 1382 4614 
+C 1818 4614 2061 4262 2061 3629 
+C 2061 3002 1811 2643 1382 2643 
+C 947 2643 698 3002 698 3629 
+C 698 4256 941 4614 1382 4614 
+z
+M 736 134 
+L 1005 -83 
+L 4883 4826 
+L 4614 5030 
+L 736 134 
+z
+M 4243 -45 
+C 4544 -45 4806 58 4998 243 
+C 5229 467 5350 838 5350 1312 
+C 5350 2176 4947 2675 4243 2675 
+C 3539 2675 3130 2176 3130 1312 
+C 3130 845 3251 467 3482 243 
+C 3674 51 3936 -45 4243 -45 
+z
+M 4243 2298 
+C 4678 2298 4922 1946 4922 1312 
+C 4922 691 4672 333 4243 333 
+C 3808 333 3558 691 3558 1312 
+C 3558 1946 3802 2298 4243 2298 
+z
+" transform="scale(0.01562)"/>
+<path id="HiraginoSansGB-W3-ff09" d="M 813 -518 
+C 1293 32 1491 339 1702 858 
+C 1914 1370 2010 1875 2010 2432 
+C 2010 2989 1914 3494 1702 4006 
+C 1491 4525 1293 4832 813 5382 
+L 243 5382 
+C 781 4845 992 4550 1216 4058 
+C 1446 3546 1562 3014 1562 2432 
+C 1562 1850 1446 1318 1216 806 
+C 992 314 781 19 243 -518 
+L 813 -518 
+z
+" transform="scale(0.01562)"/>
+</defs>
+<use xlink:href="#HiraginoSansGB-W3-5229"/>
+<use xlink:href="#HiraginoSansGB-W3-7387" transform="translate(100 0)"/>
+<use xlink:href="#HiraginoSansGB-W3-56fa" transform="translate(200 0)"/>
+<use xlink:href="#HiraginoSansGB-W3-5b9a" transform="translate(300 0)"/>
+<use xlink:href="#HiraginoSansGB-W3-ff1a" transform="translate(400 0)"/>
+<use xlink:href="#HiraginoSansGB-W3-4ea7" transform="translate(500 0)"/>
+<use xlink:href="#HiraginoSansGB-W3-51fa" transform="translate(600 0)"/>
+<use xlink:href="#HiraginoSansGB-W3-ff08" transform="translate(700 0)"/>
+<use xlink:href="#HiraginoSansGB-W3-25" transform="translate(800 0)"/>
+<use xlink:href="#HiraginoSansGB-W3-ff09" transform="translate(887.9 0)"/>
+</g>
+</g>
+<g id="line2d_17">
+<path d="M 24.24 42.84 
+L 28.92 82.3 
+L 33.59 102.09 
+L 38.26 108.96 
+L 42.93 107.52 
+L 47.61 101.04 
+L 52.28 92.43 
+L 56.95 82.95 
+L 61.62 73.52 
+L 66.29 64.79 
+L 70.97 57.93 
+L 75.64 52.79 
+L 80.31 49.08 
+L 84.98 46.51 
+L 89.65 44.79 
+L 94.33 43.69 
+L 99 43.01 
+L 103.67 42.62 
+L 108.34 42.4 
+L 113.02 42.3 
+L 117.69 42.25 
+L 122.36 42.24 
+L 127.03 42.24 
+L 131.7 42.25 
+L 136.38 42.26 
+" clip-path="url(#p9354035755)" style="fill: none; stroke-dasharray: 6.3,2.4; stroke-dashoffset: 0; stroke: #f47230; stroke-width: 1.5"/>
+<defs>
+<path id="mf8fb750184" d="M 0 1.85 
+C 0.49062 1.85 0.96122 1.66 1.31 1.31 
+C 1.66 0.96122 1.85 0.49062 1.85 0 
+C 1.85 -0.4906 1.66 -0.9612 1.31 -1.31 
+C 0.96122 -1.66 0.49062 -1.85 0 -1.85 
+C -0.4906 -1.85 -0.9612 -1.66 -1.31 -1.31 
+C -1.66 -0.9612 -1.85 -0.4906 -1.85 0 
+C -1.85 0.49062 -1.66 0.96122 -1.31 1.31 
+C -0.9612 1.66 -0.4906 1.85 0 1.85 
+z
+" style="stroke: #f47230; stroke-width: 0.9"/>
+</defs>
+<g clip-path="url(#p9354035755)">
+<use xlink:href="#mf8fb750184" x="28.92" y="82.3" style="fill: #ffffff; stroke: #f47230; stroke-width: 0.9"/>
+<use xlink:href="#mf8fb750184" x="47.61" y="101.04" style="fill: #ffffff; stroke: #f47230; stroke-width: 0.9"/>
+<use xlink:href="#mf8fb750184" x="66.29" y="64.79" style="fill: #ffffff; stroke: #f47230; stroke-width: 0.9"/>
+<use xlink:href="#mf8fb750184" x="84.98" y="46.51" style="fill: #ffffff; stroke: #f47230; stroke-width: 0.9"/>
+<use xlink:href="#mf8fb750184" x="103.67" y="42.62" style="fill: #ffffff; stroke: #f47230; stroke-width: 0.9"/>
+<use xlink:href="#mf8fb750184" x="122.36" y="42.24" style="fill: #ffffff; stroke: #f47230; stroke-width: 0.9"/>
+</g>
+</g>
+</g>
+<g id="axes_2">
+<g id="patch_5">
+<path d="M 163.14 112.31 
+L 286.49 112.31 
+L 286.49 38.47 
+L 163.14 38.47 
+L 163.14 112.31 
+z
+" style="fill: none"/>
+</g>
+<g id="matplotlib.axis_3">
+<g id="xtick_7">
+<g id="line2d_18">
+<g>
+<use xlink:href="#ma866cd8be5" x="168.75" y="112.31" style="fill: #666666; stroke: #666666; stroke-width: 0.5"/>
+</g>
+</g>
+<g id="text_12">
+<g style="fill: #666666" transform="translate(166.52 123.42) scale(0.068 -0.068)">
+<use xlink:href="#HiraginoSansGB-W3-30"/>
+</g>
+</g>
+</g>
+<g id="xtick_8">
+<g id="line2d_19">
+<g>
+<use xlink:href="#ma866cd8be5" x="192.11" y="112.31" style="fill: #666666; stroke: #666666; stroke-width: 0.5"/>
+</g>
+</g>
+<g id="text_13">
+<g style="fill: #666666" transform="translate(189.88 123.42) scale(0.068 -0.068)">
+<use xlink:href="#HiraginoSansGB-W3-35"/>
+</g>
+</g>
+</g>
+<g id="xtick_9">
+<g id="line2d_20">
+<g>
+<use xlink:href="#ma866cd8be5" x="215.47" y="112.31" style="fill: #666666; stroke: #666666; stroke-width: 0.5"/>
+</g>
+</g>
+<g id="text_14">
+<g style="fill: #666666" transform="translate(211 123.42) scale(0.068 -0.068)">
+<use xlink:href="#HiraginoSansGB-W3-31"/>
+<use xlink:href="#HiraginoSansGB-W3-30" transform="translate(65.7 0)"/>
+</g>
+</g>
+</g>
+<g id="xtick_10">
+<g id="line2d_21">
+<g>
+<use xlink:href="#ma866cd8be5" x="238.83" y="112.31" style="fill: #666666; stroke: #666666; stroke-width: 0.5"/>
+</g>
+</g>
+<g id="text_15">
+<g style="fill: #666666" transform="translate(234.36 123.42) scale(0.068 -0.068)">
+<use xlink:href="#HiraginoSansGB-W3-31"/>
+<use xlink:href="#HiraginoSansGB-W3-35" transform="translate(65.7 0)"/>
+</g>
+</g>
+</g>
+<g id="xtick_11">
+<g id="line2d_22">
+<g>
+<use xlink:href="#ma866cd8be5" x="262.19" y="112.31" style="fill: #666666; stroke: #666666; stroke-width: 0.5"/>
+</g>
+</g>
+<g id="text_16">
+<g style="fill: #666666" transform="translate(257.72 123.42) scale(0.068 -0.068)">
+<use xlink:href="#HiraginoSansGB-W3-32"/>
+<use xlink:href="#HiraginoSansGB-W3-30" transform="translate(65.7 0)"/>
+</g>
+</g>
+</g>
+<g id="xtick_12">
+<g id="line2d_23">
+<g>
+<use xlink:href="#ma866cd8be5" x="285.55" y="112.31" style="fill: #666666; stroke: #666666; stroke-width: 0.5"/>
+</g>
+</g>
+<g id="text_17">
+<g style="fill: #666666" transform="translate(281.09 123.42) scale(0.068 -0.068)">
+<use xlink:href="#HiraginoSansGB-W3-32"/>
+<use xlink:href="#HiraginoSansGB-W3-35" transform="translate(65.7 0)"/>
+</g>
+</g>
+</g>
+</g>
+<g id="matplotlib.axis_4">
+<g id="ytick_5">
+<g id="line2d_24">
+<path d="M 163.14 107.09 
+L 286.49 107.09 
+" clip-path="url(#p97cf08f548)" style="fill: none; stroke: #e4e4e4; stroke-width: 0.5; stroke-linecap: square"/>
+</g>
+<g id="line2d_25"/>
+<g id="text_18">
+<g style="fill: #666666" transform="translate(152.74 109.69) scale(0.068 -0.068)">
+<use xlink:href="#HiraginoSansGB-W3-2d"/>
+<use xlink:href="#HiraginoSansGB-W3-33" transform="translate(35.8 0)"/>
+</g>
+</g>
+</g>
+<g id="ytick_6">
+<g id="line2d_26">
+<path d="M 163.14 87.47 
+L 286.49 87.47 
+" clip-path="url(#p97cf08f548)" style="fill: none; stroke: #e4e4e4; stroke-width: 0.5; stroke-linecap: square"/>
+</g>
+<g id="line2d_27"/>
+<g id="text_19">
+<g style="fill: #666666" transform="translate(152.74 90.07) scale(0.068 -0.068)">
+<use xlink:href="#HiraginoSansGB-W3-2d"/>
+<use xlink:href="#HiraginoSansGB-W3-32" transform="translate(35.8 0)"/>
+</g>
+</g>
+</g>
+<g id="ytick_7">
+<g id="line2d_28">
+<path d="M 163.14 67.85 
+L 286.49 67.85 
+" clip-path="url(#p97cf08f548)" style="fill: none; stroke: #e4e4e4; stroke-width: 0.5; stroke-linecap: square"/>
+</g>
+<g id="line2d_29"/>
+<g id="text_20">
+<g style="fill: #666666" transform="translate(152.74 70.45) scale(0.068 -0.068)">
+<use xlink:href="#HiraginoSansGB-W3-2d"/>
+<use xlink:href="#HiraginoSansGB-W3-31" transform="translate(35.8 0)"/>
+</g>
+</g>
+</g>
+<g id="ytick_8">
+<g id="line2d_30">
+<path d="M 163.14 48.23 
+L 286.49 48.23 
+" clip-path="url(#p97cf08f548)" style="fill: none; stroke: #e4e4e4; stroke-width: 0.5; stroke-linecap: square"/>
+</g>
+<g id="line2d_31"/>
+<g id="text_21">
+<g style="fill: #666666" transform="translate(155.17 50.83) scale(0.068 -0.068)">
+<use xlink:href="#HiraginoSansGB-W3-30"/>
+</g>
+</g>
+</g>
+</g>
+<g id="line2d_32">
+<path d="M 163.14 48.23 
+L 286.49 48.23 
+" clip-path="url(#p97cf08f548)" style="fill: none; stroke: #9a9a9a; stroke-width: 0.6; stroke-linecap: square"/>
+</g>
+<g id="patch_6">
+<path d="M 163.14 112.31 
+L 163.14 38.47 
+" style="fill: none; stroke: #b5b5b5; stroke-width: 0.6; stroke-linejoin: miter; stroke-linecap: square"/>
+</g>
+<g id="patch_7">
+<path d="M 163.14 112.31 
+L 286.49 112.31 
+" style="fill: none; stroke: #b5b5b5; stroke-width: 0.6; stroke-linejoin: miter; stroke-linecap: square"/>
+</g>
+<g id="line2d_33">
+<path d="M 168.75 48.23 
+L 173.42 70.08 
+L 178.09 81.91 
+L 182.77 86.63 
+L 187.44 86.36 
+L 192.11 82.8 
+L 196.78 77.9 
+L 201.45 72.27 
+L 206.13 66.39 
+L 210.8 60.7 
+L 215.47 56.27 
+L 220.14 52.89 
+L 224.81 50.36 
+L 229.49 48.51 
+L 234.16 47.18 
+L 238.83 46.25 
+L 243.5 45.6 
+L 248.18 45.17 
+L 252.85 44.9 
+L 257.52 44.73 
+L 262.19 44.65 
+L 266.86 44.61 
+L 271.54 44.62 
+L 276.21 44.65 
+L 280.88 44.69 
+" clip-path="url(#p97cf08f548)" style="fill: none; stroke: #257de0; stroke-width: 1.5; stroke-linecap: square"/>
+</g>
+<g id="text_22">
+<g style="fill: #191919" transform="translate(163.14 32.47) scale(0.08 -0.08)">
+<defs>
+<path id="HiraginoSansGB-W3-5de5" d="M 3386 4224 
+L 4928 4224 
+C 5229 4224 5434 4211 5664 4186 
+L 5664 4672 
+C 5453 4646 5254 4634 4922 4634 
+L 1517 4634 
+C 1178 4634 979 4646 774 4672 
+L 774 4186 
+C 998 4211 1210 4224 1510 4224 
+L 2925 4224 
+L 2925 570 
+L 1120 570 
+C 781 570 582 582 365 614 
+L 365 115 
+C 589 147 794 160 1114 160 
+L 5318 160 
+C 5638 160 5862 147 6067 115 
+L 6067 614 
+C 5850 582 5651 570 5318 570 
+L 3386 570 
+L 3386 4224 
+z
+" transform="scale(0.01562)"/>
+<path id="HiraginoSansGB-W3-65f6" d="M 5254 3418 
+L 5466 3418 
+C 5670 3418 5875 3411 6074 3392 
+L 6074 3827 
+C 5907 3802 5722 3789 5459 3789 
+L 5254 3789 
+L 5254 4525 
+C 5254 4838 5267 5056 5293 5274 
+L 4800 5274 
+C 4832 5088 4845 4826 4845 4525 
+L 4845 3789 
+L 3232 3789 
+C 2963 3789 2733 3802 2566 3827 
+L 2566 3379 
+C 2733 3405 2982 3418 3245 3418 
+L 4845 3418 
+L 4845 256 
+C 4845 115 4787 90 4525 90 
+C 4224 90 4038 109 3648 166 
+C 3718 6 3750 -90 3770 -269 
+C 4064 -294 4288 -307 4550 -307 
+C 5120 -307 5254 -205 5254 218 
+L 5254 3418 
+z
+M 2842 2624 
+C 3226 2170 3488 1773 3763 1197 
+L 4115 1453 
+C 3814 2003 3590 2323 3162 2835 
+L 2842 2624 
+z
+M 486 589 
+C 486 320 480 128 454 -90 
+L 883 -90 
+L 883 512 
+L 1914 512 
+L 1914 147 
+L 2330 147 
+C 2310 352 2304 480 2304 704 
+L 2304 4262 
+C 2304 4557 2310 4710 2323 4858 
+C 2176 4845 2016 4838 1741 4838 
+L 1050 4838 
+C 781 4838 602 4845 467 4858 
+C 486 4602 486 4499 486 4243 
+L 486 589 
+z
+M 883 4480 
+L 1914 4480 
+L 1914 2938 
+L 883 2938 
+L 883 4480 
+z
+M 883 2579 
+L 1914 2579 
+L 1914 870 
+L 883 870 
+L 883 2579 
+z
+" transform="scale(0.01562)"/>
+</defs>
+<use xlink:href="#HiraginoSansGB-W3-5229"/>
+<use xlink:href="#HiraginoSansGB-W3-7387" transform="translate(100 0)"/>
+<use xlink:href="#HiraginoSansGB-W3-56fa" transform="translate(200 0)"/>
+<use xlink:href="#HiraginoSansGB-W3-5b9a" transform="translate(300 0)"/>
+<use xlink:href="#HiraginoSansGB-W3-ff1a" transform="translate(400 0)"/>
+<use xlink:href="#HiraginoSansGB-W3-5de5" transform="translate(500 0)"/>
+<use xlink:href="#HiraginoSansGB-W3-65f6" transform="translate(600 0)"/>
+<use xlink:href="#HiraginoSansGB-W3-ff08" transform="translate(700 0)"/>
+<use xlink:href="#HiraginoSansGB-W3-25" transform="translate(800 0)"/>
+<use xlink:href="#HiraginoSansGB-W3-ff09" transform="translate(887.9 0)"/>
+</g>
+</g>
+<g id="line2d_34">
+<path d="M 168.75 48.23 
+L 173.42 83.52 
+L 178.09 102.11 
+L 182.77 108.96 
+L 187.44 107.79 
+L 192.11 101.47 
+L 196.78 92.85 
+L 201.45 83.2 
+L 206.13 73.47 
+L 210.8 64.37 
+L 215.47 57.23 
+L 220.14 51.9 
+L 224.81 48.09 
+L 229.49 45.48 
+L 234.16 43.79 
+L 238.83 42.76 
+L 243.5 42.18 
+L 248.18 41.91 
+L 252.85 41.83 
+L 257.52 41.87 
+L 262.19 41.98 
+L 266.86 42.12 
+L 271.54 42.28 
+L 276.21 42.44 
+L 280.88 42.6 
+" clip-path="url(#p97cf08f548)" style="fill: none; stroke-dasharray: 6.3,2.4; stroke-dashoffset: 0; stroke: #f47230; stroke-width: 1.5"/>
+<g clip-path="url(#p97cf08f548)">
+<use xlink:href="#mf8fb750184" x="173.42" y="83.52" style="fill: #ffffff; stroke: #f47230; stroke-width: 0.9"/>
+<use xlink:href="#mf8fb750184" x="192.11" y="101.47" style="fill: #ffffff; stroke: #f47230; stroke-width: 0.9"/>
+<use xlink:href="#mf8fb750184" x="210.8" y="64.37" style="fill: #ffffff; stroke: #f47230; stroke-width: 0.9"/>
+<use xlink:href="#mf8fb750184" x="229.49" y="45.48" style="fill: #ffffff; stroke: #f47230; stroke-width: 0.9"/>
+<use xlink:href="#mf8fb750184" x="248.18" y="41.91" style="fill: #ffffff; stroke: #f47230; stroke-width: 0.9"/>
+<use xlink:href="#mf8fb750184" x="266.86" y="42.12" style="fill: #ffffff; stroke: #f47230; stroke-width: 0.9"/>
+</g>
+</g>
+</g>
+<g id="axes_3">
+<g id="patch_8">
+<path d="M 307.65 112.31 
+L 430.99 112.31 
+L 430.99 38.47 
+L 307.65 38.47 
+L 307.65 112.31 
+z
+" style="fill: none"/>
+</g>
+<g id="matplotlib.axis_5">
+<g id="xtick_13">
+<g id="line2d_35">
+<g>
+<use xlink:href="#ma866cd8be5" x="313.25" y="112.31" style="fill: #666666; stroke: #666666; stroke-width: 0.5"/>
+</g>
+</g>
+<g id="text_23">
+<g style="fill: #666666" transform="translate(311.02 123.42) scale(0.068 -0.068)">
+<use xlink:href="#HiraginoSansGB-W3-30"/>
+</g>
+</g>
+</g>
+<g id="xtick_14">
+<g id="line2d_36">
+<g>
+<use xlink:href="#ma866cd8be5" x="336.61" y="112.31" style="fill: #666666; stroke: #666666; stroke-width: 0.5"/>
+</g>
+</g>
+<g id="text_24">
+<g style="fill: #666666" transform="translate(334.38 123.42) scale(0.068 -0.068)">
+<use xlink:href="#HiraginoSansGB-W3-35"/>
+</g>
+</g>
+</g>
+<g id="xtick_15">
+<g id="line2d_37">
+<g>
+<use xlink:href="#ma866cd8be5" x="359.98" y="112.31" style="fill: #666666; stroke: #666666; stroke-width: 0.5"/>
+</g>
+</g>
+<g id="text_25">
+<g style="fill: #666666" transform="translate(355.51 123.42) scale(0.068 -0.068)">
+<use xlink:href="#HiraginoSansGB-W3-31"/>
+<use xlink:href="#HiraginoSansGB-W3-30" transform="translate(65.7 0)"/>
+</g>
+</g>
+</g>
+<g id="xtick_16">
+<g id="line2d_38">
+<g>
+<use xlink:href="#ma866cd8be5" x="383.34" y="112.31" style="fill: #666666; stroke: #666666; stroke-width: 0.5"/>
+</g>
+</g>
+<g id="text_26">
+<g style="fill: #666666" transform="translate(378.87 123.42) scale(0.068 -0.068)">
+<use xlink:href="#HiraginoSansGB-W3-31"/>
+<use xlink:href="#HiraginoSansGB-W3-35" transform="translate(65.7 0)"/>
+</g>
+</g>
+</g>
+<g id="xtick_17">
+<g id="line2d_39">
+<g>
+<use xlink:href="#ma866cd8be5" x="406.7" y="112.31" style="fill: #666666; stroke: #666666; stroke-width: 0.5"/>
+</g>
+</g>
+<g id="text_27">
+<g style="fill: #666666" transform="translate(402.23 123.42) scale(0.068 -0.068)">
+<use xlink:href="#HiraginoSansGB-W3-32"/>
+<use xlink:href="#HiraginoSansGB-W3-30" transform="translate(65.7 0)"/>
+</g>
+</g>
+</g>
+<g id="xtick_18">
+<g id="line2d_40">
+<g>
+<use xlink:href="#ma866cd8be5" x="430.06" y="112.31" style="fill: #666666; stroke: #666666; stroke-width: 0.5"/>
+</g>
+</g>
+<g id="text_28">
+<g style="fill: #666666" transform="translate(425.59 123.42) scale(0.068 -0.068)">
+<use xlink:href="#HiraginoSansGB-W3-32"/>
+<use xlink:href="#HiraginoSansGB-W3-35" transform="translate(65.7 0)"/>
+</g>
+</g>
+</g>
+</g>
+<g id="matplotlib.axis_6">
+<g id="ytick_9">
+<g id="line2d_41">
+<path d="M 307.65 94.86 
+L 430.99 94.86 
+" clip-path="url(#p124b506c26)" style="fill: none; stroke: #e4e4e4; stroke-width: 0.5; stroke-linecap: square"/>
+</g>
+<g id="line2d_42"/>
+<g id="text_29">
+<g style="fill: #666666" transform="translate(297.22 97.47) scale(0.068 -0.068)">
+<defs>
+<path id="HiraginoSansGB-W3-34" d="M 198 1254 
+C 410 1274 602 1280 960 1280 
+L 2675 1280 
+L 2675 730 
+C 2675 442 2662 262 2624 38 
+L 3206 38 
+C 3168 275 3155 422 3155 730 
+L 3155 1280 
+L 3392 1280 
+C 3667 1280 3827 1267 4064 1235 
+L 4064 1766 
+C 3834 1734 3667 1722 3398 1722 
+L 3155 1722 
+L 3155 3821 
+C 3155 4326 3162 4525 3194 4902 
+L 2714 4902 
+C 2566 4678 2451 4518 2234 4250 
+L 614 2227 
+C 480 2067 333 1888 198 1734 
+L 198 1254 
+z
+M 2682 1715 
+L 768 1715 
+L 2240 3571 
+C 2426 3808 2586 4019 2720 4211 
+C 2688 3885 2682 3680 2682 3341 
+L 2682 1715 
+z
+" transform="scale(0.01562)"/>
+</defs>
+<use xlink:href="#HiraginoSansGB-W3-2d"/>
+<use xlink:href="#HiraginoSansGB-W3-34" transform="translate(35.8 0)"/>
+</g>
+</g>
+</g>
+<g id="ytick_10">
+<g id="line2d_43">
+<path d="M 307.65 69.07 
+L 430.99 69.07 
+" clip-path="url(#p124b506c26)" style="fill: none; stroke: #e4e4e4; stroke-width: 0.5; stroke-linecap: square"/>
+</g>
+<g id="line2d_44"/>
+<g id="text_30">
+<g style="fill: #666666" transform="translate(297.25 71.67) scale(0.068 -0.068)">
+<use xlink:href="#HiraginoSansGB-W3-2d"/>
+<use xlink:href="#HiraginoSansGB-W3-32" transform="translate(35.8 0)"/>
+</g>
+</g>
+</g>
+<g id="ytick_11">
+<g id="line2d_45">
+<path d="M 307.65 43.27 
+L 430.99 43.27 
+" clip-path="url(#p124b506c26)" style="fill: none; stroke: #e4e4e4; stroke-width: 0.5; stroke-linecap: square"/>
+</g>
+<g id="line2d_46"/>
+<g id="text_31">
+<g style="fill: #666666" transform="translate(299.68 45.87) scale(0.068 -0.068)">
+<use xlink:href="#HiraginoSansGB-W3-30"/>
+</g>
+</g>
+</g>
+</g>
+<g id="line2d_47">
+<path d="M 307.65 43.27 
+L 430.99 43.27 
+" clip-path="url(#p124b506c26)" style="fill: none; stroke: #9a9a9a; stroke-width: 0.6; stroke-linecap: square"/>
+</g>
+<g id="patch_9">
+<path d="M 307.65 112.31 
+L 307.65 38.47 
+" style="fill: none; stroke: #b5b5b5; stroke-width: 0.6; stroke-linejoin: miter; stroke-linecap: square"/>
+</g>
+<g id="patch_10">
+<path d="M 307.65 112.31 
+L 430.99 112.31 
+" style="fill: none; stroke: #b5b5b5; stroke-width: 0.6; stroke-linejoin: miter; stroke-linecap: square"/>
+</g>
+<g id="line2d_48">
+<path d="M 313.25 43.27 
+L 317.93 55.18 
+L 322.6 54.13 
+L 327.27 52.42 
+L 331.94 50.48 
+L 336.61 48.6 
+L 341.29 46.94 
+L 345.96 45.56 
+L 350.63 44.49 
+L 355.3 43.7 
+L 359.98 43.18 
+L 364.65 42.85 
+L 369.32 42.66 
+L 373.99 42.57 
+L 378.66 42.53 
+L 383.34 42.54 
+L 388.01 42.57 
+L 392.68 42.61 
+L 397.35 42.66 
+L 402.02 42.71 
+L 406.7 42.75 
+L 411.37 42.79 
+L 416.04 42.83 
+L 420.71 42.86 
+L 425.39 42.89 
+" clip-path="url(#p124b506c26)" style="fill: none; stroke: #257de0; stroke-width: 1.5; stroke-linecap: square"/>
+</g>
+<g id="text_32">
+<g style="fill: #191919" transform="translate(307.65 32.47) scale(0.08 -0.08)">
+<defs>
+<path id="HiraginoSansGB-W3-901a" d="M 2810 3917 
+C 2509 3917 2298 3923 2112 3949 
+C 2138 3789 2144 3610 2144 3226 
+L 2144 1203 
+C 2144 890 2131 691 2106 531 
+L 2560 531 
+C 2528 685 2522 870 2522 1203 
+L 2522 1696 
+L 3725 1696 
+L 3725 1293 
+C 3725 979 3712 768 3686 602 
+L 4122 602 
+C 4096 774 4090 966 4090 1293 
+L 4090 1696 
+L 5427 1696 
+L 5427 1075 
+C 5427 922 5395 896 5235 896 
+C 5075 896 4922 909 4710 941 
+C 4762 806 4787 723 4806 570 
+C 4986 557 5094 557 5248 557 
+C 5702 557 5805 646 5805 1050 
+L 5805 3162 
+C 5805 3539 5811 3770 5830 3949 
+C 5677 3923 5485 3917 5133 3917 
+L 4294 3917 
+C 4730 4141 5178 4442 5574 4768 
+C 5651 4832 5677 4851 5734 4890 
+L 5568 5120 
+C 5440 5101 5306 5094 4922 5094 
+L 2682 5094 
+C 2349 5094 2182 5101 2010 5133 
+L 2010 4730 
+C 2182 4755 2355 4762 2650 4762 
+L 5024 4762 
+C 4678 4474 4506 4358 4032 4090 
+C 3718 4320 3494 4467 3174 4659 
+L 2886 4454 
+C 3174 4301 3488 4102 3738 3917 
+L 2810 3917 
+z
+M 4090 3597 
+L 5427 3597 
+L 5427 2963 
+L 4090 2963 
+L 4090 3597 
+z
+M 3725 3597 
+L 3725 2963 
+L 2522 2963 
+L 2522 3597 
+L 3725 3597 
+z
+M 2522 2656 
+L 3725 2656 
+L 3725 2010 
+L 2522 2010 
+L 2522 2656 
+z
+M 5427 2010 
+L 4090 2010 
+L 4090 2656 
+L 5427 2656 
+L 5427 2010 
+z
+M 1478 2234 
+C 1478 2522 1485 2688 1504 2880 
+C 1350 2854 1235 2848 1030 2848 
+L 774 2848 
+C 525 2848 416 2854 282 2880 
+L 282 2464 
+C 429 2490 531 2496 749 2496 
+L 1094 2496 
+L 1094 858 
+C 909 768 602 493 205 58 
+L 486 -269 
+C 768 154 1075 474 1210 474 
+C 1261 474 1338 435 1382 384 
+C 1619 109 1619 109 1728 38 
+C 1952 -109 2176 -186 2470 -230 
+C 2746 -262 3258 -294 3642 -294 
+C 4685 -294 5325 -282 5984 -250 
+C 6029 -45 6035 -13 6138 218 
+C 5568 134 4870 102 3866 102 
+C 3040 102 2515 141 2266 218 
+C 1997 294 1850 397 1619 659 
+C 1555 730 1517 768 1478 800 
+L 1478 2234 
+z
+M 326 4947 
+C 762 4544 1011 4250 1325 3782 
+L 1651 4077 
+C 1312 4525 1056 4806 621 5210 
+L 326 4947 
+z
+" transform="scale(0.01562)"/>
+<path id="HiraginoSansGB-W3-80c0" d="M 3213 2746 
+L 3091 2746 
+C 2861 2746 2720 2752 2560 2771 
+L 2560 2355 
+C 2739 2374 2854 2381 3085 2381 
+L 3213 2381 
+L 3213 179 
+C 3194 51 3149 0 3027 -58 
+L 3181 -422 
+C 3968 -141 4429 19 4576 70 
+L 4550 467 
+C 4358 384 4154 314 3616 128 
+L 3616 2381 
+L 4339 2381 
+C 4448 1786 4602 1331 4858 870 
+C 5114 403 5363 109 5939 -397 
+C 6067 -211 6086 -186 6234 -51 
+C 5869 205 5715 352 5478 640 
+C 5101 1107 4832 1696 4730 2272 
+C 4717 2342 4717 2342 4710 2381 
+L 5453 2381 
+C 5728 2381 5888 2374 6086 2342 
+L 6086 2784 
+C 5926 2758 5747 2746 5453 2746 
+L 3616 2746 
+L 3616 4646 
+C 3616 4947 3629 5114 3661 5312 
+L 3168 5312 
+C 3206 5114 3213 4960 3213 4646 
+L 3213 2746 
+z
+M 2003 1741 
+L 2003 166 
+C 2003 13 1965 -19 1792 -19 
+C 1683 -19 1562 -6 1370 38 
+C 1427 -109 1440 -186 1453 -371 
+C 1619 -384 1696 -390 1779 -390 
+C 2234 -390 2362 -282 2362 109 
+L 2362 4499 
+C 2362 4838 2368 4998 2387 5152 
+C 2259 5133 2125 5126 1882 5126 
+L 1190 5126 
+C 966 5126 832 5133 691 5152 
+C 717 4941 723 4749 723 4243 
+C 723 2931 691 1958 634 1376 
+C 557 608 474 250 262 -186 
+C 422 -275 486 -326 602 -448 
+C 864 166 973 730 1037 1741 
+L 2003 1741 
+z
+M 2003 3610 
+L 1088 3610 
+L 1088 4774 
+L 2003 4774 
+L 2003 3610 
+z
+M 2003 3270 
+L 2003 2080 
+L 1056 2080 
+C 1075 2611 1082 2931 1082 3270 
+L 2003 3270 
+z
+M 5363 4954 
+C 5171 4666 5050 4518 4787 4262 
+C 4531 4006 4326 3846 3936 3578 
+C 4083 3494 4147 3437 4230 3322 
+C 4666 3642 4774 3731 4947 3891 
+C 5248 4173 5446 4384 5741 4730 
+L 5363 4954 
+z
+" transform="scale(0.01562)"/>
+<path id="HiraginoSansGB-W3-5e74" d="M 3731 1542 
+L 3731 2797 
+L 4896 2797 
+C 5139 2797 5293 2790 5459 2771 
+L 5459 3194 
+C 5293 3168 5152 3162 4890 3162 
+L 3731 3162 
+L 3731 4205 
+L 5178 4205 
+C 5440 4205 5594 4198 5754 4173 
+L 5754 4608 
+C 5594 4582 5459 4576 5178 4576 
+L 2003 4576 
+C 2022 4614 2035 4640 2048 4672 
+C 2266 5133 2272 5158 2330 5267 
+L 1875 5395 
+C 1843 5261 1798 5114 1715 4928 
+C 1414 4211 1069 3744 435 3206 
+C 576 3110 640 3046 742 2899 
+C 1184 3290 1434 3597 1805 4205 
+L 3309 4205 
+L 3309 3162 
+L 1920 3162 
+C 1741 3162 1600 3168 1466 3181 
+C 1478 3053 1485 2944 1485 2803 
+L 1485 1542 
+L 998 1542 
+C 717 1542 538 1555 352 1581 
+L 352 1120 
+C 538 1146 736 1158 998 1158 
+L 3309 1158 
+L 3309 102 
+C 3309 -192 3302 -333 3270 -493 
+L 3776 -493 
+C 3744 -326 3731 -173 3731 102 
+L 3731 1158 
+L 5344 1158 
+C 5606 1158 5805 1146 5990 1120 
+L 5990 1581 
+C 5811 1555 5632 1542 5344 1542 
+L 3731 1542 
+z
+M 3309 1542 
+L 1901 1542 
+L 1901 2797 
+L 3309 2797 
+L 3309 1542 
+z
+" transform="scale(0.01562)"/>
+<path id="HiraginoSansGB-W3-5316" d="M 3514 1926 
+C 3878 2157 4262 2451 4525 2694 
+C 4979 3110 5306 3456 5626 3853 
+C 5830 4115 5850 4134 5946 4237 
+L 5523 4512 
+C 5421 4301 5210 4006 4934 3680 
+C 4429 3085 3994 2688 3514 2368 
+L 3514 4570 
+C 3514 4851 3526 5088 3552 5261 
+L 3053 5261 
+C 3072 5101 3091 4851 3091 4570 
+L 3091 2112 
+C 2541 1818 2355 1734 2029 1632 
+C 2170 1498 2221 1434 2291 1286 
+C 2547 1382 2611 1414 3091 1670 
+L 3091 326 
+C 3091 -173 3251 -250 4320 -250 
+C 5293 -250 5600 -192 5760 19 
+C 5894 205 5984 570 6061 1274 
+C 5926 1312 5792 1370 5638 1472 
+C 5587 781 5523 442 5421 301 
+C 5325 179 5088 147 4352 147 
+C 3603 147 3514 173 3514 403 
+L 3514 1926 
+z
+M 1357 320 
+C 1357 26 1338 -218 1312 -474 
+L 1811 -474 
+C 1786 -211 1773 51 1773 301 
+L 1773 3654 
+C 2042 4262 2227 4685 2285 4845 
+C 2394 5139 2394 5139 2419 5203 
+L 1946 5338 
+C 1914 5088 1862 4909 1728 4570 
+C 1402 3744 954 3072 282 2413 
+C 371 2317 486 2163 557 2042 
+C 934 2445 1178 2765 1370 3117 
+C 1357 2778 1357 2694 1357 2336 
+L 1357 320 
+z
+" transform="scale(0.01562)"/>
+<path id="HiraginoSansGB-W3-767e" d="M 5331 4685 
+C 5594 4685 5818 4672 6010 4646 
+L 6010 5101 
+C 5824 5075 5613 5062 5331 5062 
+L 1069 5062 
+C 781 5062 589 5075 390 5101 
+L 390 4646 
+C 595 4672 800 4685 1069 4685 
+L 3002 4685 
+C 2893 4275 2797 4006 2643 3661 
+L 1664 3661 
+C 1434 3661 1254 3674 1069 3693 
+C 1088 3514 1101 3328 1101 3123 
+L 1101 147 
+C 1101 -83 1088 -262 1062 -480 
+L 1523 -480 
+L 1523 -77 
+L 4896 -77 
+L 4896 -480 
+L 5363 -480 
+C 5338 -269 5325 -70 5325 147 
+L 5325 3117 
+C 5325 3334 5338 3520 5357 3693 
+C 5165 3674 4979 3661 4736 3661 
+L 3078 3661 
+C 3226 4000 3328 4288 3443 4685 
+L 5331 4685 
+z
+M 1523 3296 
+L 4896 3296 
+L 4896 2067 
+L 1523 2067 
+L 1523 3296 
+z
+M 1523 1696 
+L 4896 1696 
+L 4896 294 
+L 1523 294 
+L 1523 1696 
+z
+" transform="scale(0.01562)"/>
+<path id="HiraginoSansGB-W3-5206" d="M 4435 2637 
+C 4435 1530 4358 666 4224 275 
+C 4179 147 4109 115 3917 115 
+C 3661 115 3373 147 3002 218 
+C 3066 32 3085 -64 3104 -237 
+C 3520 -275 3718 -288 3942 -288 
+C 4320 -288 4467 -230 4576 -32 
+C 4742 269 4864 1350 4864 2592 
+C 4870 2880 4870 2931 4890 3046 
+C 4704 3021 4512 3014 4218 3014 
+L 2112 3014 
+C 1850 3014 1632 3027 1446 3053 
+L 1446 2598 
+C 1645 2624 1862 2637 2106 2637 
+L 2509 2637 
+C 2464 2061 2374 1722 2163 1318 
+C 1856 736 1370 314 550 -83 
+C 685 -211 749 -294 832 -442 
+C 1613 -38 2112 397 2445 954 
+C 2739 1440 2893 1965 2944 2637 
+L 4435 2637 
+z
+M 2246 5293 
+C 2214 5101 2131 4902 1971 4621 
+C 1542 3853 992 3264 218 2746 
+C 365 2624 448 2528 531 2400 
+C 1434 3066 2054 3808 2547 4800 
+C 2643 4998 2669 5050 2726 5126 
+L 2246 5293 
+z
+M 3667 5114 
+C 3699 5062 3738 4992 3770 4934 
+C 4371 3757 4915 3110 5926 2362 
+C 6022 2528 6106 2637 6227 2752 
+C 5350 3328 4806 3904 4339 4742 
+C 4205 4986 4147 5114 4096 5280 
+L 3667 5114 
+z
+" transform="scale(0.01562)"/>
+<path id="HiraginoSansGB-W3-70b9" d="M 3290 4506 
+L 3290 4710 
+C 3290 4947 3302 5139 3334 5318 
+L 2829 5318 
+C 2861 5126 2874 4922 2874 4685 
+L 2874 3296 
+L 1894 3296 
+C 1600 3296 1363 3309 1171 3328 
+C 1190 3162 1197 3027 1197 2848 
+L 1197 1824 
+C 1197 1658 1190 1517 1171 1363 
+C 1376 1382 1549 1389 1830 1389 
+L 4589 1389 
+C 4877 1389 5030 1382 5248 1363 
+C 5229 1517 5222 1632 5222 1824 
+L 5222 2848 
+C 5222 3040 5229 3187 5248 3328 
+C 5075 3302 4877 3296 4525 3296 
+L 3290 3296 
+L 3290 4141 
+L 5094 4141 
+C 5318 4141 5517 4128 5734 4102 
+L 5734 4544 
+C 5555 4518 5363 4506 5094 4506 
+L 3290 4506 
+z
+M 4813 2925 
+L 4813 1766 
+L 1606 1766 
+L 1606 2925 
+L 4813 2925 
+z
+M 698 -448 
+C 1082 -6 1299 365 1542 973 
+L 1165 1139 
+C 1050 794 986 646 819 384 
+C 659 134 563 13 320 -218 
+L 698 -448 
+z
+M 2771 -365 
+C 2746 115 2694 448 2573 1018 
+L 2208 954 
+C 2310 435 2349 96 2349 -454 
+L 2771 -365 
+z
+M 4352 -288 
+C 4179 218 4038 563 3789 1062 
+L 3437 947 
+C 3699 403 3821 64 3942 -461 
+L 4352 -288 
+z
+M 5952 -218 
+C 5619 384 5466 621 5075 1158 
+L 4723 998 
+C 5101 486 5286 166 5574 -448 
+L 5952 -218 
+z
+" transform="scale(0.01562)"/>
+</defs>
+<use xlink:href="#HiraginoSansGB-W3-5229"/>
+<use xlink:href="#HiraginoSansGB-W3-7387" transform="translate(100 0)"/>
+<use xlink:href="#HiraginoSansGB-W3-56fa" transform="translate(200 0)"/>
+<use xlink:href="#HiraginoSansGB-W3-5b9a" transform="translate(300 0)"/>
+<use xlink:href="#HiraginoSansGB-W3-ff1a" transform="translate(400 0)"/>
+<use xlink:href="#HiraginoSansGB-W3-901a" transform="translate(500 0)"/>
+<use xlink:href="#HiraginoSansGB-W3-80c0" transform="translate(600 0)"/>
+<use xlink:href="#HiraginoSansGB-W3-ff08" transform="translate(700 0)"/>
+<use xlink:href="#HiraginoSansGB-W3-5e74" transform="translate(800 0)"/>
+<use xlink:href="#HiraginoSansGB-W3-5316" transform="translate(900 0)"/>
+<use xlink:href="#HiraginoSansGB-W3-767e" transform="translate(1000 0)"/>
+<use xlink:href="#HiraginoSansGB-W3-5206" transform="translate(1100 0)"/>
+<use xlink:href="#HiraginoSansGB-W3-70b9" transform="translate(1200 0)"/>
+<use xlink:href="#HiraginoSansGB-W3-ff09" transform="translate(1300 0)"/>
+</g>
+</g>
+<g id="line2d_49">
+<path d="M 313.25 43.27 
+L 317.93 108.96 
+L 322.6 103.54 
+L 327.27 93.86 
+L 331.94 83.13 
+L 336.61 73.07 
+L 341.29 64.46 
+L 345.96 57.51 
+L 350.63 52.16 
+L 355.3 48.27 
+L 359.98 45.62 
+L 364.65 43.89 
+L 369.32 42.82 
+L 373.99 42.22 
+L 378.66 41.93 
+L 383.34 41.83 
+L 388.01 41.85 
+L 392.68 41.93 
+L 397.35 42.03 
+L 402.02 42.14 
+L 406.7 42.25 
+L 411.37 42.34 
+L 416.04 42.42 
+L 420.71 42.48 
+L 425.39 42.54 
+" clip-path="url(#p124b506c26)" style="fill: none; stroke-dasharray: 6.3,2.4; stroke-dashoffset: 0; stroke: #f47230; stroke-width: 1.5"/>
+<g clip-path="url(#p124b506c26)">
+<use xlink:href="#mf8fb750184" x="317.93" y="108.96" style="fill: #ffffff; stroke: #f47230; stroke-width: 0.9"/>
+<use xlink:href="#mf8fb750184" x="336.61" y="73.07" style="fill: #ffffff; stroke: #f47230; stroke-width: 0.9"/>
+<use xlink:href="#mf8fb750184" x="355.3" y="48.27" style="fill: #ffffff; stroke: #f47230; stroke-width: 0.9"/>
+<use xlink:href="#mf8fb750184" x="373.99" y="42.22" style="fill: #ffffff; stroke: #f47230; stroke-width: 0.9"/>
+<use xlink:href="#mf8fb750184" x="392.68" y="41.93" style="fill: #ffffff; stroke: #f47230; stroke-width: 0.9"/>
+<use xlink:href="#mf8fb750184" x="411.37" y="42.34" style="fill: #ffffff; stroke: #f47230; stroke-width: 0.9"/>
+</g>
+</g>
+</g>
+<g id="axes_4">
+<g id="patch_11">
+<path d="M 18.64 220.21 
+L 141.98 220.21 
+L 141.98 146.37 
+L 18.64 146.37 
+L 18.64 220.21 
+z
+" style="fill: none"/>
+</g>
+<g id="matplotlib.axis_7">
+<g id="xtick_19">
+<g id="line2d_50">
+<g>
+<use xlink:href="#ma866cd8be5" x="24.24" y="220.21" style="fill: #666666; stroke: #666666; stroke-width: 0.5"/>
+</g>
+</g>
+<g id="text_33">
+<g style="fill: #666666" transform="translate(22.01 231.32) scale(0.068 -0.068)">
+<use xlink:href="#HiraginoSansGB-W3-30"/>
+</g>
+</g>
+</g>
+<g id="xtick_20">
+<g id="line2d_51">
+<g>
+<use xlink:href="#ma866cd8be5" x="47.61" y="220.21" style="fill: #666666; stroke: #666666; stroke-width: 0.5"/>
+</g>
+</g>
+<g id="text_34">
+<g style="fill: #666666" transform="translate(45.37 231.32) scale(0.068 -0.068)">
+<use xlink:href="#HiraginoSansGB-W3-35"/>
+</g>
+</g>
+</g>
+<g id="xtick_21">
+<g id="line2d_52">
+<g>
+<use xlink:href="#ma866cd8be5" x="70.97" y="220.21" style="fill: #666666; stroke: #666666; stroke-width: 0.5"/>
+</g>
+</g>
+<g id="text_35">
+<g style="fill: #666666" transform="translate(66.5 231.32) scale(0.068 -0.068)">
+<use xlink:href="#HiraginoSansGB-W3-31"/>
+<use xlink:href="#HiraginoSansGB-W3-30" transform="translate(65.7 0)"/>
+</g>
+</g>
+</g>
+<g id="xtick_22">
+<g id="line2d_53">
+<g>
+<use xlink:href="#ma866cd8be5" x="94.33" y="220.21" style="fill: #666666; stroke: #666666; stroke-width: 0.5"/>
+</g>
+</g>
+<g id="text_36">
+<g style="fill: #666666" transform="translate(89.86 231.32) scale(0.068 -0.068)">
+<use xlink:href="#HiraginoSansGB-W3-31"/>
+<use xlink:href="#HiraginoSansGB-W3-35" transform="translate(65.7 0)"/>
+</g>
+</g>
+</g>
+<g id="xtick_23">
+<g id="line2d_54">
+<g>
+<use xlink:href="#ma866cd8be5" x="117.69" y="220.21" style="fill: #666666; stroke: #666666; stroke-width: 0.5"/>
+</g>
+</g>
+<g id="text_37">
+<g style="fill: #666666" transform="translate(113.22 231.32) scale(0.068 -0.068)">
+<use xlink:href="#HiraginoSansGB-W3-32"/>
+<use xlink:href="#HiraginoSansGB-W3-30" transform="translate(65.7 0)"/>
+</g>
+</g>
+</g>
+<g id="xtick_24">
+<g id="line2d_55">
+<g>
+<use xlink:href="#ma866cd8be5" x="141.05" y="220.21" style="fill: #666666; stroke: #666666; stroke-width: 0.5"/>
+</g>
+</g>
+<g id="text_38">
+<g style="fill: #666666" transform="translate(136.58 231.32) scale(0.068 -0.068)">
+<use xlink:href="#HiraginoSansGB-W3-32"/>
+<use xlink:href="#HiraginoSansGB-W3-35" transform="translate(65.7 0)"/>
+</g>
+</g>
+</g>
+<g id="text_39">
+<g style="fill: #666666" transform="translate(73.11 242.22) scale(0.072 -0.072)">
+<defs>
+<path id="HiraginoSansGB-W3-5b63" d="M 3354 4672 
+C 3782 4710 4461 4800 4864 4870 
+C 5350 4966 5350 4966 5414 4973 
+L 5114 5344 
+C 4493 5114 2733 4915 1350 4915 
+C 1261 4915 1094 4915 890 4928 
+C 979 4794 1018 4698 1056 4563 
+C 1824 4570 2221 4582 2963 4640 
+L 2963 4038 
+L 1101 4038 
+C 819 4038 621 4051 442 4077 
+L 442 3648 
+C 640 3674 826 3686 1094 3686 
+L 2598 3686 
+C 2394 3501 2048 3270 1715 3091 
+C 1280 2861 877 2707 339 2554 
+C 448 2432 499 2362 570 2214 
+C 1062 2374 1498 2560 1914 2797 
+C 2349 3040 2630 3258 2989 3622 
+C 2970 3482 2963 3360 2963 3277 
+L 2963 3110 
+C 2963 2918 2957 2810 2938 2675 
+L 3379 2675 
+C 3360 2797 3354 2912 3354 3110 
+L 3354 3283 
+C 3354 3347 3347 3482 3334 3622 
+C 3693 3270 4019 3027 4512 2778 
+C 4960 2547 5402 2374 5888 2240 
+C 5952 2394 6010 2490 6118 2611 
+C 5382 2784 4960 2938 4416 3226 
+C 4122 3379 3930 3507 3718 3686 
+L 5286 3686 
+C 5581 3686 5760 3674 5946 3648 
+L 5946 4077 
+C 5773 4051 5594 4038 5286 4038 
+L 3354 4038 
+L 3354 4672 
+z
+M 3456 1274 
+L 3456 1389 
+C 3968 1619 4198 1760 4768 2182 
+L 4883 2272 
+L 4653 2509 
+C 4531 2490 4416 2483 4179 2483 
+L 2170 2483 
+C 1869 2483 1728 2490 1574 2515 
+L 1574 2112 
+C 1715 2138 1882 2144 2182 2144 
+L 4198 2144 
+C 3910 1933 3629 1779 3290 1632 
+L 3040 1632 
+C 3053 1510 3059 1395 3059 1293 
+L 3059 1274 
+L 1114 1274 
+C 813 1274 614 1286 442 1312 
+L 442 883 
+C 634 909 832 922 1120 922 
+L 3059 922 
+L 3059 109 
+C 3059 -38 2995 -77 2733 -77 
+C 2496 -77 2221 -51 1888 6 
+C 1946 -141 1971 -230 1997 -403 
+C 2234 -429 2534 -442 2746 -442 
+C 3290 -442 3456 -326 3456 77 
+L 3456 922 
+L 5267 922 
+C 5555 922 5766 909 5946 883 
+L 5946 1312 
+C 5766 1286 5574 1274 5274 1274 
+L 3456 1274 
+z
+" transform="scale(0.01562)"/>
+<path id="HiraginoSansGB-W3-5ea6" d="M 2432 3411 
+L 2432 2778 
+C 2432 2650 2426 2515 2413 2394 
+C 2502 2406 2618 2406 2874 2406 
+L 4301 2406 
+C 4544 2406 4589 2406 4717 2394 
+C 4704 2509 4698 2630 4698 2778 
+L 4698 3411 
+L 5466 3411 
+C 5741 3411 5907 3405 6048 3379 
+L 6048 3789 
+C 5894 3763 5754 3757 5466 3757 
+L 4698 3757 
+L 4698 3853 
+C 4698 4038 4704 4160 4723 4275 
+L 4282 4275 
+C 4294 4154 4307 4019 4307 3853 
+L 4307 3757 
+L 2822 3757 
+L 2822 3866 
+C 2822 4026 2829 4141 2848 4275 
+L 2406 4275 
+C 2426 4154 2432 4038 2432 3859 
+L 2432 3757 
+L 1267 3757 
+L 1274 4435 
+L 5370 4435 
+C 5670 4435 5843 4429 6035 4403 
+L 6035 4826 
+C 5869 4800 5677 4787 5338 4787 
+L 3770 4787 
+C 3731 4845 3731 4851 3725 4858 
+C 3494 5248 3494 5248 3379 5414 
+L 3034 5222 
+C 3162 5050 3194 4998 3322 4787 
+L 1498 4787 
+C 1248 4787 1043 4800 838 4819 
+C 858 4634 864 4442 864 4038 
+C 864 2605 806 1715 672 1082 
+C 582 640 454 320 218 -77 
+C 352 -166 442 -243 557 -390 
+C 845 134 979 512 1088 1082 
+C 1197 1670 1242 2214 1267 3411 
+L 2432 3411 
+z
+M 2822 3411 
+L 4307 3411 
+L 4307 2733 
+L 2822 2733 
+L 2822 3411 
+z
+M 5018 1926 
+C 4890 1914 4781 1907 4576 1907 
+L 2253 1907 
+C 1926 1907 1747 1914 1606 1939 
+L 1606 1542 
+C 1773 1568 1914 1574 2240 1574 
+C 2566 1101 2848 800 3270 499 
+C 2675 205 2054 38 1120 -83 
+C 1216 -237 1261 -333 1299 -480 
+C 2298 -307 2918 -102 3622 275 
+C 4256 -96 4934 -314 5888 -454 
+C 5939 -288 5990 -173 6080 -32 
+C 5312 19 4621 198 3994 499 
+C 4346 742 4736 1094 5030 1434 
+C 5139 1562 5171 1594 5248 1677 
+L 5018 1926 
+z
+M 4653 1574 
+C 4250 1139 4045 966 3629 704 
+C 3200 973 2925 1229 2688 1574 
+L 4653 1574 
+z
+" transform="scale(0.01562)"/>
+</defs>
+<use xlink:href="#HiraginoSansGB-W3-5b63"/>
+<use xlink:href="#HiraginoSansGB-W3-5ea6" transform="translate(100 0)"/>
+</g>
+</g>
+</g>
+<g id="matplotlib.axis_8">
+<g id="ytick_12">
+<g id="line2d_56">
+<path d="M 18.64 211.75 
+L 141.98 211.75 
+" clip-path="url(#p7b19e1f634)" style="fill: none; stroke: #e4e4e4; stroke-width: 0.5; stroke-linecap: square"/>
+</g>
+<g id="line2d_57"/>
+<g id="text_40">
+<g style="fill: #666666" transform="translate(8.24 214.36) scale(0.068 -0.068)">
+<use xlink:href="#HiraginoSansGB-W3-2d"/>
+<use xlink:href="#HiraginoSansGB-W3-33" transform="translate(35.8 0)"/>
+</g>
+</g>
+</g>
+<g id="ytick_13">
+<g id="line2d_58">
+<path d="M 18.64 191.41 
+L 141.98 191.41 
+" clip-path="url(#p7b19e1f634)" style="fill: none; stroke: #e4e4e4; stroke-width: 0.5; stroke-linecap: square"/>
+</g>
+<g id="line2d_59"/>
+<g id="text_41">
+<g style="fill: #666666" transform="translate(8.24 194.02) scale(0.068 -0.068)">
+<use xlink:href="#HiraginoSansGB-W3-2d"/>
+<use xlink:href="#HiraginoSansGB-W3-32" transform="translate(35.8 0)"/>
+</g>
+</g>
+</g>
+<g id="ytick_14">
+<g id="line2d_60">
+<path d="M 18.64 171.08 
+L 141.98 171.08 
+" clip-path="url(#p7b19e1f634)" style="fill: none; stroke: #e4e4e4; stroke-width: 0.5; stroke-linecap: square"/>
+</g>
+<g id="line2d_61"/>
+<g id="text_42">
+<g style="fill: #666666" transform="translate(8.24 173.68) scale(0.068 -0.068)">
+<use xlink:href="#HiraginoSansGB-W3-2d"/>
+<use xlink:href="#HiraginoSansGB-W3-31" transform="translate(35.8 0)"/>
+</g>
+</g>
+</g>
+<g id="ytick_15">
+<g id="line2d_62">
+<path d="M 18.64 150.74 
+L 141.98 150.74 
+" clip-path="url(#p7b19e1f634)" style="fill: none; stroke: #e4e4e4; stroke-width: 0.5; stroke-linecap: square"/>
+</g>
+<g id="line2d_63"/>
+<g id="text_43">
+<g style="fill: #666666" transform="translate(10.67 153.34) scale(0.068 -0.068)">
+<use xlink:href="#HiraginoSansGB-W3-30"/>
+</g>
+</g>
+</g>
+</g>
+<g id="line2d_64">
+<path d="M 18.64 150.74 
+L 141.98 150.74 
+" clip-path="url(#p7b19e1f634)" style="fill: none; stroke: #9a9a9a; stroke-width: 0.6; stroke-linecap: square"/>
+</g>
+<g id="patch_12">
+<path d="M 18.64 220.21 
+L 18.64 146.37 
+" style="fill: none; stroke: #b5b5b5; stroke-width: 0.6; stroke-linejoin: miter; stroke-linecap: square"/>
+</g>
+<g id="patch_13">
+<path d="M 18.64 220.21 
+L 141.98 220.21 
+" style="fill: none; stroke: #b5b5b5; stroke-width: 0.6; stroke-linejoin: miter; stroke-linecap: square"/>
+</g>
+<g id="line2d_65">
+<path d="M 24.24 150.74 
+L 28.92 161.35 
+L 33.59 166.58 
+L 38.26 168.1 
+L 42.93 167.14 
+L 47.61 164.65 
+L 52.28 161.92 
+L 56.95 159.11 
+L 61.62 156.36 
+L 66.29 153.81 
+L 70.97 152.18 
+L 75.64 151.18 
+L 80.31 150.61 
+L 84.98 150.31 
+L 89.65 150.18 
+L 94.33 150.15 
+L 99 150.18 
+L 103.67 150.23 
+L 108.34 150.28 
+L 113.02 150.34 
+L 117.69 150.39 
+L 122.36 150.43 
+L 127.03 150.46 
+L 131.7 150.49 
+L 136.38 150.5 
+" clip-path="url(#p7b19e1f634)" style="fill: none; stroke: #257de0; stroke-width: 1.5; stroke-linecap: square"/>
+</g>
+<g id="text_44">
+<g style="fill: #191919" transform="translate(18.64 140.37) scale(0.08 -0.08)">
+<defs>
+<path id="HiraginoSansGB-W3-6cf0" d="M 3418 1888 
+C 3418 2099 3424 2214 3443 2342 
+L 2995 2342 
+C 3014 2208 3021 2086 3021 1869 
+L 3021 134 
+C 3021 -19 2995 -51 2874 -51 
+C 2675 -51 2413 -19 2125 32 
+C 2189 -128 2208 -224 2214 -397 
+C 2522 -422 2746 -435 2906 -435 
+C 3309 -435 3418 -326 3418 96 
+L 3418 851 
+C 3667 723 3744 685 3898 595 
+C 4461 256 4736 58 5146 -288 
+L 5408 38 
+C 4902 403 4563 621 4000 922 
+C 4282 1158 4352 1235 4723 1651 
+L 4365 1869 
+C 4154 1562 3981 1382 3654 1101 
+C 3501 1171 3501 1171 3418 1210 
+L 3418 1888 
+z
+M 5094 4429 
+C 5408 4429 5587 4422 5779 4397 
+L 5779 4806 
+C 5600 4781 5414 4768 5075 4768 
+L 3264 4768 
+C 3283 4851 3296 4915 3315 5011 
+C 3360 5216 3360 5229 3379 5299 
+L 2912 5344 
+C 2918 5312 2918 5286 2918 5274 
+C 2918 5139 2899 4992 2848 4768 
+L 1306 4768 
+C 973 4768 787 4781 614 4806 
+L 614 4397 
+C 806 4422 986 4429 1286 4429 
+L 2765 4429 
+C 2714 4237 2643 4026 2579 3866 
+L 1523 3866 
+C 1165 3866 1030 3872 883 3891 
+L 883 3507 
+C 1043 3526 1158 3533 1523 3533 
+L 2432 3533 
+C 2310 3290 2221 3130 2061 2912 
+L 1062 2912 
+C 698 2912 518 2925 352 2950 
+L 352 2522 
+C 550 2547 768 2560 1062 2560 
+L 1786 2560 
+C 1389 2093 947 1741 301 1382 
+C 442 1299 525 1210 614 1056 
+C 1267 1466 1766 1914 2202 2470 
+C 2246 2528 2246 2528 2272 2560 
+L 4070 2560 
+C 4525 1958 5050 1536 5888 1094 
+C 6016 1299 6035 1325 6176 1459 
+C 5434 1773 4934 2112 4531 2560 
+L 5331 2560 
+C 5613 2560 5830 2547 6035 2522 
+L 6035 2950 
+C 5862 2925 5683 2912 5331 2912 
+L 2522 2912 
+C 2611 3053 2758 3328 2854 3533 
+L 4832 3533 
+C 5222 3533 5331 3526 5498 3507 
+L 5498 3891 
+C 5344 3872 5210 3866 4832 3866 
+L 2995 3866 
+C 3059 4019 3123 4211 3187 4429 
+L 5094 4429 
+z
+M 2701 922 
+C 2202 685 1792 525 1318 371 
+C 941 256 877 237 698 211 
+L 870 -218 
+C 915 -205 915 -198 966 -179 
+C 1024 -154 1024 -154 1094 -128 
+C 1203 -90 1203 -90 1293 -51 
+C 1715 102 1715 102 1786 128 
+C 2157 275 2381 371 2803 563 
+L 2701 922 
+z
+M 1562 1594 
+C 1856 1363 2067 1158 2259 928 
+L 2573 1190 
+C 2406 1363 2074 1658 1862 1824 
+L 1562 1594 
+z
+" transform="scale(0.01562)"/>
+<path id="HiraginoSansGB-W3-52d2" d="M 1958 3533 
+L 2106 3533 
+C 2266 3533 2266 3533 2605 3520 
+C 2592 3642 2586 3789 2586 3955 
+L 2586 4410 
+C 2790 4410 2950 4403 3085 4384 
+L 3085 4787 
+C 2963 4755 2829 4749 2586 4749 
+L 2586 4838 
+C 2586 5050 2592 5184 2611 5338 
+L 2195 5338 
+C 2214 5229 2221 5075 2221 4845 
+L 2221 4749 
+L 1325 4749 
+L 1325 4845 
+C 1325 5082 1331 5216 1350 5338 
+L 928 5338 
+C 954 5178 960 5037 960 4832 
+L 960 4749 
+L 928 4749 
+C 678 4749 538 4762 416 4787 
+L 416 4371 
+C 557 4403 691 4410 934 4410 
+L 960 4410 
+L 960 3955 
+C 960 3802 954 3642 941 3520 
+C 1120 3533 1216 3533 1376 3533 
+L 1594 3533 
+L 1594 3078 
+L 1158 3078 
+C 845 3078 749 3085 595 3104 
+C 614 2944 621 2829 621 2579 
+L 621 2061 
+C 621 1824 614 1690 595 1536 
+C 768 1555 947 1562 1222 1562 
+L 1594 1562 
+L 1594 992 
+L 1011 992 
+C 749 992 538 1005 384 1024 
+L 384 595 
+C 595 627 755 634 1011 634 
+L 1594 634 
+L 1594 250 
+C 1594 -102 1587 -269 1555 -486 
+L 1997 -486 
+C 1965 -256 1958 -109 1958 262 
+L 1958 634 
+L 2502 634 
+C 2810 634 2931 627 3117 602 
+L 3117 1024 
+C 2938 998 2803 992 2502 992 
+L 1958 992 
+L 1958 1562 
+L 2355 1562 
+C 2669 1562 2835 1555 2982 1536 
+C 2963 1696 2963 1773 2963 2067 
+L 2963 2592 
+C 2963 2874 2963 2957 2982 3104 
+C 2854 3085 2746 3078 2419 3078 
+L 1958 3078 
+L 1958 3533 
+z
+M 1594 1875 
+L 986 1875 
+L 986 2765 
+L 1594 2765 
+L 1594 1875 
+z
+M 1958 1875 
+L 1958 2765 
+L 2605 2765 
+L 2605 1875 
+L 1958 1875 
+z
+M 2221 4410 
+L 2221 3834 
+L 1325 3834 
+L 1325 4410 
+L 2221 4410 
+z
+M 5549 3539 
+C 5530 2349 5530 2349 5485 1741 
+C 5427 973 5376 538 5299 275 
+C 5248 102 5158 45 4941 45 
+C 4762 45 4589 70 4250 141 
+C 4301 -32 4320 -128 4320 -294 
+C 4614 -326 4749 -339 4928 -339 
+C 5440 -339 5568 -256 5677 141 
+C 5805 602 5907 1734 5946 3104 
+C 5965 3712 5965 3789 5984 3936 
+C 5824 3917 5670 3910 5395 3910 
+L 4506 3910 
+C 4512 4141 4512 4250 4518 4429 
+C 4518 5107 4525 5165 4557 5344 
+L 4083 5344 
+C 4109 5184 4122 4966 4122 4557 
+C 4122 4326 4115 4166 4109 3910 
+L 3699 3910 
+C 3373 3910 3245 3917 3104 3949 
+L 3104 3501 
+C 3245 3533 3398 3539 3699 3539 
+L 4090 3539 
+C 4090 3443 4064 3168 4045 2925 
+C 3968 2080 3757 1331 3424 755 
+C 3226 416 3046 211 2630 -141 
+C 2803 -250 2893 -326 2970 -442 
+C 3520 77 3814 512 4070 1190 
+C 4301 1811 4435 2547 4493 3539 
+L 5549 3539 
+z
+" transform="scale(0.01562)"/>
+<path id="HiraginoSansGB-W3-89c4" d="M 1440 3706 
+C 1421 2906 1421 2906 1402 2650 
+L 902 2650 
+C 698 2650 538 2662 378 2688 
+L 378 2240 
+C 550 2266 717 2278 922 2278 
+L 1370 2278 
+C 1331 1882 1248 1536 1114 1203 
+C 928 723 723 429 262 0 
+C 429 -102 480 -147 582 -288 
+C 1152 250 1478 845 1658 1683 
+C 1952 1376 2170 1088 2502 557 
+L 2810 858 
+C 2362 1440 2189 1638 1722 2080 
+C 1734 2182 1734 2182 1741 2278 
+L 2272 2278 
+C 2451 2278 2598 2272 2752 2246 
+L 2752 2682 
+C 2586 2656 2445 2650 2246 2650 
+L 1773 2650 
+C 1805 3021 1818 3302 1824 3706 
+L 2266 3706 
+C 2451 3706 2592 3699 2746 3674 
+L 2746 4102 
+C 2592 4083 2426 4070 2234 4070 
+L 1830 4070 
+C 1843 5018 1843 5018 1875 5222 
+L 1414 5229 
+C 1446 5056 1453 4928 1453 4525 
+L 1446 4070 
+L 1005 4070 
+C 800 4070 640 4083 480 4109 
+L 480 3667 
+C 653 3693 813 3706 1005 3706 
+L 1440 3706 
+z
+M 3450 1427 
+C 3424 1587 3418 1773 3418 2138 
+L 3418 4646 
+L 5350 4646 
+L 5350 2138 
+C 5350 1837 5338 1632 5306 1427 
+L 5792 1427 
+C 5766 1587 5760 1773 5760 2131 
+L 5760 4422 
+C 5760 4723 5766 4902 5786 5056 
+C 5594 5037 5382 5030 5062 5030 
+L 3712 5030 
+C 3386 5030 3187 5037 2989 5056 
+C 3014 4870 3014 4781 3014 4378 
+L 3014 2138 
+C 3014 1837 3002 1632 2970 1427 
+L 3450 1427 
+z
+M 4115 4154 
+C 4154 3955 4154 3910 4154 2970 
+C 4154 1773 4038 1312 3622 794 
+C 3270 365 2842 70 2266 -141 
+C 2381 -256 2451 -352 2528 -493 
+C 3021 -262 3187 -160 3501 115 
+C 3917 480 4179 845 4346 1280 
+C 4493 1664 4557 2202 4557 3021 
+C 4563 3955 4563 3955 4602 4154 
+L 4115 4154 
+z
+M 4486 1632 
+C 4499 1446 4506 1318 4506 1056 
+L 4506 186 
+C 4506 -250 4602 -339 5107 -339 
+C 5594 -339 5869 -269 5984 -122 
+C 6074 6 6118 205 6189 864 
+C 6010 902 5882 941 5786 998 
+C 5779 640 5741 314 5683 205 
+C 5626 83 5478 38 5178 38 
+C 4941 38 4890 83 4890 269 
+L 4890 1050 
+C 4890 1280 4896 1427 4909 1632 
+L 4486 1632 
+z
+" transform="scale(0.01562)"/>
+<path id="HiraginoSansGB-W3-5219" d="M 1728 4256 
+C 1760 4038 1766 3930 1766 3315 
+C 1766 1760 1722 1370 1510 992 
+C 1229 499 890 154 346 -198 
+C 493 -307 563 -365 659 -486 
+C 1229 -70 1613 365 1862 858 
+C 2106 1344 2150 1696 2157 3072 
+C 2163 4058 2163 4058 2195 4256 
+L 1728 4256 
+z
+M 3891 4928 
+C 3917 4755 3930 4531 3930 4192 
+L 3930 1728 
+C 3930 1331 3923 1158 3898 986 
+L 4371 986 
+C 4346 1165 4339 1312 4339 1734 
+L 4339 4192 
+C 4339 4550 4352 4755 4378 4928 
+L 3891 4928 
+z
+M 1203 1043 
+C 1178 1222 1171 1376 1171 1786 
+L 1171 4634 
+L 2739 4634 
+L 2739 1779 
+C 2739 1389 2733 1216 2707 1037 
+L 3174 1037 
+C 3149 1216 3142 1370 3142 1786 
+L 3142 4454 
+C 3142 4685 3149 4883 3162 5005 
+C 3021 4992 2848 4986 2592 4986 
+L 1299 4986 
+C 1139 4986 922 4992 742 5005 
+C 762 4813 768 4621 768 4403 
+L 768 1786 
+C 768 1389 762 1216 736 1043 
+L 1203 1043 
+z
+M 5747 4390 
+C 5747 4749 5760 4998 5792 5197 
+L 5286 5197 
+C 5318 4979 5331 4762 5331 4390 
+L 5331 198 
+C 5331 38 5280 6 5018 6 
+C 4813 6 4531 26 4218 64 
+C 4288 -96 4314 -179 4346 -352 
+C 4634 -365 4736 -371 4870 -371 
+C 5632 -371 5747 -301 5747 186 
+L 5747 4390 
+z
+M 2035 710 
+C 2566 218 2829 -77 3078 -442 
+L 3405 -154 
+C 3040 269 2662 634 2253 960 
+L 2035 710 
+z
+" transform="scale(0.01562)"/>
+</defs>
+<use xlink:href="#HiraginoSansGB-W3-6cf0"/>
+<use xlink:href="#HiraginoSansGB-W3-52d2" transform="translate(100 0)"/>
+<use xlink:href="#HiraginoSansGB-W3-89c4" transform="translate(200 0)"/>
+<use xlink:href="#HiraginoSansGB-W3-5219" transform="translate(300 0)"/>
+<use xlink:href="#HiraginoSansGB-W3-ff1a" transform="translate(400 0)"/>
+<use xlink:href="#HiraginoSansGB-W3-4ea7" transform="translate(500 0)"/>
+<use xlink:href="#HiraginoSansGB-W3-51fa" transform="translate(600 0)"/>
+<use xlink:href="#HiraginoSansGB-W3-ff08" transform="translate(700 0)"/>
+<use xlink:href="#HiraginoSansGB-W3-25" transform="translate(800 0)"/>
+<use xlink:href="#HiraginoSansGB-W3-ff09" transform="translate(887.9 0)"/>
+</g>
+</g>
+<g id="line2d_66">
+<path d="M 24.24 150.74 
+L 28.92 160.64 
+L 33.59 165 
+L 38.26 165.76 
+L 42.93 164.26 
+L 47.61 161.51 
+L 52.28 158.79 
+L 56.95 156.2 
+L 61.62 153.79 
+L 66.29 151.66 
+L 70.97 150.48 
+L 75.64 149.92 
+L 80.31 149.73 
+L 84.98 149.75 
+L 89.65 149.86 
+L 94.33 150.02 
+L 99 150.17 
+L 103.67 150.3 
+L 108.34 150.41 
+L 113.02 150.5 
+L 117.69 150.56 
+L 122.36 150.6 
+L 127.03 150.62 
+L 131.7 150.64 
+L 136.38 150.65 
+" clip-path="url(#p7b19e1f634)" style="fill: none; stroke-dasharray: 6.3,2.4; stroke-dashoffset: 0; stroke: #f47230; stroke-width: 1.5"/>
+<g clip-path="url(#p7b19e1f634)">
+<use xlink:href="#mf8fb750184" x="28.92" y="160.64" style="fill: #ffffff; stroke: #f47230; stroke-width: 0.9"/>
+<use xlink:href="#mf8fb750184" x="47.61" y="161.51" style="fill: #ffffff; stroke: #f47230; stroke-width: 0.9"/>
+<use xlink:href="#mf8fb750184" x="66.29" y="151.66" style="fill: #ffffff; stroke: #f47230; stroke-width: 0.9"/>
+<use xlink:href="#mf8fb750184" x="84.98" y="149.75" style="fill: #ffffff; stroke: #f47230; stroke-width: 0.9"/>
+<use xlink:href="#mf8fb750184" x="103.67" y="150.3" style="fill: #ffffff; stroke: #f47230; stroke-width: 0.9"/>
+<use xlink:href="#mf8fb750184" x="122.36" y="150.6" style="fill: #ffffff; stroke: #f47230; stroke-width: 0.9"/>
+</g>
+</g>
+</g>
+<g id="axes_5">
+<g id="patch_14">
+<path d="M 163.14 220.21 
+L 286.49 220.21 
+L 286.49 146.37 
+L 163.14 146.37 
+L 163.14 220.21 
+z
+" style="fill: none"/>
+</g>
+<g id="matplotlib.axis_9">
+<g id="xtick_25">
+<g id="line2d_67">
+<g>
+<use xlink:href="#ma866cd8be5" x="168.75" y="220.21" style="fill: #666666; stroke: #666666; stroke-width: 0.5"/>
+</g>
+</g>
+<g id="text_45">
+<g style="fill: #666666" transform="translate(166.52 231.32) scale(0.068 -0.068)">
+<use xlink:href="#HiraginoSansGB-W3-30"/>
+</g>
+</g>
+</g>
+<g id="xtick_26">
+<g id="line2d_68">
+<g>
+<use xlink:href="#ma866cd8be5" x="192.11" y="220.21" style="fill: #666666; stroke: #666666; stroke-width: 0.5"/>
+</g>
+</g>
+<g id="text_46">
+<g style="fill: #666666" transform="translate(189.88 231.32) scale(0.068 -0.068)">
+<use xlink:href="#HiraginoSansGB-W3-35"/>
+</g>
+</g>
+</g>
+<g id="xtick_27">
+<g id="line2d_69">
+<g>
+<use xlink:href="#ma866cd8be5" x="215.47" y="220.21" style="fill: #666666; stroke: #666666; stroke-width: 0.5"/>
+</g>
+</g>
+<g id="text_47">
+<g style="fill: #666666" transform="translate(211 231.32) scale(0.068 -0.068)">
+<use xlink:href="#HiraginoSansGB-W3-31"/>
+<use xlink:href="#HiraginoSansGB-W3-30" transform="translate(65.7 0)"/>
+</g>
+</g>
+</g>
+<g id="xtick_28">
+<g id="line2d_70">
+<g>
+<use xlink:href="#ma866cd8be5" x="238.83" y="220.21" style="fill: #666666; stroke: #666666; stroke-width: 0.5"/>
+</g>
+</g>
+<g id="text_48">
+<g style="fill: #666666" transform="translate(234.36 231.32) scale(0.068 -0.068)">
+<use xlink:href="#HiraginoSansGB-W3-31"/>
+<use xlink:href="#HiraginoSansGB-W3-35" transform="translate(65.7 0)"/>
+</g>
+</g>
+</g>
+<g id="xtick_29">
+<g id="line2d_71">
+<g>
+<use xlink:href="#ma866cd8be5" x="262.19" y="220.21" style="fill: #666666; stroke: #666666; stroke-width: 0.5"/>
+</g>
+</g>
+<g id="text_49">
+<g style="fill: #666666" transform="translate(257.72 231.32) scale(0.068 -0.068)">
+<use xlink:href="#HiraginoSansGB-W3-32"/>
+<use xlink:href="#HiraginoSansGB-W3-30" transform="translate(65.7 0)"/>
+</g>
+</g>
+</g>
+<g id="xtick_30">
+<g id="line2d_72">
+<g>
+<use xlink:href="#ma866cd8be5" x="285.55" y="220.21" style="fill: #666666; stroke: #666666; stroke-width: 0.5"/>
+</g>
+</g>
+<g id="text_50">
+<g style="fill: #666666" transform="translate(281.09 231.32) scale(0.068 -0.068)">
+<use xlink:href="#HiraginoSansGB-W3-32"/>
+<use xlink:href="#HiraginoSansGB-W3-35" transform="translate(65.7 0)"/>
+</g>
+</g>
+</g>
+<g id="text_51">
+<g style="fill: #666666" transform="translate(217.62 242.22) scale(0.072 -0.072)">
+<use xlink:href="#HiraginoSansGB-W3-5b63"/>
+<use xlink:href="#HiraginoSansGB-W3-5ea6" transform="translate(100 0)"/>
+</g>
+</g>
+</g>
+<g id="matplotlib.axis_10">
+<g id="ytick_16">
+<g id="line2d_73">
+<path d="M 163.14 214.99 
+L 286.49 214.99 
+" clip-path="url(#pcd22915802)" style="fill: none; stroke: #e4e4e4; stroke-width: 0.5; stroke-linecap: square"/>
+</g>
+<g id="line2d_74"/>
+<g id="text_52">
+<g style="fill: #666666" transform="translate(152.74 217.59) scale(0.068 -0.068)">
+<use xlink:href="#HiraginoSansGB-W3-2d"/>
+<use xlink:href="#HiraginoSansGB-W3-33" transform="translate(35.8 0)"/>
+</g>
+</g>
+</g>
+<g id="ytick_17">
+<g id="line2d_75">
+<path d="M 163.14 195.37 
+L 286.49 195.37 
+" clip-path="url(#pcd22915802)" style="fill: none; stroke: #e4e4e4; stroke-width: 0.5; stroke-linecap: square"/>
+</g>
+<g id="line2d_76"/>
+<g id="text_53">
+<g style="fill: #666666" transform="translate(152.74 197.97) scale(0.068 -0.068)">
+<use xlink:href="#HiraginoSansGB-W3-2d"/>
+<use xlink:href="#HiraginoSansGB-W3-32" transform="translate(35.8 0)"/>
+</g>
+</g>
+</g>
+<g id="ytick_18">
+<g id="line2d_77">
+<path d="M 163.14 175.75 
+L 286.49 175.75 
+" clip-path="url(#pcd22915802)" style="fill: none; stroke: #e4e4e4; stroke-width: 0.5; stroke-linecap: square"/>
+</g>
+<g id="line2d_78"/>
+<g id="text_54">
+<g style="fill: #666666" transform="translate(152.74 178.35) scale(0.068 -0.068)">
+<use xlink:href="#HiraginoSansGB-W3-2d"/>
+<use xlink:href="#HiraginoSansGB-W3-31" transform="translate(35.8 0)"/>
+</g>
+</g>
+</g>
+<g id="ytick_19">
+<g id="line2d_79">
+<path d="M 163.14 156.13 
+L 286.49 156.13 
+" clip-path="url(#pcd22915802)" style="fill: none; stroke: #e4e4e4; stroke-width: 0.5; stroke-linecap: square"/>
+</g>
+<g id="line2d_80"/>
+<g id="text_55">
+<g style="fill: #666666" transform="translate(155.17 158.73) scale(0.068 -0.068)">
+<use xlink:href="#HiraginoSansGB-W3-30"/>
+</g>
+</g>
+</g>
+</g>
+<g id="line2d_81">
+<path d="M 163.14 156.13 
+L 286.49 156.13 
+" clip-path="url(#pcd22915802)" style="fill: none; stroke: #9a9a9a; stroke-width: 0.6; stroke-linecap: square"/>
+</g>
+<g id="patch_15">
+<path d="M 163.14 220.21 
+L 163.14 146.37 
+" style="fill: none; stroke: #b5b5b5; stroke-width: 0.6; stroke-linejoin: miter; stroke-linecap: square"/>
+</g>
+<g id="patch_16">
+<path d="M 163.14 220.21 
+L 286.49 220.21 
+" style="fill: none; stroke: #b5b5b5; stroke-width: 0.6; stroke-linejoin: miter; stroke-linecap: square"/>
+</g>
+<g id="line2d_82">
+<path d="M 168.75 156.13 
+L 173.42 168.16 
+L 178.09 173.99 
+L 182.77 175.54 
+L 187.44 174.26 
+L 192.11 171.23 
+L 196.78 167.96 
+L 201.45 164.62 
+L 206.13 161.37 
+L 210.8 158.38 
+L 215.47 156.48 
+L 220.14 155.31 
+L 224.81 154.65 
+L 229.49 154.32 
+L 234.16 154.18 
+L 238.83 154.18 
+L 243.5 154.23 
+L 248.18 154.32 
+L 252.85 154.42 
+L 257.52 154.52 
+L 262.19 154.61 
+L 266.86 154.69 
+L 271.54 154.76 
+L 276.21 154.82 
+L 280.88 154.88 
+" clip-path="url(#pcd22915802)" style="fill: none; stroke: #257de0; stroke-width: 1.5; stroke-linecap: square"/>
+</g>
+<g id="text_56">
+<g style="fill: #191919" transform="translate(163.14 140.37) scale(0.08 -0.08)">
+<use xlink:href="#HiraginoSansGB-W3-6cf0"/>
+<use xlink:href="#HiraginoSansGB-W3-52d2" transform="translate(100 0)"/>
+<use xlink:href="#HiraginoSansGB-W3-89c4" transform="translate(200 0)"/>
+<use xlink:href="#HiraginoSansGB-W3-5219" transform="translate(300 0)"/>
+<use xlink:href="#HiraginoSansGB-W3-ff1a" transform="translate(400 0)"/>
+<use xlink:href="#HiraginoSansGB-W3-5de5" transform="translate(500 0)"/>
+<use xlink:href="#HiraginoSansGB-W3-65f6" transform="translate(600 0)"/>
+<use xlink:href="#HiraginoSansGB-W3-ff08" transform="translate(700 0)"/>
+<use xlink:href="#HiraginoSansGB-W3-25" transform="translate(800 0)"/>
+<use xlink:href="#HiraginoSansGB-W3-ff09" transform="translate(887.9 0)"/>
+</g>
+</g>
+<g id="line2d_83">
+<path d="M 168.75 156.13 
+L 173.42 166.34 
+L 178.09 170.81 
+L 182.77 171.48 
+L 187.44 169.8 
+L 192.11 166.78 
+L 196.78 163.82 
+L 201.45 161.02 
+L 206.13 158.44 
+L 210.8 156.15 
+L 215.47 154.9 
+L 220.14 154.32 
+L 224.81 154.14 
+L 229.49 154.19 
+L 234.16 154.34 
+L 238.83 154.53 
+L 243.5 154.72 
+L 248.18 154.89 
+L 252.85 155.03 
+L 257.52 155.14 
+L 262.19 155.23 
+L 266.86 155.29 
+L 271.54 155.35 
+L 276.21 155.39 
+L 280.88 155.42 
+" clip-path="url(#pcd22915802)" style="fill: none; stroke-dasharray: 6.3,2.4; stroke-dashoffset: 0; stroke: #f47230; stroke-width: 1.5"/>
+<g clip-path="url(#pcd22915802)">
+<use xlink:href="#mf8fb750184" x="173.42" y="166.34" style="fill: #ffffff; stroke: #f47230; stroke-width: 0.9"/>
+<use xlink:href="#mf8fb750184" x="192.11" y="166.78" style="fill: #ffffff; stroke: #f47230; stroke-width: 0.9"/>
+<use xlink:href="#mf8fb750184" x="210.8" y="156.15" style="fill: #ffffff; stroke: #f47230; stroke-width: 0.9"/>
+<use xlink:href="#mf8fb750184" x="229.49" y="154.19" style="fill: #ffffff; stroke: #f47230; stroke-width: 0.9"/>
+<use xlink:href="#mf8fb750184" x="248.18" y="154.89" style="fill: #ffffff; stroke: #f47230; stroke-width: 0.9"/>
+<use xlink:href="#mf8fb750184" x="266.86" y="155.29" style="fill: #ffffff; stroke: #f47230; stroke-width: 0.9"/>
+</g>
+</g>
+</g>
+<g id="axes_6">
+<g id="patch_17">
+<path d="M 307.65 220.21 
+L 430.99 220.21 
+L 430.99 146.37 
+L 307.65 146.37 
+L 307.65 220.21 
+z
+" style="fill: none"/>
+</g>
+<g id="matplotlib.axis_11">
+<g id="xtick_31">
+<g id="line2d_84">
+<g>
+<use xlink:href="#ma866cd8be5" x="313.25" y="220.21" style="fill: #666666; stroke: #666666; stroke-width: 0.5"/>
+</g>
+</g>
+<g id="text_57">
+<g style="fill: #666666" transform="translate(311.02 231.32) scale(0.068 -0.068)">
+<use xlink:href="#HiraginoSansGB-W3-30"/>
+</g>
+</g>
+</g>
+<g id="xtick_32">
+<g id="line2d_85">
+<g>
+<use xlink:href="#ma866cd8be5" x="336.61" y="220.21" style="fill: #666666; stroke: #666666; stroke-width: 0.5"/>
+</g>
+</g>
+<g id="text_58">
+<g style="fill: #666666" transform="translate(334.38 231.32) scale(0.068 -0.068)">
+<use xlink:href="#HiraginoSansGB-W3-35"/>
+</g>
+</g>
+</g>
+<g id="xtick_33">
+<g id="line2d_86">
+<g>
+<use xlink:href="#ma866cd8be5" x="359.98" y="220.21" style="fill: #666666; stroke: #666666; stroke-width: 0.5"/>
+</g>
+</g>
+<g id="text_59">
+<g style="fill: #666666" transform="translate(355.51 231.32) scale(0.068 -0.068)">
+<use xlink:href="#HiraginoSansGB-W3-31"/>
+<use xlink:href="#HiraginoSansGB-W3-30" transform="translate(65.7 0)"/>
+</g>
+</g>
+</g>
+<g id="xtick_34">
+<g id="line2d_87">
+<g>
+<use xlink:href="#ma866cd8be5" x="383.34" y="220.21" style="fill: #666666; stroke: #666666; stroke-width: 0.5"/>
+</g>
+</g>
+<g id="text_60">
+<g style="fill: #666666" transform="translate(378.87 231.32) scale(0.068 -0.068)">
+<use xlink:href="#HiraginoSansGB-W3-31"/>
+<use xlink:href="#HiraginoSansGB-W3-35" transform="translate(65.7 0)"/>
+</g>
+</g>
+</g>
+<g id="xtick_35">
+<g id="line2d_88">
+<g>
+<use xlink:href="#ma866cd8be5" x="406.7" y="220.21" style="fill: #666666; stroke: #666666; stroke-width: 0.5"/>
+</g>
+</g>
+<g id="text_61">
+<g style="fill: #666666" transform="translate(402.23 231.32) scale(0.068 -0.068)">
+<use xlink:href="#HiraginoSansGB-W3-32"/>
+<use xlink:href="#HiraginoSansGB-W3-30" transform="translate(65.7 0)"/>
+</g>
+</g>
+</g>
+<g id="xtick_36">
+<g id="line2d_89">
+<g>
+<use xlink:href="#ma866cd8be5" x="430.06" y="220.21" style="fill: #666666; stroke: #666666; stroke-width: 0.5"/>
+</g>
+</g>
+<g id="text_62">
+<g style="fill: #666666" transform="translate(425.59 231.32) scale(0.068 -0.068)">
+<use xlink:href="#HiraginoSansGB-W3-32"/>
+<use xlink:href="#HiraginoSansGB-W3-35" transform="translate(65.7 0)"/>
+</g>
+</g>
+</g>
+<g id="text_63">
+<g style="fill: #666666" transform="translate(362.12 242.22) scale(0.072 -0.072)">
+<use xlink:href="#HiraginoSansGB-W3-5b63"/>
+<use xlink:href="#HiraginoSansGB-W3-5ea6" transform="translate(100 0)"/>
+</g>
+</g>
+</g>
+<g id="matplotlib.axis_12">
+<g id="ytick_20">
+<g id="line2d_90">
+<path d="M 307.65 202.76 
+L 430.99 202.76 
+" clip-path="url(#pc251ad7c42)" style="fill: none; stroke: #e4e4e4; stroke-width: 0.5; stroke-linecap: square"/>
+</g>
+<g id="line2d_91"/>
+<g id="text_64">
+<g style="fill: #666666" transform="translate(297.22 205.37) scale(0.068 -0.068)">
+<use xlink:href="#HiraginoSansGB-W3-2d"/>
+<use xlink:href="#HiraginoSansGB-W3-34" transform="translate(35.8 0)"/>
+</g>
+</g>
+</g>
+<g id="ytick_21">
+<g id="line2d_92">
+<path d="M 307.65 176.96 
+L 430.99 176.96 
+" clip-path="url(#pc251ad7c42)" style="fill: none; stroke: #e4e4e4; stroke-width: 0.5; stroke-linecap: square"/>
+</g>
+<g id="line2d_93"/>
+<g id="text_65">
+<g style="fill: #666666" transform="translate(297.25 179.57) scale(0.068 -0.068)">
+<use xlink:href="#HiraginoSansGB-W3-2d"/>
+<use xlink:href="#HiraginoSansGB-W3-32" transform="translate(35.8 0)"/>
+</g>
+</g>
+</g>
+<g id="ytick_22">
+<g id="line2d_94">
+<path d="M 307.65 151.17 
+L 430.99 151.17 
+" clip-path="url(#pc251ad7c42)" style="fill: none; stroke: #e4e4e4; stroke-width: 0.5; stroke-linecap: square"/>
+</g>
+<g id="line2d_95"/>
+<g id="text_66">
+<g style="fill: #666666" transform="translate(299.68 153.77) scale(0.068 -0.068)">
+<use xlink:href="#HiraginoSansGB-W3-30"/>
+</g>
+</g>
+</g>
+</g>
+<g id="line2d_96">
+<path d="M 307.65 151.17 
+L 430.99 151.17 
+" clip-path="url(#pc251ad7c42)" style="fill: none; stroke: #9a9a9a; stroke-width: 0.6; stroke-linecap: square"/>
+</g>
+<g id="patch_18">
+<path d="M 307.65 220.21 
+L 307.65 146.37 
+" style="fill: none; stroke: #b5b5b5; stroke-width: 0.6; stroke-linejoin: miter; stroke-linecap: square"/>
+</g>
+<g id="patch_19">
+<path d="M 307.65 220.21 
+L 430.99 220.21 
+" style="fill: none; stroke: #b5b5b5; stroke-width: 0.6; stroke-linejoin: miter; stroke-linecap: square"/>
+</g>
+<g id="line2d_97">
+<path d="M 313.25 151.17 
+L 317.93 155.61 
+L 322.6 155.03 
+L 327.27 154.15 
+L 331.94 153.22 
+L 336.61 152.36 
+L 341.29 151.68 
+L 345.96 151.16 
+L 350.63 150.81 
+L 355.3 150.6 
+L 359.98 150.54 
+L 364.65 150.54 
+L 369.32 150.59 
+L 373.99 150.66 
+L 378.66 150.73 
+L 383.34 150.79 
+L 388.01 150.85 
+L 392.68 150.9 
+L 397.35 150.94 
+L 402.02 150.98 
+L 406.7 151 
+L 411.37 151.02 
+L 416.04 151.04 
+L 420.71 151.05 
+L 425.39 151.06 
+" clip-path="url(#pc251ad7c42)" style="fill: none; stroke: #257de0; stroke-width: 1.5; stroke-linecap: square"/>
+</g>
+<g id="text_67">
+<g style="fill: #191919" transform="translate(307.65 140.37) scale(0.08 -0.08)">
+<use xlink:href="#HiraginoSansGB-W3-6cf0"/>
+<use xlink:href="#HiraginoSansGB-W3-52d2" transform="translate(100 0)"/>
+<use xlink:href="#HiraginoSansGB-W3-89c4" transform="translate(200 0)"/>
+<use xlink:href="#HiraginoSansGB-W3-5219" transform="translate(300 0)"/>
+<use xlink:href="#HiraginoSansGB-W3-ff1a" transform="translate(400 0)"/>
+<use xlink:href="#HiraginoSansGB-W3-901a" transform="translate(500 0)"/>
+<use xlink:href="#HiraginoSansGB-W3-80c0" transform="translate(600 0)"/>
+<use xlink:href="#HiraginoSansGB-W3-ff08" transform="translate(700 0)"/>
+<use xlink:href="#HiraginoSansGB-W3-5e74" transform="translate(800 0)"/>
+<use xlink:href="#HiraginoSansGB-W3-5316" transform="translate(900 0)"/>
+<use xlink:href="#HiraginoSansGB-W3-767e" transform="translate(1000 0)"/>
+<use xlink:href="#HiraginoSansGB-W3-5206" transform="translate(1100 0)"/>
+<use xlink:href="#HiraginoSansGB-W3-70b9" transform="translate(1200 0)"/>
+<use xlink:href="#HiraginoSansGB-W3-ff09" transform="translate(1300 0)"/>
+</g>
+</g>
+<g id="line2d_98">
+<path d="M 313.25 151.17 
+L 317.93 160.86 
+L 322.6 159.54 
+L 327.27 157.57 
+L 331.94 155.52 
+L 336.61 153.7 
+L 341.29 152.27 
+L 345.96 151.22 
+L 350.63 150.55 
+L 355.3 150.2 
+L 359.98 150.11 
+L 364.65 150.18 
+L 369.32 150.31 
+L 373.99 150.46 
+L 378.66 150.61 
+L 383.34 150.74 
+L 388.01 150.84 
+L 392.68 150.92 
+L 397.35 150.98 
+L 402.02 151.02 
+L 406.7 151.05 
+L 411.37 151.07 
+L 416.04 151.08 
+L 420.71 151.09 
+L 425.39 151.09 
+" clip-path="url(#pc251ad7c42)" style="fill: none; stroke-dasharray: 6.3,2.4; stroke-dashoffset: 0; stroke: #f47230; stroke-width: 1.5"/>
+<g clip-path="url(#pc251ad7c42)">
+<use xlink:href="#mf8fb750184" x="317.93" y="160.86" style="fill: #ffffff; stroke: #f47230; stroke-width: 0.9"/>
+<use xlink:href="#mf8fb750184" x="336.61" y="153.7" style="fill: #ffffff; stroke: #f47230; stroke-width: 0.9"/>
+<use xlink:href="#mf8fb750184" x="355.3" y="150.2" style="fill: #ffffff; stroke: #f47230; stroke-width: 0.9"/>
+<use xlink:href="#mf8fb750184" x="373.99" y="150.46" style="fill: #ffffff; stroke: #f47230; stroke-width: 0.9"/>
+<use xlink:href="#mf8fb750184" x="392.68" y="150.92" style="fill: #ffffff; stroke: #f47230; stroke-width: 0.9"/>
+<use xlink:href="#mf8fb750184" x="411.37" y="151.07" style="fill: #ffffff; stroke: #f47230; stroke-width: 0.9"/>
+</g>
+</g>
+</g>
+<g id="legend_1">
+<g id="line2d_99">
+<path d="M 114.15 10.11 
+L 126.73 10.11 
+L 139.31 10.11 
+" style="fill: none; stroke: #257de0; stroke-width: 1.5; stroke-linecap: square"/>
+</g>
+<g id="text_68">
+<g style="fill: #191919" transform="translate(145.23 12.7) scale(0.074 -0.074)">
+<defs>
+<path id="HiraginoSansGB-W3-8d44" d="M 3731 4461 
+C 3654 4102 3507 3866 3251 3648 
+C 2938 3386 2554 3238 1952 3155 
+C 2042 3002 2074 2938 2125 2790 
+C 2208 2816 2272 2829 2310 2842 
+C 2490 2893 2611 2931 2630 2938 
+C 2848 3002 3040 3091 3219 3200 
+C 3590 3430 3821 3699 3962 4064 
+C 4179 3635 4390 3398 4749 3168 
+C 5062 2970 5408 2835 5933 2707 
+C 5997 2893 6042 2989 6125 3110 
+C 5466 3206 5005 3379 4698 3642 
+C 4410 3885 4224 4160 4147 4461 
+L 5350 4461 
+C 5203 4256 5056 4122 4800 3962 
+C 4941 3910 5037 3859 5152 3776 
+C 5421 3981 5555 4122 5747 4390 
+C 5818 4486 5818 4493 5837 4512 
+C 5882 4576 5882 4576 5907 4608 
+L 5658 4819 
+C 5530 4794 5446 4787 5229 4787 
+L 3123 4787 
+C 3232 4941 3277 5018 3405 5248 
+L 3014 5376 
+C 2829 4883 2522 4506 2003 4134 
+C 2144 4038 2195 4000 2285 3878 
+C 2534 4070 2739 4269 2893 4461 
+L 3731 4461 
+z
+M 2035 3904 
+C 1382 3610 915 3456 333 3341 
+L 486 2912 
+C 595 2950 595 2950 710 3002 
+C 838 3053 838 3053 1050 3123 
+C 1344 3226 1747 3392 2144 3558 
+L 2035 3904 
+z
+M 1645 538 
+C 1626 691 1606 1018 1606 1248 
+L 1606 2304 
+L 4774 2304 
+L 4774 1248 
+C 4774 934 4762 774 4730 538 
+L 5222 538 
+C 5197 710 5190 896 5190 1248 
+L 5190 2054 
+C 5190 2336 5197 2547 5216 2688 
+C 5037 2669 4800 2662 4493 2662 
+L 1894 2662 
+C 1581 2662 1363 2669 1184 2688 
+C 1197 2515 1203 2413 1203 2080 
+L 1203 1248 
+C 1203 954 1190 730 1158 538 
+L 1645 538 
+z
+M 1958 4646 
+C 1613 4870 1325 5024 832 5229 
+L 608 4934 
+C 1005 4781 1267 4640 1747 4320 
+L 1958 4646 
+z
+M 2957 2080 
+C 2976 1946 2982 1875 2982 1741 
+C 2982 1402 2957 1146 2899 979 
+C 2790 646 2554 416 2150 250 
+C 1658 51 1120 -38 403 -51 
+C 506 -218 550 -314 602 -454 
+C 947 -416 1133 -390 1171 -390 
+C 1606 -314 1875 -250 2176 -134 
+C 2637 38 2931 237 3110 506 
+C 3296 781 3360 1062 3379 1638 
+C 3392 1952 3392 1952 3405 2080 
+L 2957 2080 
+z
+M 3443 416 
+C 4710 -6 4787 -38 5818 -486 
+L 6016 -115 
+C 5139 237 4762 371 3622 742 
+L 3443 416 
+z
+" transform="scale(0.01562)"/>
+<path id="HiraginoSansGB-W3-7c98" d="M 1395 2752 
+C 1267 2342 1216 2214 1062 1926 
+C 838 1478 614 1165 262 800 
+C 371 710 454 614 531 480 
+C 1011 1062 1280 1555 1504 2278 
+C 1485 2048 1466 1491 1466 1286 
+L 1466 179 
+C 1466 -154 1453 -346 1427 -531 
+L 1894 -531 
+C 1869 -365 1856 -173 1856 173 
+L 1856 2061 
+C 1997 1850 2010 1837 2048 1773 
+C 2259 1472 2298 1402 2438 1152 
+L 2720 1434 
+C 2458 1830 2246 2093 1856 2522 
+L 1856 2752 
+L 2330 2752 
+C 2554 2752 2682 2746 2810 2720 
+L 2810 3136 
+C 2688 3110 2573 3104 2336 3104 
+L 1856 3104 
+L 1856 4704 
+C 1856 4954 1869 5133 1894 5312 
+L 1427 5312 
+C 1453 5114 1466 4941 1466 4698 
+L 1466 3104 
+L 960 3104 
+C 717 3104 544 3117 403 3142 
+L 403 2714 
+C 557 2739 723 2752 954 2752 
+L 1395 2752 
+z
+M 4416 2323 
+L 4416 3642 
+L 5523 3642 
+C 5760 3642 5939 3629 6099 3603 
+L 6099 4051 
+C 5952 4026 5792 4013 5517 4013 
+L 4416 4013 
+L 4416 4634 
+C 4416 4928 4429 5101 4454 5274 
+L 3974 5274 
+C 4000 5094 4013 4922 4013 4634 
+L 4013 2323 
+L 3405 2323 
+C 3162 2323 3027 2330 2874 2349 
+C 2893 2176 2899 2022 2899 1754 
+L 2899 314 
+C 2899 -26 2886 -269 2861 -467 
+L 3296 -467 
+L 3296 -102 
+L 5389 -102 
+L 5389 -467 
+L 5824 -467 
+C 5798 -230 5786 26 5786 358 
+L 5786 1664 
+C 5786 1965 5792 2150 5811 2349 
+C 5632 2330 5472 2323 5235 2323 
+L 4416 2323 
+z
+M 3296 1952 
+L 5389 1952 
+L 5389 269 
+L 3296 269 
+L 3296 1952 
+z
+M 448 4742 
+C 653 4250 762 3885 864 3379 
+L 1216 3514 
+C 1088 4051 992 4358 787 4890 
+L 448 4742 
+z
+M 2509 4896 
+C 2394 4294 2310 4032 2067 3514 
+L 2381 3373 
+C 2618 3898 2707 4134 2874 4774 
+L 2509 4896 
+z
+" transform="scale(0.01562)"/>
+<path id="HiraginoSansGB-W3-6027" d="M 3027 3917 
+C 3066 4064 3098 4186 3130 4333 
+C 3219 4742 3219 4742 3238 4787 
+L 2797 4877 
+C 2790 4704 2778 4582 2739 4378 
+C 2592 3635 2362 3091 1978 2554 
+C 2208 2438 2208 2438 2336 2355 
+C 2611 2790 2746 3059 2912 3552 
+L 3853 3552 
+L 3853 2221 
+L 3117 2221 
+C 2848 2221 2662 2234 2496 2259 
+L 2496 1824 
+C 2669 1850 2886 1862 3149 1862 
+L 3853 1862 
+L 3853 179 
+L 2714 179 
+C 2419 179 2202 192 2016 218 
+L 2016 -237 
+C 2227 -205 2451 -192 2714 -192 
+L 5344 -192 
+C 5606 -192 5830 -205 6042 -237 
+L 6042 218 
+C 5850 192 5645 179 5344 179 
+L 4256 179 
+L 4256 1862 
+L 5120 1862 
+C 5402 1862 5587 1850 5773 1824 
+L 5773 2259 
+C 5600 2234 5414 2221 5126 2221 
+L 4256 2221 
+L 4256 3552 
+L 5254 3552 
+C 5459 3552 5690 3539 5907 3514 
+L 5907 3955 
+C 5760 3930 5574 3917 5248 3917 
+L 4256 3917 
+L 4256 4685 
+C 4256 4922 4269 5139 4301 5331 
+L 3808 5331 
+C 3840 5126 3853 4915 3853 4685 
+L 3853 3917 
+L 3027 3917 
+z
+M 570 2285 
+C 755 2874 838 3347 890 4038 
+L 550 4096 
+C 518 3450 435 3002 237 2419 
+L 570 2285 
+z
+M 1562 -499 
+C 1530 -288 1517 -64 1517 211 
+L 1517 4698 
+C 1517 4947 1530 5133 1562 5344 
+L 1062 5344 
+C 1094 5126 1107 4934 1107 4698 
+L 1107 237 
+C 1107 -19 1094 -282 1062 -499 
+L 1562 -499 
+z
+M 2272 3264 
+C 2195 3635 2093 3981 1978 4243 
+L 1683 4128 
+C 1837 3770 1894 3552 1952 3142 
+L 2272 3264 
+z
+" transform="scale(0.01562)"/>
+<path id="HiraginoSansGB-W3-20" transform="scale(0.01562)"/>
+<path id="DejaVuSans-Oblique-3b8" d="M 2913 2219 
+L 925 2219 
+Q 791 1284 928 888 
+Q 1100 400 1566 400 
+Q 2034 400 2391 891 
+Q 2703 1322 2913 2219 
+z
+M 3009 2750 
+Q 3094 3638 2984 3950 
+Q 2813 4444 2353 4444 
+Q 1875 4444 1525 3956 
+Q 1250 3563 1034 2750 
+L 3009 2750 
+z
+M 2444 4913 
+Q 3194 4913 3494 4250 
+Q 3794 3591 3566 2422 
+Q 3341 1256 2781 594 
+Q 2225 -72 1475 -72 
+Q 722 -72 425 594 
+Q 128 1256 353 2422 
+Q 581 3591 1134 4250 
+Q 1691 4913 2444 4913 
+z
+" transform="scale(0.01562)"/>
+<path id="DejaVuSans-Oblique-77" d="M 544 3500 
+L 1113 3500 
+L 1259 684 
+L 2566 3500 
+L 3231 3500 
+L 3425 684 
+L 4666 3500 
+L 5241 3500 
+L 3641 0 
+L 2969 0 
+L 2797 2900 
+L 1459 0 
+L 781 0 
+L 544 3500 
+z
+" transform="scale(0.01562)"/>
+<path id="DejaVuSans-3d" d="M 678 2906 
+L 4684 2906 
+L 4684 2381 
+L 678 2381 
+L 678 2906 
+z
+M 678 1631 
+L 4684 1631 
+L 4684 1100 
+L 678 1100 
+L 678 1631 
+z
+" transform="scale(0.01562)"/>
+<path id="DejaVuSans-30" d="M 2034 4250 
+Q 1547 4250 1301 3770 
+Q 1056 3291 1056 2328 
+Q 1056 1369 1301 889 
+Q 1547 409 2034 409 
+Q 2525 409 2770 889 
+Q 3016 1369 3016 2328 
+Q 3016 3291 2770 3770 
+Q 2525 4250 2034 4250 
+z
+M 2034 4750 
+Q 2819 4750 3233 4129 
+Q 3647 3509 3647 2328 
+Q 3647 1150 3233 529 
+Q 2819 -91 2034 -91 
+Q 1250 -91 836 529 
+Q 422 1150 422 2328 
+Q 422 3509 836 4129 
+Q 1250 4750 2034 4750 
+z
+" transform="scale(0.01562)"/>
+<path id="DejaVuSans-2e" d="M 684 794 
+L 1344 794 
+L 1344 0 
+L 684 0 
+L 684 794 
+z
+" transform="scale(0.01562)"/>
+<path id="DejaVuSans-37" d="M 525 4666 
+L 3525 4666 
+L 3525 4397 
+L 1831 0 
+L 1172 0 
+L 2766 4134 
+L 525 4134 
+L 525 4666 
+z
+" transform="scale(0.01562)"/>
+<path id="DejaVuSans-35" d="M 691 4666 
+L 3169 4666 
+L 3169 4134 
+L 1269 4134 
+L 1269 2991 
+Q 1406 3038 1543 3061 
+Q 1681 3084 1819 3084 
+Q 2600 3084 3056 2656 
+Q 3513 2228 3513 1497 
+Q 3513 744 3044 326 
+Q 2575 -91 1722 -91 
+Q 1428 -91 1123 -41 
+Q 819 9 494 109 
+L 494 744 
+Q 775 591 1075 516 
+Q 1375 441 1709 441 
+Q 2250 441 2565 725 
+Q 2881 1009 2881 1497 
+Q 2881 1984 2565 2268 
+Q 2250 2553 1709 2553 
+Q 1456 2553 1204 2497 
+Q 953 2441 691 2322 
+L 691 4666 
+z
+" transform="scale(0.01562)"/>
+</defs>
+<use xlink:href="#HiraginoSansGB-W3-5de5"/>
+<use xlink:href="#HiraginoSansGB-W3-8d44" transform="translate(100 0)"/>
+<use xlink:href="#HiraginoSansGB-W3-7c98" transform="translate(200 0)"/>
+<use xlink:href="#HiraginoSansGB-W3-6027" transform="translate(300 0)"/>
+<use xlink:href="#HiraginoSansGB-W3-20" transform="translate(400 0)"/>
+<use xlink:href="#DejaVuSans-Oblique-3b8" transform="translate(433.3 0)"/>
+<use xlink:href="#DejaVuSans-Oblique-77" transform="translate(494.48 -16.41) scale(0.7)"/>
+<use xlink:href="#DejaVuSans-3d" transform="translate(573.95 0)"/>
+<use xlink:href="#DejaVuSans-30" transform="translate(677.22 0)"/>
+<use xlink:href="#DejaVuSans-2e" transform="translate(740.84 0)"/>
+<use xlink:href="#DejaVuSans-37" transform="translate(764.88 0)"/>
+<use xlink:href="#DejaVuSans-35" transform="translate(828.5 0)"/>
+</g>
+</g>
+<g id="line2d_100">
+<path d="M 224.63 10.11 
+L 237.21 10.11 
+L 249.79 10.11 
+" style="fill: none; stroke-dasharray: 6.3,2.4; stroke-dashoffset: 0; stroke: #f47230; stroke-width: 1.5"/>
+<g>
+<use xlink:href="#mf8fb750184" x="237.21" y="10.11" style="fill: #ffffff; stroke: #f47230; stroke-width: 0.9"/>
+</g>
+</g>
+<g id="text_69">
+<g style="fill: #191919" transform="translate(255.71 12.7) scale(0.074 -0.074)">
+<defs>
+<path id="HiraginoSansGB-W3-8f83" d="M 922 2618 
+L 1389 4224 
+L 2253 4224 
+C 2509 4224 2624 4218 2797 4192 
+L 2797 4621 
+C 2643 4595 2522 4589 2259 4589 
+L 1491 4589 
+L 1504 4621 
+L 1568 4851 
+C 1581 4909 1594 4954 1606 4992 
+C 1632 5069 1658 5139 1715 5306 
+L 1248 5389 
+C 1222 5107 1178 4870 1114 4646 
+L 1094 4589 
+L 851 4589 
+C 582 4589 448 4595 301 4621 
+L 301 4192 
+C 467 4218 595 4224 838 4224 
+L 992 4224 
+L 589 2861 
+C 538 2726 506 2669 416 2560 
+L 595 2240 
+C 730 2259 813 2266 1011 2266 
+L 1651 2266 
+L 1651 1261 
+C 1139 1152 646 1088 333 1075 
+L 390 634 
+C 512 666 550 672 685 698 
+C 1171 787 1171 787 1651 883 
+L 1651 192 
+C 1651 -58 1638 -262 1606 -486 
+L 2080 -486 
+C 2048 -275 2035 -77 2035 186 
+L 2035 973 
+C 2560 1101 2560 1101 2880 1184 
+L 2880 1549 
+C 2419 1421 2285 1389 2035 1338 
+L 2035 2266 
+L 2131 2266 
+C 2355 2266 2605 2253 2797 2227 
+L 2797 2656 
+C 2618 2630 2419 2618 2131 2618 
+L 2035 2618 
+L 2035 3104 
+C 2035 3302 2042 3430 2074 3616 
+L 1613 3616 
+C 1638 3450 1651 3302 1651 3104 
+L 1651 2618 
+L 922 2618 
+z
+M 5037 2662 
+C 4973 2259 4838 1939 4518 1421 
+C 4256 1824 4109 2170 4013 2586 
+L 3616 2413 
+C 3648 2349 3680 2285 3718 2189 
+C 3904 1709 4038 1440 4275 1075 
+C 4083 832 4006 749 3808 570 
+C 3475 262 3213 90 2765 -128 
+C 2899 -262 2963 -346 3040 -493 
+C 3622 -166 4096 230 4512 749 
+C 4960 205 5382 -154 5958 -486 
+C 6061 -301 6099 -237 6234 -96 
+C 5587 237 5152 589 4755 1075 
+C 5037 1510 5107 1651 5286 2093 
+C 5389 2336 5440 2470 5453 2496 
+L 5037 2662 
+z
+M 4826 4454 
+C 4627 4800 4416 5114 4224 5344 
+L 3904 5146 
+C 4179 4774 4211 4723 4371 4454 
+L 3610 4454 
+C 3360 4454 3181 4467 3027 4493 
+L 3027 4051 
+C 3181 4077 3366 4090 3610 4090 
+L 5485 4090 
+C 5709 4090 5875 4083 6067 4058 
+L 6067 4486 
+C 5920 4467 5722 4454 5485 4454 
+L 4826 4454 
+z
+M 3885 3878 
+C 3597 3258 3373 2957 2899 2541 
+C 3040 2426 3091 2368 3181 2240 
+C 3661 2701 3904 3046 4224 3699 
+L 3885 3878 
+z
+M 4794 3661 
+C 4966 3501 5171 3283 5382 3040 
+C 5664 2707 5786 2547 5907 2355 
+L 6208 2662 
+C 5901 3059 5562 3430 5088 3898 
+L 4794 3661 
+z
+" transform="scale(0.01562)"/>
+<path id="HiraginoSansGB-W3-7075" d="M 5018 3814 
+L 5018 3232 
+L 1427 3232 
+C 1146 3232 986 3238 794 3264 
+L 794 2835 
+C 979 2861 1158 2867 1434 2867 
+L 4915 2867 
+C 5178 2867 5242 2867 5459 2854 
+C 5446 3014 5440 3136 5440 3347 
+L 5440 4621 
+C 5440 4826 5446 4928 5459 5114 
+C 5286 5094 5139 5088 4896 5088 
+L 1472 5088 
+C 1190 5088 1011 5101 813 5126 
+L 813 4685 
+C 998 4710 1184 4717 1472 4717 
+L 5018 4717 
+L 5018 4186 
+L 1677 4186 
+C 1402 4186 1222 4192 1037 4211 
+L 1037 3789 
+C 1203 3808 1331 3814 1670 3814 
+L 5018 3814 
+z
+M 2874 2618 
+C 2899 2445 2899 2419 2899 2330 
+C 2899 1690 2701 1190 2298 800 
+C 1830 358 1210 90 397 -19 
+C 493 -128 557 -224 621 -397 
+C 1325 -262 1805 -70 2259 262 
+C 2714 602 2957 928 3130 1453 
+C 3283 966 3565 595 4038 262 
+C 4499 -58 5050 -275 5805 -422 
+C 5862 -256 5901 -173 6003 -13 
+C 5229 115 4749 282 4282 589 
+C 3654 1005 3315 1568 3315 2214 
+C 3315 2355 3328 2515 3347 2618 
+L 2874 2618 
+z
+M 4954 2317 
+C 4698 1933 4429 1658 4038 1389 
+L 4326 1139 
+C 4672 1395 4986 1696 5286 2067 
+L 4954 2317 
+z
+M 1094 960 
+C 1581 1427 1734 1626 1997 2150 
+L 1619 2298 
+C 1402 1818 1242 1606 774 1216 
+L 1094 960 
+z
+" transform="scale(0.01562)"/>
+<path id="HiraginoSansGB-W3-6d3b" d="M 4154 4499 
+C 4698 4602 5261 4730 5638 4838 
+C 5773 4877 5773 4877 5850 4896 
+L 5555 5280 
+C 5363 5178 5178 5114 4819 5024 
+C 3923 4794 3002 4672 2112 4659 
+C 2208 4499 2240 4416 2278 4269 
+C 2765 4294 3213 4346 3744 4429 
+L 3744 3392 
+L 2528 3392 
+C 2253 3392 2048 3405 1882 3430 
+L 1882 2976 
+C 2061 3002 2285 3014 2528 3014 
+L 3744 3014 
+L 3744 1926 
+L 2803 1926 
+C 2598 1926 2464 1933 2336 1952 
+C 2355 1792 2362 1606 2362 1389 
+L 2362 160 
+C 2362 -109 2355 -294 2330 -467 
+L 2765 -467 
+L 2765 -102 
+L 5242 -102 
+L 5242 -467 
+L 5677 -467 
+C 5658 -333 5645 -102 5645 154 
+L 5645 1370 
+C 5645 1651 5651 1824 5670 1952 
+C 5562 1933 5408 1926 5178 1926 
+L 4154 1926 
+L 4154 3014 
+L 5402 3014 
+C 5664 3014 5869 3002 6054 2976 
+L 6054 3430 
+C 5882 3405 5683 3392 5402 3392 
+L 4154 3392 
+L 4154 4499 
+z
+M 2765 1562 
+L 5242 1562 
+L 5242 275 
+L 2765 275 
+L 2765 1562 
+z
+M 525 4941 
+C 1030 4602 1286 4390 1638 4045 
+L 1888 4384 
+C 1542 4704 1280 4909 787 5235 
+L 525 4941 
+z
+M 282 3309 
+C 749 3072 1037 2880 1459 2515 
+L 1683 2886 
+C 1229 3238 1011 3373 506 3622 
+L 282 3309 
+z
+M 1421 1811 
+C 1114 1082 877 659 518 198 
+C 442 102 390 45 320 -19 
+L 685 -352 
+C 730 -282 730 -282 774 -205 
+C 806 -160 909 0 1075 256 
+C 1222 486 1549 1120 1747 1555 
+L 1421 1811 
+z
+" transform="scale(0.01562)"/>
+</defs>
+<use xlink:href="#HiraginoSansGB-W3-5de5" transform="translate(0 0.79687)"/>
+<use xlink:href="#HiraginoSansGB-W3-8d44" transform="translate(100 0.79687)"/>
+<use xlink:href="#HiraginoSansGB-W3-8f83" transform="translate(200 0.79687)"/>
+<use xlink:href="#HiraginoSansGB-W3-7075" transform="translate(300 0.79687)"/>
+<use xlink:href="#HiraginoSansGB-W3-6d3b" transform="translate(400 0.79687)"/>
+<use xlink:href="#HiraginoSansGB-W3-20" transform="translate(500 0.79687)"/>
+<use xlink:href="#DejaVuSans-Oblique-3b8" transform="translate(533.3 0.79687)"/>
+<use xlink:href="#DejaVuSans-Oblique-77" transform="translate(594.48 -15.61) scale(0.7)"/>
+<use xlink:href="#DejaVuSans-3d" transform="translate(673.95 0.79687)"/>
+<use xlink:href="#DejaVuSans-30" transform="translate(777.22 0.79687)"/>
+<use xlink:href="#DejaVuSans-2e" transform="translate(840.84 0.79687)"/>
+<use xlink:href="#DejaVuSans-35" transform="translate(872.63 0.79687)"/>
+</g>
+</g>
+</g>
+</g>
+<defs>
+<clipPath id="p9354035755">
+<rect x="18.64" y="38.47" width="123.34" height="73.84"/>
+</clipPath>
+<clipPath id="p97cf08f548">
+<rect x="163.14" y="38.47" width="123.34" height="73.84"/>
+</clipPath>
+<clipPath id="p124b506c26">
+<rect x="307.65" y="38.47" width="123.34" height="73.84"/>
+</clipPath>
+<clipPath id="p7b19e1f634">
+<rect x="18.64" y="146.37" width="123.34" height="73.84"/>
+</clipPath>
+<clipPath id="pcd22915802">
+<rect x="163.14" y="146.37" width="123.34" height="73.84"/>
+</clipPath>
+<clipPath id="pc251ad7c42">
+<rect x="307.65" y="146.37" width="123.34" height="73.84"/>
+</clipPath>
+</defs>
+</svg>

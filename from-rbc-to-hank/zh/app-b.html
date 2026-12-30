@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>附录 B 运行代码 · 从 RBC 到 HANK</title>
+<meta name="description" content="B.1 准备# 代码由 Dynare 运行，先从 www.dynare.org 安装 Dynare 7 或更新版本 (Dynare Team 2026)，并安装 MATLAB 或 GNU Octave。第 1 至 10 章与附录 至 的代码只用到基本功能；第 11、12 章必须用 Dynare 7。">
+<meta name="author" content="许文立">
+<link rel="alternate" hreflang="en" href="../en/app-b.html">
+<link rel="stylesheet" href="../assets/math/katex.min.css">
+<link rel="stylesheet" href="../assets/book.css">
+<script>try{const t=localStorage.getItem("book-theme");if(t)document.documentElement.dataset.theme=t}catch{}</script>
+<script src="../assets/book.js" defer></script><script src="../assets/lab.js" defer></script>
+</head>
+<body class="part0">
+<a class="skip" href="#main">跳到正文</a>
+<header class="bar"><button type="button" class="menu" data-act="menu" aria-expanded="false" aria-label="目录"><svg viewBox="0 0 18 18"><path d="M2 4h14M2 9h14M2 14h14"/></svg></button>
+<a class="brand" href="index.html"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="17" width="20" height="5" fill="var(--p1)"/><rect x="2" y="11" width="20" height="5" fill="var(--p2)"/><rect x="2" y="2" width="9.5" height="8" fill="var(--p3)"/><rect x="12.5" y="2" width="9.5" height="8" fill="var(--p4)"/></svg><span>从 RBC 到 HANK</span></a>
+<nav aria-label="工具"><a class="labword" href="lab.html">代码实验室</a><button type="button" data-act="search" aria-label="搜索"><svg viewBox="0 0 18 18"><circle cx="7.5" cy="7.5" r="5"/><path d="M11.5 11.5 16 16"/></svg><span>搜索</span></button><span class="langs" aria-label="语言"><span aria-current="true" lang="zh-CN">中</span><a href="../en/app-b.html" hreflang="en" lang="en" data-act="lang" title="English">EN</a></span><button type="button" data-act="theme"><svg viewBox="0 0 18 18"><circle cx="9" cy="9" r="6.5"/><path d="M9 2.5v13A6.5 6.5 0 0 0 9 2.5" fill="currentColor"/></svg></button></nav></header>
+<div class="shell"><nav class="side" aria-label="目录"><ol><li class="part0"><a href="preface.html"><span>前言</span></a></li><li class="group part1">商品、资本与劳动</li><li class="part1"><a href="ch01.html"><span>1</span><span>实际经济周期模型</span></a></li><li class="part1"><a href="ch02.html"><span>2</span><span>实际摩擦：习惯、调整成本与利用率</span></a></li><li class="group part2">名义刚性与货币政策</li><li class="part2"><a href="ch03.html"><span>3</span><span>粘性价格与货币政策</span></a></li><li class="part2"><a href="ch04.html"><span>4</span><span>粘性工资：完整的中等规模模型</span></a></li><li class="group part3">政府、银行、世界与气候</li><li class="part3"><a href="ch05.html"><span>5</span><span>财政政策：税收与政府债务</span></a></li><li class="part3"><a href="ch06.html"><span>6</span><span>银行与金融摩擦</span></a></li><li class="part3"><a href="ch07.html"><span>7</span><span>开放经济：两个国家与关税</span></a></li><li class="part3"><a href="ch08.html"><span>8</span><span>气候与碳定价</span></a></li><li class="group part4">异质性家庭</li><li class="part4"><a href="ch09.html"><span>9</span><span>月光族：两类家庭的模型</span></a></li><li class="part4"><a href="ch10.html"><span>10</span><span>收入风险：易处理的 HANK 模型</span></a></li><li class="part4"><a href="ch11.html"><span>11</span><span>财富分布：一资产 HANK 模型</span></a></li><li class="part4"><a href="ch12.html"><span>12</span><span>两种资产：完整的 HANK 模型</span></a></li><li class="group part0">附录</li><li class="part0"><a href="app-a.html"><span>A</span><span>求解方法</span></a></li><li class="part0"><a href="app-b.html" aria-current=page><span>B</span><span>运行代码</span></a><ol class="sections"><li><a href="#sb-1"><span>B.1</span><span>准备</span></a></li><li><a href="#sb-2"><span>B.2</span><span>不同的方案</span></a></li><li><a href="#sb-3"><span>B.3</span><span>复现全书</span></a></li><li><a href="#sb-4"><span>B.4</span><span>常见问题</span></a></li><li><a href="#sb-5"><span>B.5</span><span>两资产模型的稳态程序</span></a></li><li><a href="#further"><span>进一步阅读</span></a></li></ol></li><li class="part0"><a href="app-c.html"><span>C</span><span>价格与工资的其他设定</span></a></li><li class="part0"><a href="app-d.html"><span>D</span><span>家庭与企业的其他设定</span></a></li><li class="part0"><a href="app-e.html"><span>E</span><span>增长与开放经济的其他设定</span></a></li><li class="part0"><a href="app-f.html"><span>F</span><span>政策的其他设定</span></a></li><li class="part0"><a href="app-g.html"><span>G</span><span>记号与校准</span></a></li><li class="part0"><a href="app-h.html"><span>H</span><span>在宏观模型工坊中重现</span></a></li><li class="group part0">其他</li><li><a href="lab.html"><span>代码实验室</span></a></li><li><a href="refs.html"><span>参考文献</span></a></li></ol></nav>
+<main id="main">
+<article>
+<header class="opener" id="top"><div><p><b>附录 B</b></p><h1>运行代码</h1></div><a class="map" href="index.html" aria-label="回到积木塔"><svg viewBox="0 0 106 80" aria-hidden="true"><rect x="0" y="70" width="78.6" height="8.6"/><rect x="0" y="60" width="78.6" height="8.6"/><rect x="0" y="50" width="78.6" height="8.6"/><rect x="0" y="40" width="78.6" height="8.6"/><rect x="0" y="0" width="8.6" height="38.6"/><rect x="10" y="0" width="8.6" height="38.6"/><rect x="20" y="0" width="8.6" height="38.6"/><rect x="30" y="0" width="8.6" height="38.6"/><rect x="40" y="30" width="38.6" height="8.6"/><rect x="40" y="20" width="38.6" height="8.6"/><rect x="40" y="10" width="38.6" height="8.6"/><rect x="40" y="0" width="38.6" height="8.6"/><rect x="86" y="70" width="8.6" height="8.6"/><rect class=on x="96" y="70" width="8.6" height="8.6"/><rect x="86" y="60" width="8.6" height="8.6"/><rect x="96" y="60" width="8.6" height="8.6"/><rect x="86" y="50" width="8.6" height="8.6"/><rect x="96" y="50" width="8.6" height="8.6"/><rect x="86" y="40" width="8.6" height="8.6"/><rect x="96" y="40" width="8.6" height="8.6"/></svg></a></header>
+<h2 id="sb-1"><span class="num">B.1</span> 准备<a class="here" href="#sb-1" aria-label="本节链接">#</a></h2>
+<p>代码由 Dynare 运行，先从 <code>www.dynare.org</code> 安装 Dynare 7 或更新版本 (<a class="cite" href="#ref-dynare7">Dynare Team 2026</a>)，并安装 MATLAB 或 GNU Octave。第 1 至 10 章与附录 <a class="ref chapter" href="app-c.html">C</a> 至 <a class="ref chapter" href="app-f.html">F</a> 的代码只用到基本功能；第 11、12 章必须用 Dynare 7。</p>
+<p>然后下载本书的公开仓库 <a class="url" href="https://github.com/wenddymacro/from_rbc_to_hank" rel="noopener">https://github.com/wenddymacro/from_rbc_to_hank</a>：在网页上点击“Code”，再选“Download ZIP”，或者用 <code>git clone</code>。复现所需的文件都在其中的 <code>replication</code> 文件夹。模型代码在它的 <code>dynare/zh</code>（中文注释）与 <code>dynare/en</code>（英文注释），两套内容相同。同一文件夹中的文件不要分开，因为案例文件和附录中的替换文件会调用各章的主文件。每个文件开头都写明了用途、运行方法、选项和所需的其他文件。</p>
+<p>启动 MATLAB 或 Octave，把 Dynare 的 <code>matlab</code> 文件夹加入路径，进入 <code>dynare/zh</code>，就可以运行下面的命令。若电脑上装有几个版本的 Dynare，先运行 <code>restoredefaultpath</code> 清除已有的路径，再加入 Dynare 7；否则启动文件载入的旧版本可能被误用。命令 <code>dynare_version</code> 会显示当前的版本号。</p>
+<div class="snippet"><pre><code>addpath('/path/to/dynare/matlab')
+dynare ch01_rbc</code></pre></div>
+<p>脉冲响应保存在 <code>oo_.irfs</code> 中，例如 <code>oo_.irfs.y_ea</code> 是产出对生产率冲击的响应。各章变量名与正文符号的对应写在代码开头的注释里。稳态在 <code>oo_.steady_state</code> 中，理论方差在 <code>oo_.var</code> 中。案例文件的结果放在结构 <code>keep</code> 中。</p>
+<p>前十章与附录中的模型各在几秒内完成。第 11 章约需 1 分钟，第 12 章约需 2 至 3 分钟，时间主要花在动态求解上。</p>
+<h2 id="sb-2"><span class="num">B.2</span> 不同的方案<a class="here" href="#sb-2" aria-label="本节链接">#</a></h2>
+<p>一些案例和附录中的替换设定含有几种方案，用宏变量切换。在命令后加上选项即可，例如</p>
+<div class="snippet"><pre><code>dynare ch04_spain -DPEG=0 -DTHW=0.5</code></pre></div>
+<div class="scroll"><table><thead><tr><th>文件</th><th>选项</th><th>含义</th></tr></thead><tbody><tr><td><a class="file" href="lab.html#ch01_japan"><code>ch01_japan</code></a></td><td><code>-DHOURS=1</code></td><td>加入法定工时缩短</td></tr><tr><td><a class="file" href="lab.html#ch03_fed"><code>ch03_fed</code></a></td><td><code>-DWAGES=1</code></td><td>换用第 4 章带粘性工资的模型</td></tr><tr><td><a class="file" href="lab.html#ch04_spain"><code>ch04_spain</code></a></td><td><code>-DPEG=8</code>, <code>-DPEG=0</code></td><td>利率固定的季度数；0 表示按规则调整</td></tr><tr><td></td><td><code>-DTHW=0.75</code>, <code>-DTHW=0.5</code></td><td>工资不变的概率</td></tr><tr><td><a class="file" href="lab.html#ch05_vat"><code>ch05_vat</code></a></td><td><code>-DLAST=4</code></td><td>减税只持续四个季度</td></tr><tr><td></td><td><code>-DFIRST=5</code></td><td>提前一年公布</td></tr><tr><td><a class="file" href="lab.html#ch06_crisis"><code>ch06_crisis</code></a></td><td><code>-DPOLICY=10</code></td><td>央行信贷对利差的反应系数</td></tr><tr><td><a class="file" href="lab.html#ch07_tariff"><code>ch07_tariff</code></a></td><td><code>-DRETALIATE=0</code></td><td>对方不采取反制关税</td></tr><tr><td><a class="file" href="lab.html#ch08_ets"><code>ch08_ets</code></a></td><td><code>-DTARGET=200 -DYEARS=10</code></td><td>目标碳价（元/吨）与达到目标的年数</td></tr><tr><td><a class="file" href="lab.html#ch09_tank"><code>ch09_tank</code></a></td><td><code>-DLH=0.001</code></td><td>月光族的比重；接近零即代表性家庭</td></tr><tr><td><a class="file" href="lab.html#ch10_thank"><code>ch10_thank</code></a></td><td><code>-DCYC=5</code>, <code>-DCYC=-5</code></td><td>风险的周期性 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>ζ</mi><mi>h</mi></msub></mrow><annotation encoding="application/x-tex">\zeta_h</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.8889em;vertical-align:-0.1944em;"></span><span class="mord"><span class="mord mathnormal" style="margin-right:0.0738em;">ζ</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3361em;"><span style="top:-2.55em;margin-left:-0.0738em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight">h</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span></span></span></span></td></tr><tr class="rule"><td><a class="file" href="lab.html#alt_largeshock"><code>alt_largeshock</code></a></td><td><code>-DROTEMBERG=0</code></td><td>换用 Calvo 合约；默认为调价成本</td></tr><tr><td></td><td><code>-DSIZE=0.02</code></td><td>冲击的大小与方向；正为加息，默认为降息</td></tr><tr><td><a class="file" href="lab.html#alt_gap"><code>alt_gap</code></a></td><td><code>-DGAPRULE=0</code></td><td>利率对产出水平反应</td></tr><tr><td><a class="file" href="lab.html#alt_habits"><code>alt_habits</code></a></td><td><code>-DFIXED=1</code></td><td>以稳态消费为固定参照</td></tr><tr><td><a class="file" href="lab.html#alt_publicgood"><code>alt_publicgood</code></a></td><td><code>-DTHG=-0.3</code></td><td>公共服务与私人消费互补</td></tr><tr><td><a class="file" href="lab.html#alt_utilisation"><code>alt_utilisation</code></a></td><td><code>-DWDEP=0.5</code></td><td>折旧在边际成本中的比重</td></tr><tr><td><a class="file" href="lab.html#alt_materials"><code>alt_materials</code></a></td><td><code>-DFIX=0</code>, <code>-DMAT=0</code></td><td>没有固定成本；没有中间投入品</td></tr><tr><td><a class="file" href="lab.html#alt_money"><code>alt_money</code></a></td><td><code>-DMOTIVE=2</code>, <code>-DQUANTITY=1</code></td><td>货币节省交易费用；货币增长规则</td></tr><tr><td><a class="file" href="lab.html#alt_world"><code>alt_world</code></a></td><td><code>-DINVOICE=1</code>, <code>-DINVOICE=2</code></td><td>以出口国或进口国货币定价；默认为基准国货币</td></tr><tr><td><a class="file" href="lab.html#alt_cbam"><code>alt_cbam</code></a></td><td><code>-DCBAM=0</code>, <code>-DCBAM=2</code></td><td>没有边境调节；两国都按差额征收或退还</td></tr><tr><td><a class="file" href="lab.html#alt_macropru"><code>alt_macropru</code></a></td><td><code>-DKMP=0</code></td><td>费率的反应系数；0 即第 6 章</td></tr><tr><td><a class="file" href="lab.html#alt_carbon"><code>alt_carbon</code></a></td><td><code>-DTOOL=2</code></td><td>强度目标；默认为总量控制</td></tr></tbody></table></div>
+<h2 id="sb-3"><span class="num">B.3</span> 复现全书<a class="here" href="#sb-3" aria-label="本节链接">#</a></h2>
+<p>公开仓库中的复现文件夹 <code>replication</code> 可以一次重算书中的全部结果。它不依赖别的文件夹，内容如下。</p>
+<div class="scroll"><table><tbody><tr><td><code>README.md</code></td><td>说明，以及每一章的代码、方案、图与表的对照</td></tr><tr><td><code>run_all.m</code>, <code>variants.csv</code></td><td>运行全部 73 种方案的程序，以及方案清单</td></tr><tr><td><code>dynare</code></td><td>42 个模型文件与两个稳态程序</td></tr><tr><td><code>data</code></td><td>事实图与案例所用的数据，以及下载它们的程序</td></tr><tr><td><code>python</code></td><td>画出全部插图，并复算各表与正文中的数字</td></tr><tr><td><code>reference</code></td><td>作者算出的结果，供比较</td></tr><tr><td><code>workshop</code></td><td>可导入“<a class="href" href="https://www.infsum.com/zh/products/macroforge/workbench" rel="noopener">宏观模型工坊</a>”的配置，见附录 <a class="ref chapter" href="app-h.html">H</a></td></tr></tbody></table></div>
+<p>第一步，在 MATLAB 或 Octave 中加入 Dynare 的路径，进入复现文件夹，运行</p>
+<div class="snippet"><pre><code>run_all                       % 全部方案
+run_all ch04                  % 只运行第 4 章</code></pre></div>
+<p>每种方案的结果存入 <code>results</code>，同时与 <code>reference</code> 中的结果比较，并显示最大的相对差。换一种软件或电脑，差别一般不超过 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mn>10</mn><mrow><mo>−</mo><mn>7</mn></mrow></msup></mrow><annotation encoding="application/x-tex">10^{-7}</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.8141em;"></span><span class="mord">1</span><span class="mord"><span class="mord">0</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.8141em;"><span style="top:-3.063em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mtight">−</span><span class="mord mtight">7</span></span></span></span></span></span></span></span></span></span></span></span>，只有附录 <a class="ref chapter" href="app-d.html">D</a> 的中间品模型约为 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>2</mn><mo>×</mo><msup><mn>10</mn><mrow><mo>−</mo><mn>5</mn></mrow></msup></mrow><annotation encoding="application/x-tex">2\times10^{-5}</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.7278em;vertical-align:-0.0833em;"></span><span class="mord">2</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">×</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:0.8141em;"></span><span class="mord">1</span><span class="mord"><span class="mord">0</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.8141em;"><span style="top:-3.063em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mtight">−</span><span class="mord mtight">5</span></span></span></span></span></span></span></span></span></span></span></span>；超过 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mn>10</mn><mrow><mo>−</mo><mn>4</mn></mrow></msup></mrow><annotation encoding="application/x-tex">10^{-4}</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.8141em;"></span><span class="mord">1</span><span class="mord"><span class="mord">0</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.8141em;"><span style="top:-3.063em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mtight">−</span><span class="mord mtight">4</span></span></span></span></span></span></span></span></span></span></span></span> 时程序会指出。全部运行一遍，MATLAB 约需五分钟，Octave 约需十分钟。</p>
+<p>第二步，用 Python 画图，并核对书中的数字。需要 NumPy、SciPy、pandas 和 Matplotlib。</p>
+<div class="snippet"><pre><code>python3 python/figures.py     # 全部插图
+python3 python/tables.py      # 各表与正文中的数字</code></pre></div>
+<p>两个程序先读取 <code>results</code> 中你自己算出的结果，没有时用 <code>reference</code>，因此不装 Dynare 也能画图。<code>tables.py</code> 把算出的数字逐个与书上印出的数字比较。</p>
+<h2 id="sb-4"><span class="num">B.4</span> 常见问题<a class="here" href="#sb-4" aria-label="本节链接">#</a></h2>
+<dl><dt>“Blanchard &amp; Kahn conditions are not satisfied”</dt><dd>先看不稳定根是多了还是少了，再按附录 <a class="ref chapter" href="app-a.html">A</a> 的说明检查时序与政策参数。</dd><dt>无法识别 <code>num_procs</code></dt><dd>Dynare 中没有适合当前软件的 MEX 文件。用 Homebrew 或 Linux 软件包安装的 Dynare 通常只供 Octave 使用；在 MATLAB 中请用官网的安装包。</dd><dt>稳态求解失败</dt><dd>多半是改参数后某个反推的参数不再有意义，例如自给率大于 1。在 <code>steady_state_model</code> 中逐行检查。</dd><dt>注释</dt><dd>在 <code>verbatim;</code> 与 <code>end;</code> 之间的语句是 MATLAB 代码，注释用 <code>%</code> 而不是 <code>//</code>。</dd><dt>修改异质性模型</dt><dd>稳态由 <a class="file" href="lab.html#hank1_steady"><code>hank1_steady.m</code></a> 或 <a class="file" href="lab.html#hank2_steady"><code>hank2_steady.m</code></a> 计算。修改 <code>.mod</code> 中的家庭方程时，必须同时修改稳态文件，否则 <code>heterogeneity_load_steady_state</code> 会报告残差过大。</dd></dl>
+<h2 id="sb-5"><span class="num">B.5</span> 两资产模型的稳态程序<a class="here" href="#sb-5" aria-label="本节链接">#</a></h2>
+<p>第 12 章的家庭问题由下面的程序求解。它依次完成五步：计算总量，离散收入过程，用二维内生网格法求决策，用直方图法求分布，对贴现因子求根。函数 <code>respond</code> 计算案例中各类家庭对一串额外收入的反应。</p>
+<section class="code" id="code-hank2_steady" data-file="hank2_steady.m" data-variants="[]"><header><a class="name" href="lab.html#hank2_steady">hank2_steady.m</a></header><pre tabindex="0"><code><span class="l"><i class="c">% ============================================================================</i>
+</span><span class="l"><i class="c">% 《从 RBC 到 HANK：用搭积木的方法学习动态随机一般均衡模型》随书代码</i>
+</span><span class="l"><i class="c">% 第 12 章 两资产 HANK 模型的稳态</i>
+</span><span class="l"><i class="c">% 说明：做法同 hank1_steady.m，家庭在流动与非流动资产之间选择，用二维内生网格法</i>
+</span><span class="l"><i class="c">% 用法：由 ch12_hank2.mod 调用：[ss, par, more] = hank2_steady(p)</i>
+</span><span class="l"><i class="c">% 作者：许文立，澳门城市大学金融学院，wlxu@cityu.edu.mo</i>
+</span><span class="l"><i class="c">% 版本：2026 年 12 月，在 Dynare 7.1 下用 MATLAB R2021a 与 GNU Octave 11 运行通过</i>
+</span><span class="l"><i class="c">% ============================================================================</i>
+</span><span class="l"><i class="k">function</i> [ss, par, more] = hank2_steady(p)
+</span><span class="l"><i class="c">% 两资产 HANK 模型的稳态，结构按 Dynare 的要求排列</i>
+</span><span class="l"><i class="c">% 数组次序为（效率，期初流动资产 b，期初非流动资产 a）</i>
+</span><span class="l">
+</span><span class="l"><i class="c">% ---- 总量</i>
+</span><span class="l">R = 1/p.beta;  Rb = R-p.xib;  mc = (p.eps-1)/p.eps;  n = p.nss;  rk = R-1+p.delta;
+</span><span class="l">k = n*(p.alpha*mc/rk)^(1/(1-p.alpha));  y = k^p.alpha*n^(1-p.alpha);
+</span><span class="l">x = p.delta*k;  g = p.gy*y;  w = (1-p.alpha)*mc*y/n;
+</span><span class="l">d = y-w*n-x;  W = p.wy*y;  share = W*(R-1)/d;
+</span><span class="l">Z = w*n-g+(1-share)*d;                       <i class="c">% 人均非资产收入</i>
+</span><span class="l">
+</span><span class="l"><i class="c">% ---- 收入风险</i>
+</span><span class="l">ne = 3;  pr = (1+p.rhoe)/2;  P = 1;
+</span><span class="l"><i class="k">for</i> m = 2:ne
+</span><span class="l">  O = zeros(m-1,1);
+</span><span class="l">  P = pr*[P O; O<i class="s">' 0]+(1-pr)*[O P; 0 O'</i>]+(1-pr)*[O<i class="s">' 0; P O]+pr*[0 O'</i>; O P];
+</span><span class="l">  P(2:<i class="k">end</i>-1,:) = P(2:<i class="k">end</i>-1,:)/2;
+</span><span class="l"><i class="k">end</i>
+</span><span class="l">pe = arrayfun(@(j) nchoosek(ne-1,j), 0:ne-1)'/2^(ne-1);
+</span><span class="l">e = exp(linspace(-1,1,ne)<i class="s">'*p.sde*sqrt(ne-1));  e = e/(pe'</i>*e);
+</span><span class="l">
+</span><span class="l"><i class="c">% ---- 以人均非资产收入为单位的网格</i>
+</span><span class="l">dense = @(top,n) logspace(log10(0.25),log10(top+0.25),n)-0.25;
+</span><span class="l">s.b = dense(max(50,4*W/Z),40);  s.a = dense(max(400,120*W/Z),50);
+</span><span class="l">s.m = fliplr(dense(1,40));                   <i class="c">% 流动性约束的乘子</i>
+</span><span class="l">s.e = e;  s.P = P;  s.R = R;  s.Rb = Rb;  s.sigma = p.sigma;  s.chi1 = p.chi1;  s.chi0 = p.chi0;
+</span><span class="l">na = numel(s.a);  nb = numel(s.b);
+</span><span class="l">
+</span><span class="l"><i class="c">% ---- 反推贴现因子，使两类资产之和等于 W</i>
+</span><span class="l">[~,B,A] = ndgrid(e,s.b,s.a);
+</span><span class="l">V.a = 1./(0.6+1.1*B+A);  V.b = 1./(0.5+B+1.2*A);
+</span><span class="l">q = [log(0.0150) log(0.0145)];  f = [NaN NaN];
+</span><span class="l"><i class="k">for</i> it = 1:40
+</span><span class="l">  betah = (1-exp(q(2)))/R;
+</span><span class="l">  tol = 1e-10;  <i class="k">if</i> it &lt; 4, tol = 1e-7; <i class="k">end</i>
+</span><span class="l">  [V,c,ai,bi,fee,slope] = policy(V,betah,s,tol);
+</span><span class="l">  D = stationary(ai,bi,s);
+</span><span class="l">  f(2) = log((sum(D(:).*ai(:))+sum(D(:).*bi(:)))/(W/Z));
+</span><span class="l">  <i class="k">if</i> abs(f(2)) &lt; 1e-9 &amp;&amp; it &gt; 3, <i class="k">break</i>; <i class="k">end</i>
+</span><span class="l">  <i class="k">if</i> it == 1, step = 0.6*f(2); <i class="k">else</i>, step = -f(2)*(q(2)-q(1))/(f(2)-f(1)); <i class="k">end</i>
+</span><span class="l">  q = [q(2) q(2)+max(min(step,0.5),-0.5)];  f(1) = f(2);
+</span><span class="l"><i class="k">end</i>
+</span><span class="l">
+</span><span class="l"><i class="c">% ---- 边际消费倾向：额外的流动资产相当于一次性收入</i>
+</span><span class="l">dm = 1e-6;  [~,c1] = policy(V,betah,s,NaN,dm);
+</span><span class="l">mpc = (c1-c)/dm;
+</span><span class="l">poor = bi &lt;= 1e-9;  rich = poor &amp; A &gt; 0.01;  none = poor &amp; ~rich;
+</span><span class="l">group = [sum(D(none)) sum(D(rich)) sum(D(~poor)); ...
+</span><span class="l">         sum(D(none).*mpc(none))/sum(D(none)) sum(D(rich).*mpc(rich))/sum(D(rich)) sum(D(~poor).*mpc(~poor))/sum(D(~poor))];
+</span><span class="l">
+</span><span class="l"><i class="c">% ---- 换回总量单位</i>
+</span><span class="l">liq = Z*sum(D(:).*bi(:));  cost = Z*sum(D(:).*fee(:));
+</span><span class="l">C = Z*sum(D(:).*c(:));
+</span><span class="l">mui = e.*(Z*c).^(-p.sigma);  lamu = sum(D(:).*mui(:));
+</span><span class="l">par = struct(<i class="s">'share'</i>,share,<i class="s">'betah'</i>,betah,<i class="s">'rnss'</i>,R,<i class="s">'yss'</i>,y,<i class="s">'gss'</i>,g,<i class="s">'tss'</i>,g,<i class="s">'piv'</i>,p.chi0*Z, ...
+</span><span class="l">             <i class="s">'chi'</i>,(p.epsw-1)/p.epsw*lamu*w/n^p.phi);
+</span><span class="l">ss.agg = struct(<i class="s">'y'</i>,y,<i class="s">'c'</i>,C,<i class="s">'x'</i>,x,<i class="s">'n'</i>,n,<i class="s">'nd'</i>,n,<i class="s">'k'</i>,k,<i class="s">'w'</i>,w,<i class="s">'rk'</i>,rk,<i class="s">'rr'</i>,R,<i class="s">'rn'</i>,R,<i class="s">'a'</i>,0,<i class="s">'g'</i>,g,<i class="s">'z'</i>,0, ...
+</span><span class="l">  <i class="s">'q'</i>,1,<i class="s">'mc'</i>,mc,<i class="s">'infl'</i>,1,<i class="s">'pstar'</i>,1,<i class="s">'dp'</i>,1,<i class="s">'f1'</i>,y/(1-p.theta/R),<i class="s">'f2'</i>,mc*y/(1-p.theta/R), ...
+</span><span class="l">  <i class="s">'piw'</i>,1,<i class="s">'wstar'</i>,1,<i class="s">'dw'</i>,1,<i class="s">'h1'</i>,lamu*w*n/(1-p.beta*p.thetaw), ...
+</span><span class="l">  <i class="s">'h2'</i>,par.chi*n^(1+p.phi)/(1-p.beta*p.thetaw), ...
+</span><span class="l">  <i class="s">'lamu'</i>,lamu,<i class="s">'d'</i>,d,<i class="s">'v'</i>,W,<i class="s">'ra'</i>,R,<i class="s">'rb'</i>,Rb,<i class="s">'inc'</i>,Z,<i class="s">'b'</i>,0,<i class="s">'t'</i>,g,<i class="s">'tr'</i>,0,<i class="s">'liq'</i>,liq,<i class="s">'cost'</i>,cost,<i class="s">'atot'</i>,W-liq);
+</span><span class="l">u = (Z*c).^(-p.sigma);
+</span><span class="l">ss.pol.grids = struct(<i class="s">'ei'</i>,e,<i class="s">'bi'</i>,Z*s.b<i class="s">','</i>ai<i class="s">',Z*s.a'</i>);
+</span><span class="l">ss.pol.<i class="k">values</i> = struct(<i class="s">'ci'</i>,Z*c,<i class="s">'ai'</i>,Z*ai,<i class="s">'bi'</i>,Z*bi,<i class="s">'feei'</i>,Z*fee,<i class="s">'Va'</i>,(R-slope).*u,<i class="s">'Vb'</i>,Rb*u,<i class="s">'mui'</i>,mui);
+</span><span class="l">ss.pol.order = {<i class="s">'ei'</i>,<i class="s">'bi'</i>,<i class="s">'ai'</i>};
+</span><span class="l">ss.<i class="k">shocks</i> = struct(<i class="s">'grids'</i>,struct(<i class="s">'ei'</i>,e),<i class="s">'Pi'</i>,struct(<i class="s">'ei'</i>,P));
+</span><span class="l">ss.d = struct(<i class="s">'grids'</i>,ss.pol.grids,<i class="s">'hist'</i>,D);
+</span><span class="l">ss.d.order = {<i class="s">'ei'</i>,<i class="s">'bi'</i>,<i class="s">'ai'</i>};
+</span><span class="l">more = struct(<i class="s">'Z'</i>,Z,<i class="s">'share'</i>,group(1,:),<i class="s">'mpc'</i>,group(2,:), ...
+</span><span class="l">  <i class="s">'respond'</i>,@(flow) respond(flow,V,betah,s,D,c,ai,bi,{none,rich,~poor}));   <i class="c">% 供案例使用</i>
+</span><span class="l">fprintf(<i class="s">'beta_h = %.6f, B/Y = %.3f, A/Y = %.2f, MPC = %.3f\n'</i>, betah, liq/y, (W-liq)/y, sum(D(:).*mpc(:)));
+</span><span class="l">fprintf(<i class="s">'share  poor HtM %.3f, wealthy HtM %.3f, others %.3f\n'</i>, group(1,:));
+</span><span class="l">fprintf(<i class="s">'MPC    poor HtM %.3f, wealthy HtM %.3f, others %.3f\n'</i>, group(2,:));
+</span><span class="l"><i class="k">end</i>
+</span><span class="l">
+</span><span class="l"><i class="k">function</i> [V,c,ai,bi,fee,slope] = policy(V,betah,s,tol,gift)
+</span><span class="l"><i class="c">% 两维内生网格法（Auclert 等，2021，附录）</i>
+</span><span class="l"><i class="k">if</i> nargin &lt; 5, gift = 0; <i class="k">end</i>
+</span><span class="l">ne = numel(s.e);  nb = numel(s.b);  na = numel(s.a);
+</span><span class="l">[E,B,A] = ndgrid(s.e,s.b,s.a);
+</span><span class="l">room = s.R*s.a+s.chi0;                       <i class="c">% 调整成本的分母</i>
+</span><span class="l">marg = s.chi1*(s.a<i class="s">'-s.R*s.a)./room;          % 边际调整成本（期末 a'</i>，期初 a）
+</span><span class="l">before = NaN;
+</span><span class="l"><i class="k">for</i> it = 1:20000
+</span><span class="l">  Wa = reshape(betah*s.P*V.a(:,:),ne,nb,na);  Wb = reshape(betah*s.P*V.b(:,:),ne,nb,na);
+</span><span class="l">  <i class="c">% 流动性约束不起作用：在期末 b 的节点上求解</i>
+</span><span class="l">  [a1,c1,b1] = invert(Wa./Wb,Wb,ones(1,nb),s.b,s,marg,room,gift);
+</span><span class="l">  <i class="c">% 流动性约束起作用：在乘子的节点上求解，期末 b 为零</i>
+</span><span class="l">  f = 1+s.m;  edge = repmat(Wb(:,1,:),1,numel(f));
+</span><span class="l">  [a0,c0,b0] = invert(repmat(Wa(:,1,:)./Wb(:,1,:),1,numel(f))./f,edge,f,0*f,s,marg,room,gift);
+</span><span class="l">  bi = lookup1(b1,repmat(s.b,[ne 1 na]),s.b);
+</span><span class="l">  ai = lookup1(b1,a1,s.b);  low = lookup1(b0,a0,s.b);
+</span><span class="l">  tight = bi &lt;= 0;  bi(tight) = 0;  ai(tight) = low(tight);
+</span><span class="l">  r3 = reshape(room,1,1,na);  z = (ai-s.R*A)./r3;
+</span><span class="l">  fee = s.chi1/2*z.^2.*r3;  slope = -s.R*s.chi1*(z+z.^2/2);
+</span><span class="l">  c = E+s.Rb*B+s.R*A+gift-bi-ai-fee;
+</span><span class="l">  u = c.^(-s.sigma);
+</span><span class="l">  <i class="k">if</i> gift &gt; 0, V.a = (s.R-slope).*u;  V.b = s.Rb*u;  <i class="k">return</i>; <i class="k">end</i>
+</span><span class="l">  da = log((s.R-slope).*u)-log(V.a);  db = log(s.Rb*u)-log(V.b);
+</span><span class="l">  gap = max(max(abs(da(:))),max(abs(db(:))));
+</span><span class="l">  jump = 0;
+</span><span class="l">  <i class="k">if</i> mod(it,40) == 0 &amp;&amp; gap &gt; 10*tol, jump = min(gap/before,0.98);  jump = jump/(1-jump); <i class="k">end</i>
+</span><span class="l">  V.a = V.a.*exp(da*(1+jump));  V.b = V.b.*exp(db*(1+jump));  before = gap;
+</span><span class="l">  <i class="k">if</i> gap &lt; tol, <i class="k">break</i>; <i class="k">end</i>
+</span><span class="l"><i class="k">end</i>
+</span><span class="l"><i class="k">end</i>
+</span><span class="l">
+</span><span class="l"><i class="k">function</i> [a1,c,b0] = invert(ratio,Wb,f,b1,s,marg,room,gift)
+</span><span class="l"><i class="c">% 由“边际价值之比 = 1 + 边际调整成本”求期末 a，再由欧拉方程求消费与期初 b</i>
+</span><span class="l">[ne,nn,na] = size(Wb);
+</span><span class="l">gap = reshape(ratio,ne*nn,na,1)-1-reshape(marg,1,na,na);    <i class="c">% （节点，期末 a，期初 a）</i>
+</span><span class="l">i = min(max(sum(gap &gt; 0,2),1),na-1);                        <i class="c">% 变号位置</i>
+</span><span class="l">col = reshape(0:na-1,1,1,na);  row = repmat((1:ne*nn)',[1 1 na]);
+</span><span class="l">lo = gap(row+(i-1)*ne*nn+col*ne*nn*na);  hi = gap(row+i*ne*nn+col*ne*nn*na);
+</span><span class="l">w = min(max(lo./(lo-hi),0),1);
+</span><span class="l">a1 = (1-w).*reshape(s.a(i),size(i))+w.*reshape(s.a(i+1),size(i));
+</span><span class="l">val = (1-w).*Wb(row+(i-1)*ne*nn)+w.*Wb(row+i*ne*nn);
+</span><span class="l">a1 = reshape(a1,ne,nn,na);
+</span><span class="l">c = (f.*reshape(val,ne,nn,na)).^(-1/s.sigma);
+</span><span class="l">r3 = reshape(room,1,1,na);  A = reshape(s.a,1,1,na);
+</span><span class="l">b0 = (c+a1+s.chi1/2*((a1-s.R*A)./r3).^2.*r3+b1-s.e-s.R*A-gift)/s.Rb;
+</span><span class="l"><i class="k">end</i>
+</span><span class="l">
+</span><span class="l"><i class="k">function</i> out = lookup1(x,v,grid)
+</span><span class="l"><i class="c">% 对每个（效率，a）沿第二维作线性插值</i>
+</span><span class="l">[ne,nn,na] = size(x);  nb = numel(grid);
+</span><span class="l">x = reshape(permute(x,[2 1 3]),nn,[]);  v = reshape(permute(v,[2 1 3]),nn,[]);  m = ne*na;
+</span><span class="l">i = zeros(nb,m);
+</span><span class="l"><i class="k">for</i> j = 1:nb, i(j,:) = sum(x &lt;= grid(j)+1e-15,1); <i class="k">end</i>
+</span><span class="l">i = min(max(i,1),nn-1)+nn*(0:m-1);
+</span><span class="l">w = min(max((grid'-x(i))./(x(i+1)-x(i)),0),1);
+</span><span class="l">out = permute(reshape((1-w).*v(i)+w.*v(i+1),nb,ne,na),[2 1 3]);
+</span><span class="l"><i class="k">end</i>
+</span><span class="l">
+</span><span class="l"><i class="k">function</i> path = respond(flow,V,betah,s,D,c,ai,bi,masks)
+</span><span class="l"><i class="c">% 各组家庭对一串事先知道的额外收入 flow 的消费反应</i>
+</span><span class="l">T = numel(flow);  cc = cell(1,T);  K = cell(1,T);  W = V;
+</span><span class="l"><i class="k">for</i> t = T:-1:1                               <i class="c">% 由后向前逐期求解</i>
+</span><span class="l">  [W,cc{t},a1,b1] = policy(W,betah,s,NaN,max(flow(t),1e-12));
+</span><span class="l">  K{t} = kernel(a1,b1,s);
+</span><span class="l"><i class="k">end</i>
+</span><span class="l">K0 = kernel(ai,bi,s);  path = zeros(numel(masks),T);
+</span><span class="l"><i class="k">for</i> j = 1:numel(masks)
+</span><span class="l">  H = D(:).*masks{j}(:);  H = H/sum(H);  G = H;
+</span><span class="l">  <i class="k">for</i> t = 1:T
+</span><span class="l">    path(j,t) = sum(G.*cc{t}(:))-sum(H.*c(:));
+</span><span class="l">    G = K{t}*G;  H = K0*H;
+</span><span class="l">  <i class="k">end</i>
+</span><span class="l"><i class="k">end</i>
+</span><span class="l"><i class="k">end</i>
+</span><span class="l">
+</span><span class="l"><i class="k">function</i> T = kernel(ai,bi,s)
+</span><span class="l"><i class="c">% 直方图法：每户分到四个相邻节点</i>
+</span><span class="l">[ne,nb,na] = size(ai);  N = ne*nb*na;
+</span><span class="l">[i,u] = locate(bi,s.b);  [j,w] = locate(ai,s.a);
+</span><span class="l">from = repmat((1:ne)<i class="s">',[1 nb na]);  col = (1:N)'</i>;  T = sparse(N,N);
+</span><span class="l"><i class="k">for</i> h = 1:ne
+</span><span class="l">  pj = reshape(s.P(from(:),h),[],1);
+</span><span class="l">  at = @(di,dj) h+(i(:)+di-1)*ne+(j(:)+dj-1)*ne*nb;
+</span><span class="l">  T = T+sparse([at(0,0); at(1,0); at(0,1); at(1,1)],[col; col; col; col], ...
+</span><span class="l">      [(1-u(:)).*(1-w(:)).*pj; u(:).*(1-w(:)).*pj; (1-u(:)).*w(:).*pj; u(:).*w(:).*pj],N,N);
+</span><span class="l"><i class="k">end</i>
+</span><span class="l"><i class="k">end</i>
+</span><span class="l">
+</span><span class="l"><i class="k">function</i> D = stationary(ai,bi,s)
+</span><span class="l">[ne,nb,na] = size(ai);  N = ne*nb*na;
+</span><span class="l">M = kernel(ai,bi,s)-speye(N);  M(1,:) = 1;
+</span><span class="l">D = M\[1; zeros(N-1,1)];
+</span><span class="l">D = max(D,0);  D = reshape(D/sum(D),ne,nb,na);
+</span><span class="l"><i class="k">end</i>
+</span><span class="l">
+</span><span class="l"><i class="k">function</i> [i,w] = locate(x,grid)
+</span><span class="l">i = ones(size(x));
+</span><span class="l"><i class="k">for</i> m = 2:numel(grid)-1, i(x &gt;= grid(m)) = m; <i class="k">end</i>
+</span><span class="l">w = (x-reshape(grid(i),size(x)))./reshape(grid(i+1)-grid(i),size(x));
+</span><span class="l"><i class="k">end</i>
+</span></code></pre></section>
+<h2 id="further">进一步阅读<a class="here" href="#further" aria-label="本节链接">#</a></h2>
+<p><b class="theme">结果能不能重现</b> <a class="cite" href="#ref-perignon2024">Pérignon et al. (2024)</a> 请 168 个研究团队回答同样的金融问题，再在同样的数据上运行他们的代码，只有 52% 的结果能完全重现；代码越复杂越难重现，而作者往往高估自己的可重现程度。<a class="cite" href="#ref-fisar2024">Fišar et al. (2024)</a> 检查了近 500 篇管理学论文，期刊要求公开数据与代码之后，凡数据可以取得、软硬件没有障碍的论文，95% 以上能全部或大部分重现；若把数据无法取得的论文也算进来，比例降到 68%。</p>
+<p><b class="theme">对本书读者的建议</b> 从中可以得到几条简单的做法：把软件版本写进代码开头；每个结果由脚本直接生成，不手工抄写数字；在第二套软件上再运行一次。本书的代码就在 MATLAB 与 GNU Octave 上各运行过一遍，并因此发现两处只有 Octave 才接受的写法。</p>
+<section class="refs" id="refs"><h2>本章引用的文献</h2><ol><li id="ref-dynare7">Dynare Team (2026). <em>Dynare Reference Manual, Version 7</em>. <a href="https://www.dynare.org/manual/" rel="noopener">dynare.org</a></li><li id="ref-fisar2024">Fišar, Miloš, Ben Greiner, Christoph Huber, Elena Katok, Ali I. Ozkes and Management Science Reproducibility Collaboration (2024). “Reproducibility in Management Science”. <em>Management Science</em> 70(3), 1343–1356. <a href="https://doi.org/10.1287/mnsc.2023.03556" rel="noopener">doi:10.1287/mnsc.2023.03556</a></li><li id="ref-perignon2024">Pérignon, Christophe et al. (2024). “Computational Reproducibility in Finance: Evidence from 1,000 Tests”. <em>Review of Financial Studies</em> 37(11), 3558–3593. <a href="https://doi.org/10.1093/rfs/hhae029" rel="noopener">doi:10.1093/rfs/hhae029</a></li></ol></section>
+<nav class="next" aria-label="前后章节"><a class="back part0" href="app-a.html"><span>上一章</span><b>A 求解方法</b></a><a class="to part0" href="app-c.html"><span>下一章</span><b>C 价格与工资的其他设定</b></a></nav>
+</article>
+</main>
+</div>
+<dialog class="search" aria-label="搜索全书"><form method="dialog"><input type="search" placeholder="搜索全书：概念、作者、变量" aria-label="搜索"><button class="close" value="close">关闭</button></form><p class="found" role="status"></p><ol></ol></dialog>
+</body>
+</html>
