@@ -214,7 +214,7 @@
   <h3>专著</h3>
   <ul class="item-list">
     <li>
-      <a href="https://wenddymacro.github.io/A_first_course_dsge/zh/index.html">动态随机一般均衡模型第一课：从消费-储蓄到中等规模新凯恩斯模型</a>（<a href="https://wenddymacro.github.io/A_first_course_dsge/en/index.html">English</a>）
+      <a href="https://wenddymacro.github.io/A_first_course_dsge/zh/index.html">DSGE 第一课：从消费-储蓄到中等规模新凯恩斯模型</a>（<a href="https://wenddymacro.github.io/A_first_course_dsge/en/index.html">English</a>）
       <p class="item-note">简介：从家庭的消费与储蓄讲起，逐步推导到实际经济周期模型，再到带价格粘性与工资粘性的中等规模新凯恩斯模型，每个模型都给出最优条件、稳态与完整的均衡系统。网页版可切换中英文，书中的 Dynare 代码能在<a href="https://wenddymacro.github.io/A_first_course_dsge/zh/lab.html">浏览器里直接运行</a>。中英文版 PDF 见 <a href="https://github.com/wenddymacro/A_first_course_dsge">GitHub</a>，复现代码与数据见 <a href="https://github.com/wenddymacro/A_first_course_dsge/tree/main/replication">replication</a>。</p>
     </li>
     <li>
