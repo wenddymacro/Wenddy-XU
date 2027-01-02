@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>数据 · INFSUM/CN 模型文档</title>
+<meta name="description" content="中国宏观经济季度模型的方程、估计、数据与性质">
+<link rel="canonical" href="https://wenddymacro.github.io/Wenddy-XU/infsum-cn/zh/ch05.html">
+<link rel="alternate" hreflang="en" href="https://wenddymacro.github.io/Wenddy-XU/infsum-cn/en/ch05.html">
+<link rel="stylesheet" href="../assets/math/katex.min.css">
+<link rel="stylesheet" href="../assets/style.css">
+<script>try{const t=localStorage.getItem("infsum-theme");if(t)document.documentElement.dataset.theme=t}catch{}</script>
+<script src="../assets/find-zh.js" defer></script>
+<script src="../assets/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到正文</a>
+<header>
+<button type="button" id="menu" aria-expanded="false" aria-controls="side">目录</button>
+<a class="brand" href="index.html">INFSUM/CN 模型文档</a>
+<form role="search"><input type="search" id="q" placeholder="搜索变量、方程或章节" aria-label="搜索变量、方程或章节" autocomplete="off" data-none="没有找到"><ul id="hits" hidden></ul></form>
+<a id="other" href="../en/ch05.html" hreflang="en" lang="en">English</a>
+<button type="button" id="theme" aria-label="切换深浅色" title="切换深浅色">◐</button>
+</header>
+<div class="shell">
+<nav id="side" aria-label="目录"><ol><li><a href="ch01.html"><span class="no">1</span><span>概述</span></a></li><li><a href="ch02.html"><span class="no">2</span><span>模型结构与记号</span></a></li><li><a href="ch03.html"><span class="no">3</span><span>调整成本与预期</span></a></li><li><a href="ch04.html"><span class="no">4</span><span>政策设定</span></a></li><li><a href="ch05.html" aria-current=page><span class="no">5</span><span>数据</span></a><ul><li><a href="#s1"><span class="no">5.1</span><span>来源</span></a></li><li><a href="#s2"><span class="no">5.2</span><span>加工</span></a></li><li><a href="#s3"><span class="no">5.3</span><span>只有年度数或零散数的情形</span></a></li></ul></li><li><a href="ch06.html"><span class="no">6</span><span>估计</span></a></li><li><a href="ch07.html"><span class="no">7</span><span>求解</span></a></li><li><a href="ch08.html"><span class="no">8</span><span>核心模型</span></a></li><li><a href="ch09.html"><span class="no">9</span><span>投资、房地产与地方财政</span></a></li><li><a href="ch10.html"><span class="no">10</span><span>货币、信贷与资本市场</span></a></li><li><a href="ch11.html"><span class="no">11</span><span>居民、就业与物价</span></a></li><li><a href="ch12.html"><span class="no">12</span><span>供给、对外与预期</span></a></li><li><a href="ch13.html"><span class="no">13</span><span>模型性质</span></a></li><li><a href="ch14.html"><span class="no">14</span><span>检验</span></a></li><li><a href="ch15.html"><span class="no">15</span><span>局限</span></a></li><li><a href="ch16.html"><span class="no">16</span><span>使用</span></a></li><li><a href="ch17.html"><span class="no">17</span><span>复现</span></a></li><li><a href="app-a.html"><span class="no">A</span><span>校准值</span></a></li><li><a href="app-b.html"><span class="no">B</span><span>估计结果一览</span></a></li><li><a href="app-c.html"><span class="no">C</span><span>冲击</span></a></li><li><a href="app-d.html"><span class="no">D</span><span>数据序列</span></a></li><li><a href="app-e.html"><span class="no">E</span><span>变量索引</span></a></li><li><a href="references.html"><span class="no"></span><span>参考文献</span></a></li></ol></nav>
+<main id="main">
+<h1><span class=no>第 5 章</span> 数据</h1>
+<h2 id="s1"><span class="no">5.1</span> 来源</h2>
+<p>估计和校准共用 200 条序列，另有 29 条只用来核对或备查。来源分布如下，逐条清单见附录 <a href="app-d.html">D</a>，逐个录入的数值，每个数的网址写在 <code>data/</code> 的文件里。</p>
+<div class="center"><div class="wide"><table class="tabularx"><thead><tr><th>来源</th><th class=r>序列数</th><th>频率</th></tr></thead><tbody><tr><td>亚特兰大联储整理的中国季度数据</td><td class=r>43</td><td>季度</td></tr><tr><td>财政部</td><td class=r>30</td><td>季度、月度</td></tr><tr><td>国家统计局：投资和房地产年度数据</td><td class=r>15</td><td>年度</td></tr><tr><td>国家统计局：统计公报</td><td class=r>40</td><td>年度</td></tr><tr><td>国家统计局：居民收支、就业和物价数点</td><td class=r>35</td><td>零散公布值、年度</td></tr><tr><td>中国人民银行、金融监管总局等：利率、贷款和银行数点</td><td class=r>16</td><td>零散公布值</td></tr><tr><td>全国银行间同业拆借中心：LPR</td><td class=r>2</td><td>逐次公布</td></tr><tr><td>国家外汇管理局、国家统计局和彼得森研究所的其他数点</td><td class=r>3</td><td>零散公布值、年度</td></tr><tr><td>FRED 转载的国际机构和海外数据</td><td class=r>45</td><td>季度、月度、年度</td></tr></tbody></table></div></div>
+<p>季度国民账户、物价、利率、信贷和货币数据主要取自亚特兰大联储发布的数据包，由 Higgins 和 Zha 根据中国官方统计整理 [<a href="references.html#hz">5</a>]。主要季度数据到 2026 年二季度。</p>
+<p>国家统计局的数据库不允许程序访问，人民银行网站的 robots 规则不允许抓取。这两家的数据取自统计年鉴、统计公报，以及中国政府网等网站转载的官方新闻稿和报告，逐个录入并注明来源，共 2,688 个数值。</p>
+<h2 id="s2"><span class="no">5.2</span> 加工</h2>
+<dl><dt>折实</dt><dd>名义量除以相应的价格指数。消费用 CPI，投资用投资价格指数，信贷和财政用 GDP 平减指数，出口用 PPI。</dd><dt>季节调整</dt><dd>财政、销售等原始流量按季节因子调整。亚特兰大联储的数据已经调整。</dd><dt>去趋势</dt><dd>估计用缺口，即对数值减去 HP 趋势，季度平滑系数 1600，年度 6.25。利率、通胀和准备金率变动缓慢，季度平滑系数取 40000。</dd><dt>剔除疫情</dt><dd>2020 年四个季度，以及 2022 年二季度至 2023 年一季度，既不进入估计，也不影响趋势：计算趋势时这些季度的权重为零。海外变量剔除 2020 年一季度至 2021 年二季度。</dd><dt>累计值拆分</dt><dd>财政部公布年初累计数。先按季差分，再季节调整；缺的季度由公布的累计增速倒推，或按常年季节比例分摊。</dd></dl>
+<h2 id="s3"><span class="no">5.3</span> 只有年度数或零散数的情形</h2>
+<p>分行业投资、房地产实物量、分去向出口等只有年度数。居民收入、失业率、房贷利率、猪肉价格等只找到零散的季度或月度公布值。对这两类数据，先用季度方程模拟出季度路径，再按年平均或取相应季度，与公布值比较。这样估计出的仍是季度方程的系数，只是季度调整速度几乎不能由年度数据识别，主要靠先验。</p>
+<p>少于约十个可用数的方程不作估计。例外是房地产业增加值（7 个年度数）和国有资本经营收入（8 个），它们的结果只作参考。</p>
+<nav class="turn"><a href="ch04.html"><small>上一页</small>第 4 章 政策设定</a><a href="ch06.html"><small>下一页</small>第 6 章 估计</a></nav>
+</main>
+</div>
+</body>
+</html>

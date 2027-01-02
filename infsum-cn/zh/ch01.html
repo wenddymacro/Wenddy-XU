@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>概述 · INFSUM/CN 模型文档</title>
+<meta name="description" content="中国宏观经济季度模型的方程、估计、数据与性质">
+<link rel="canonical" href="https://wenddymacro.github.io/Wenddy-XU/infsum-cn/zh/ch01.html">
+<link rel="alternate" hreflang="en" href="https://wenddymacro.github.io/Wenddy-XU/infsum-cn/en/ch01.html">
+<link rel="stylesheet" href="../assets/math/katex.min.css">
+<link rel="stylesheet" href="../assets/style.css">
+<script>try{const t=localStorage.getItem("infsum-theme");if(t)document.documentElement.dataset.theme=t}catch{}</script>
+<script src="../assets/find-zh.js" defer></script>
+<script src="../assets/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到正文</a>
+<header>
+<button type="button" id="menu" aria-expanded="false" aria-controls="side">目录</button>
+<a class="brand" href="index.html">INFSUM/CN 模型文档</a>
+<form role="search"><input type="search" id="q" placeholder="搜索变量、方程或章节" aria-label="搜索变量、方程或章节" autocomplete="off" data-none="没有找到"><ul id="hits" hidden></ul></form>
+<a id="other" href="../en/ch01.html" hreflang="en" lang="en">English</a>
+<button type="button" id="theme" aria-label="切换深浅色" title="切换深浅色">◐</button>
+</header>
+<div class="shell">
+<nav id="side" aria-label="目录"><ol><li><a href="ch01.html" aria-current=page><span class="no">1</span><span>概述</span></a><ul><li><a href="#s1"><span class="no">1.1</span><span>模型做什么</span></a></li><li><a href="#s2"><span class="no">1.2</span><span>规模</span></a></li><li><a href="#s3"><span class="no">1.3</span><span>按中国经济的结构搭建</span></a></li><li><a href="#s4"><span class="no">1.4</span><span>与 FRB/US 的关系</span></a></li><li><a href="#s5"><span class="no">1.5</span><span>怎样读这份文档</span></a></li></ul></li><li><a href="ch02.html"><span class="no">2</span><span>模型结构与记号</span></a></li><li><a href="ch03.html"><span class="no">3</span><span>调整成本与预期</span></a></li><li><a href="ch04.html"><span class="no">4</span><span>政策设定</span></a></li><li><a href="ch05.html"><span class="no">5</span><span>数据</span></a></li><li><a href="ch06.html"><span class="no">6</span><span>估计</span></a></li><li><a href="ch07.html"><span class="no">7</span><span>求解</span></a></li><li><a href="ch08.html"><span class="no">8</span><span>核心模型</span></a></li><li><a href="ch09.html"><span class="no">9</span><span>投资、房地产与地方财政</span></a></li><li><a href="ch10.html"><span class="no">10</span><span>货币、信贷与资本市场</span></a></li><li><a href="ch11.html"><span class="no">11</span><span>居民、就业与物价</span></a></li><li><a href="ch12.html"><span class="no">12</span><span>供给、对外与预期</span></a></li><li><a href="ch13.html"><span class="no">13</span><span>模型性质</span></a></li><li><a href="ch14.html"><span class="no">14</span><span>检验</span></a></li><li><a href="ch15.html"><span class="no">15</span><span>局限</span></a></li><li><a href="ch16.html"><span class="no">16</span><span>使用</span></a></li><li><a href="ch17.html"><span class="no">17</span><span>复现</span></a></li><li><a href="app-a.html"><span class="no">A</span><span>校准值</span></a></li><li><a href="app-b.html"><span class="no">B</span><span>估计结果一览</span></a></li><li><a href="app-c.html"><span class="no">C</span><span>冲击</span></a></li><li><a href="app-d.html"><span class="no">D</span><span>数据序列</span></a></li><li><a href="app-e.html"><span class="no">E</span><span>变量索引</span></a></li><li><a href="references.html"><span class="no"></span><span>参考文献</span></a></li></ol></nav>
+<main id="main">
+<h1><span class=no>第 1 章</span> 概述</h1>
+<h2 id="s1"><span class="no">1.1</span> 模型做什么</h2>
+<p>INFSUM/CN 是一个中国宏观经济的季度模型，网页版叫“中国宏观经济模拟器”。它回答一类问题：如果某项政策或外部条件变了，产出、就业、物价、利率、房价、土地收入、地方债务等会比原来高多少或低多少，多久见效。</p>
+<p>它不预测增速。所有结果都是<strong>对基线的偏离</strong>，模型没有给出基线本身。例如，它可以说“政策利率降 1 个百分点、维持一年，GDP 最多比基线高 0.41%”，但不能说“明年 GDP 增长多少”。</p>
+<p>模型用于研究和教学。中国人民银行、财政部、国家统计局和美联储都没有参与、审阅或认可它。</p>
+<h2 id="s2"><span class="no">1.2</span> 规模</h2>
+<div class="center"><div class="wide"><table class="tabularx"><thead><tr><th></th><th class=r>合计</th><th class=r>季度数据估计</th><th class=r>年度数据估计</th><th class=r>先验</th><th class=r>校准或政策变量</th><th class=r>恒等式</th></tr></thead><tbody><tr><td>制造业、基建与其他投资</td><td class=r>22</td><td class=r>3</td><td class=r>7</td><td class=r>3</td><td class=r>2</td><td class=r>7</td></tr><tr><td>房地产与土地</td><td class=r>25</td><td class=r>7</td><td class=r>3</td><td class=r>5</td><td class=r>2</td><td class=r>8</td></tr><tr><td>财政四本账</td><td class=r>36</td><td class=r>13</td><td class=r>1</td><td class=r>3</td><td class=r>6</td><td class=r>13</td></tr><tr><td>地方债务与融资平台</td><td class=r>12</td><td class=r>1</td><td class=r>0</td><td class=r>4</td><td class=r>0</td><td class=r>7</td></tr><tr><td>货币政策、利率与货币</td><td class=r>20</td><td class=r>13</td><td class=r>0</td><td class=r>1</td><td class=r>2</td><td class=r>4</td></tr><tr><td>银行信贷与社会融资</td><td class=r>25</td><td class=r>5</td><td class=r>3</td><td class=r>6</td><td class=r>2</td><td class=r>9</td></tr><tr><td>资本市场与财富</td><td class=r>8</td><td class=r>2</td><td class=r>0</td><td class=r>1</td><td class=r>1</td><td class=r>4</td></tr><tr><td>居民收入与消费</td><td class=r>18</td><td class=r>4</td><td class=r>0</td><td class=r>4</td><td class=r>2</td><td class=r>8</td></tr><tr><td>就业与人口</td><td class=r>16</td><td class=r>0</td><td class=r>0</td><td class=r>8</td><td class=r>5</td><td class=r>3</td></tr><tr><td>工资与物价</td><td class=r>23</td><td class=r>9</td><td class=r>1</td><td class=r>5</td><td class=r>2</td><td class=r>6</td></tr><tr><td>部门收支与收入分配</td><td class=r>8</td><td class=r>0</td><td class=r>0</td><td class=r>0</td><td class=r>0</td><td class=r>8</td></tr><tr><td>生产、产业与潜在产出</td><td class=r>18</td><td class=r>0</td><td class=r>3</td><td class=r>2</td><td class=r>3</td><td class=r>10</td></tr><tr><td>对外部门</td><td class=r>24</td><td class=r>5</td><td class=r>2</td><td class=r>7</td><td class=r>1</td><td class=r>9</td></tr><tr><td>世界经济</td><td class=r>11</td><td class=r>10</td><td class=r>0</td><td class=r>0</td><td class=r>0</td><td class=r>1</td></tr><tr><td>预期</td><td class=r>16</td><td class=r>4</td><td class=r>0</td><td class=r>1</td><td class=r>1</td><td class=r>10</td></tr><tr><td>十五个模块合计</td><td class=r>282</td><td class=r>76</td><td class=r>20</td><td class=r>50</td><td class=r>29</td><td class=r>107</td></tr></tbody></table></div></div>
+<p>核心模型另有 52 个方程（估计 14，校准 8，恒等式和中间变量 30）。“先验”指方程有明确的形式，但数据不足以估计，系数取有依据的判断值。“恒等式”包括加总、换算和由预期 VAR 推算的变量。</p>
+<p>全部模块打开时，模型共解 464 个变量，包括滞后和冲击的记账变量。网页提供 75 种冲击、296 个可以查看的指标。估计和校准用到 200 条数据序列。</p>
+<p>图 <a href="#f1">1.1</a> 列出每个模块里各类方程的比重，可以由此判断哪些部分有数据支持，哪些部分只是有结构的假设。</p>
+<figure id="f1"><div class="wide"><img src="../assets/fig/zh-1.svg" alt="各模块方程的类型（个数）"></div><figcaption><strong>图 1.1</strong> 各模块方程的类型（个数）</figcaption></figure>
+<h2 id="s3"><span class="no">1.3</span> 按中国经济的结构搭建</h2>
+<p>模型的部门划分和政策工具从中国经济自己的运行方式出发，重点有八项：</p>
+<dl><dt>土地财政</dt><dd>新房销售下滑，房企减少拿地，土地出让收入下降，政府性基金支出和基建随之收缩。</dd><dt>财政四本账</dt><dd>一般公共预算、政府性基金、国有资本经营和社保基金分开记账，中央与地方分开，税收按分税制归集。专项债和超长期特别国债是单独的工具。</dd><dt>地方债务</dt><dd>法定债务、隐性债务和融资平台经营性债务分别核算。财政压力推高城投债利差、增加拖欠账款，再传到企业投资。</dd><dt>分类投资</dt><dd>制造业、基建、房地产开发和其他服务业的投资对利率、财政资金和销售的反应不同，各有方程。</dd><dt>数量与价格并用的货币政策</dt><dd>除短端利率外，还有存款准备金率、LPR、结构性再贷款和央行买卖国债。信贷按社会融资规模的口径分项。</dd><dt>居民收入与就业</dt><dd>收入分工资、经营、财产和转移四类。农民工、灵活就业和农业的缓冲作用使失业率对周期不敏感。</dd><dt>物价</dt><dd>食品价格带有猪周期，工业品分上游和下游，水电燃气按政府定价处理，“内卷式”竞争表现为加成率下降。</dd><dt>外贸与汇率</dt><dd>人民币按有管理的浮动处理。出口按去向、进口按贸易方式分开，加征关税后有一部分经第三国转口。</dd></dl>
+<p>政策工具参照 2026 年 12 月中央经济工作会议的部署选取，对应关系见 <code>docs/extension-plan.md</code>。</p>
+<h2 id="s4"><span class="no">1.4</span> 与 FRB/US 的关系</h2>
+<p>美联储的 FRB/US 模型是本模型的<strong>参考框架</strong>。INFSUM/CN 不是它的中国版，也没有使用它的程序或方程文件。参考之处有四点：</p>
+<ol><li>支出方程的写法：居民和企业分几个季度把支出调整到目标水平，即多项式调整成本（PAC）[<a href="references.html#pac">2</a>]；</li><li>预期可以在两种方式之间切换：小型 VAR 预测，或模型自身的解；</li><li>工资和物价方程带有长期通胀预期这个锚；</li><li>一部分系数的先验：核心模型 58 个估计系数里，22 个的先验参考它的美国数值；模块的 337 个系数里只有 10 个，主要是美国经济自己的方程。</li></ol>
+<div class="center"><div class="wide"><table class="tabularx"><thead><tr><th></th><th>FRB/US（参考框架）</th><th>INFSUM/CN</th></tr></thead><tbody><tr><td>经济体</td><td>美国</td><td>中国，另有简化的世界经济</td></tr><tr><td>部门划分</td><td>居民、企业、金融、政府、对外等</td><td>另有土地、地方债务、融资平台、基建、房地产链条、社会融资</td></tr><tr><td>变量形式</td><td>水平值，非线性</td><td>对基线的偏离，对数线性</td></tr><tr><td>基线与预测</td><td>有公开的长期基线</td><td>没有基线，只回答偏离</td></tr><tr><td>货币政策</td><td>联邦基金利率规则、资产购买</td><td>短端利率规则，加准备金率、LPR、再贷款、买卖国债</td></tr><tr><td>财政</td><td>联邦与州、地方政府</td><td>四本账，中央与地方，专项债、特别国债、转移支付</td></tr><tr><td>预期</td><td>VAR 或模型一致预期</td><td>同样提供两种；支出方程始终用 VAR 预期</td></tr><tr><td>系数</td><td>主要由美国数据估计</td><td>中国数据加先验，每个系数注明来源</td></tr></tbody></table></div></div>
+<h2 id="s5"><span class="no">1.5</span> 怎样读这份文档</h2>
+<p>第 2 至 7 章说明结构、预期、政策、数据、估计和求解。第 8 至 12 章逐条列出方程。第 13 至 15 章说明模型的性质、检验结果和局限。第 16 章讲怎样使用，第 17 章讲怎样复现。附录是校准值、估计结果、冲击、数据序列和变量索引。</p>
+<p>每条方程都有同样的几项内容：变量代码和名称、方程类型、定义、公式、公式中其他变量的名称、说明；估计的方程还有系数表和样本信息。</p>
+<div class="quote"><p><strong>公式与程序一致。</strong>本文档的公式不是手工抄录的结果。每条公式先写成结构式，再由程序展开成各变量、各滞后期的系数，与模拟器求解的方程逐项比较，差异须小于 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mn>10</mn><mrow><mo>−</mo><mn>9</mn></mrow></msup></mrow><annotation encoding="application/x-tex">10^{-9}</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.8141em;"></span><span class="mord">1</span><span class="mord"><span class="mord">0</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.8141em;"><span style="top:-3.063em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mtight">−</span><span class="mord mtight">9</span></span></span></span></span></span></span></span></span></span></span></span>。系数、样本和图表数字直接取自估计结果和模型。公式里的数字显示四位有效数字。</p></div>
+<nav class="turn"><span></span><a href="ch02.html"><small>下一页</small>第 2 章 模型结构与记号</a></nav>
+</main>
+</div>
+</body>
+</html>

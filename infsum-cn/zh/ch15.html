@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>局限 · INFSUM/CN 模型文档</title>
+<meta name="description" content="中国宏观经济季度模型的方程、估计、数据与性质">
+<link rel="canonical" href="https://wenddymacro.github.io/Wenddy-XU/infsum-cn/zh/ch15.html">
+<link rel="alternate" hreflang="en" href="https://wenddymacro.github.io/Wenddy-XU/infsum-cn/en/ch15.html">
+<link rel="stylesheet" href="../assets/math/katex.min.css">
+<link rel="stylesheet" href="../assets/style.css">
+<script>try{const t=localStorage.getItem("infsum-theme");if(t)document.documentElement.dataset.theme=t}catch{}</script>
+<script src="../assets/find-zh.js" defer></script>
+<script src="../assets/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到正文</a>
+<header>
+<button type="button" id="menu" aria-expanded="false" aria-controls="side">目录</button>
+<a class="brand" href="index.html">INFSUM/CN 模型文档</a>
+<form role="search"><input type="search" id="q" placeholder="搜索变量、方程或章节" aria-label="搜索变量、方程或章节" autocomplete="off" data-none="没有找到"><ul id="hits" hidden></ul></form>
+<a id="other" href="../en/ch15.html" hreflang="en" lang="en">English</a>
+<button type="button" id="theme" aria-label="切换深浅色" title="切换深浅色">◐</button>
+</header>
+<div class="shell">
+<nav id="side" aria-label="目录"><ol><li><a href="ch01.html"><span class="no">1</span><span>概述</span></a></li><li><a href="ch02.html"><span class="no">2</span><span>模型结构与记号</span></a></li><li><a href="ch03.html"><span class="no">3</span><span>调整成本与预期</span></a></li><li><a href="ch04.html"><span class="no">4</span><span>政策设定</span></a></li><li><a href="ch05.html"><span class="no">5</span><span>数据</span></a></li><li><a href="ch06.html"><span class="no">6</span><span>估计</span></a></li><li><a href="ch07.html"><span class="no">7</span><span>求解</span></a></li><li><a href="ch08.html"><span class="no">8</span><span>核心模型</span></a></li><li><a href="ch09.html"><span class="no">9</span><span>投资、房地产与地方财政</span></a></li><li><a href="ch10.html"><span class="no">10</span><span>货币、信贷与资本市场</span></a></li><li><a href="ch11.html"><span class="no">11</span><span>居民、就业与物价</span></a></li><li><a href="ch12.html"><span class="no">12</span><span>供给、对外与预期</span></a></li><li><a href="ch13.html"><span class="no">13</span><span>模型性质</span></a></li><li><a href="ch14.html"><span class="no">14</span><span>检验</span></a></li><li><a href="ch15.html" aria-current=page><span class="no">15</span><span>局限</span></a></li><li><a href="ch16.html"><span class="no">16</span><span>使用</span></a></li><li><a href="ch17.html"><span class="no">17</span><span>复现</span></a></li><li><a href="app-a.html"><span class="no">A</span><span>校准值</span></a></li><li><a href="app-b.html"><span class="no">B</span><span>估计结果一览</span></a></li><li><a href="app-c.html"><span class="no">C</span><span>冲击</span></a></li><li><a href="app-d.html"><span class="no">D</span><span>数据序列</span></a></li><li><a href="app-e.html"><span class="no">E</span><span>变量索引</span></a></li><li><a href="references.html"><span class="no"></span><span>参考文献</span></a></li></ol></nav>
+<main id="main">
+<h1><span class=no>第 15 章</span> 局限</h1>
+<ol><li><strong>没有基线，不能预测。</strong>结果只说明一项变动带来的差别。</li><li><strong>线性。</strong>冲击再大，反应也按比例放大。资金链断裂、银行挤兑、违约蔓延等非线性过程没有表示，所以大的金融和房地产冲击可能被低估。唯一的非线性是利率下限。</li><li><strong>许多系数是判断值。</strong>395 个估计系数里，137 个主要由先验决定，另有 315 个校准值。融资平台、城投利差、拖欠账款、银行资本、中小银行风险，以及就业与人口模块全靠先验或判断值，只宜看方向。</li><li><strong>系数不随政策改变。</strong>除向前看的预期外，行为方程的系数固定。政策框架发生重大变化时，结果的参考价值下降。</li><li><strong>因果识别有限。</strong>逐方程估计没有使用工具变量，利率、信贷和房价的系数可能混入反向因果。</li><li><strong>数据质量。</strong>官方季度数据偏平滑；就业和工资的季度值由年度数据插值；投资统计几经修订，前后不可比。</li><li><strong>趋势的不确定。</strong>产出缺口来自 HP 滤波。中国的趋势增速在样本期内大幅下降，趋势和周期难以分清。</li><li><strong>政策的成本和约束不完整。</strong>延迟退休节省的养老金、最低工资对就业的影响、服务消费政策的财政成本、注资和买债的资金来源都没有计入。</li><li><strong>不区分地区。</strong>财政压力在省份之间差别很大，模型只有全国合计。</li></ol>
+<p>使用时，建议先看结论依赖哪几条渠道，再查这些渠道的系数是数据决定的还是先验决定的。关闭有关模块重新计算，是最简单的敏感性检查。</p>
+<nav class="turn"><a href="ch14.html"><small>上一页</small>第 14 章 检验</a><a href="ch16.html"><small>下一页</small>第 16 章 使用</a></nav>
+</main>
+</div>
+</body>
+</html>

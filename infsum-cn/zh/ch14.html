@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>检验 · INFSUM/CN 模型文档</title>
+<meta name="description" content="中国宏观经济季度模型的方程、估计、数据与性质">
+<link rel="canonical" href="https://wenddymacro.github.io/Wenddy-XU/infsum-cn/zh/ch14.html">
+<link rel="alternate" hreflang="en" href="https://wenddymacro.github.io/Wenddy-XU/infsum-cn/en/ch14.html">
+<link rel="stylesheet" href="../assets/math/katex.min.css">
+<link rel="stylesheet" href="../assets/style.css">
+<script>try{const t=localStorage.getItem("infsum-theme");if(t)document.documentElement.dataset.theme=t}catch{}</script>
+<script src="../assets/find-zh.js" defer></script>
+<script src="../assets/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到正文</a>
+<header>
+<button type="button" id="menu" aria-expanded="false" aria-controls="side">目录</button>
+<a class="brand" href="index.html">INFSUM/CN 模型文档</a>
+<form role="search"><input type="search" id="q" placeholder="搜索变量、方程或章节" aria-label="搜索变量、方程或章节" autocomplete="off" data-none="没有找到"><ul id="hits" hidden></ul></form>
+<a id="other" href="../en/ch14.html" hreflang="en" lang="en">English</a>
+<button type="button" id="theme" aria-label="切换深浅色" title="切换深浅色">◐</button>
+</header>
+<div class="shell">
+<nav id="side" aria-label="目录"><ol><li><a href="ch01.html"><span class="no">1</span><span>概述</span></a></li><li><a href="ch02.html"><span class="no">2</span><span>模型结构与记号</span></a></li><li><a href="ch03.html"><span class="no">3</span><span>调整成本与预期</span></a></li><li><a href="ch04.html"><span class="no">4</span><span>政策设定</span></a></li><li><a href="ch05.html"><span class="no">5</span><span>数据</span></a></li><li><a href="ch06.html"><span class="no">6</span><span>估计</span></a></li><li><a href="ch07.html"><span class="no">7</span><span>求解</span></a></li><li><a href="ch08.html"><span class="no">8</span><span>核心模型</span></a></li><li><a href="ch09.html"><span class="no">9</span><span>投资、房地产与地方财政</span></a></li><li><a href="ch10.html"><span class="no">10</span><span>货币、信贷与资本市场</span></a></li><li><a href="ch11.html"><span class="no">11</span><span>居民、就业与物价</span></a></li><li><a href="ch12.html"><span class="no">12</span><span>供给、对外与预期</span></a></li><li><a href="ch13.html"><span class="no">13</span><span>模型性质</span></a></li><li><a href="ch14.html" aria-current=page><span class="no">14</span><span>检验</span></a><ul><li><a href="#s1"><span class="no">14.1</span><span>与局部投影对照</span></a></li><li><a href="#s2"><span class="no">14.2</span><span>方程拟合</span></a></li><li><a href="#s3"><span class="no">14.3</span><span>内部一致性</span></a></li></ul></li><li><a href="ch15.html"><span class="no">15</span><span>局限</span></a></li><li><a href="ch16.html"><span class="no">16</span><span>使用</span></a></li><li><a href="ch17.html"><span class="no">17</span><span>复现</span></a></li><li><a href="app-a.html"><span class="no">A</span><span>校准值</span></a></li><li><a href="app-b.html"><span class="no">B</span><span>估计结果一览</span></a></li><li><a href="app-c.html"><span class="no">C</span><span>冲击</span></a></li><li><a href="app-d.html"><span class="no">D</span><span>数据序列</span></a></li><li><a href="app-e.html"><span class="no">E</span><span>变量索引</span></a></li><li><a href="references.html"><span class="no"></span><span>参考文献</span></a></li></ol></nav>
+<main id="main">
+<h1><span class=no>第 14 章</span> 检验</h1>
+<h2 id="s1"><span class="no">14.1</span> 与局部投影对照</h2>
+<p>局部投影 [<a href="references.html#jorda">7</a>] 不依赖模型结构：直接用数据回归，看某个变量意外变动一次之后，其他变量在随后各季怎样变化。把它与模型在同一冲击下的反应比较，可以检查动态是否合理。</p>
+<p>意外变动用控制滞后变量后的残差表示。例如利率冲击控制了当期和过去的产出缺口、通胀，以及过去的利率和海外需求。90% 区间用 Newey–West 标准误计算。</p>
+<figure id="f1"><div class="wide"><img src="../assets/fig/zh-7.svg" alt="短端利率意外上升 1 个百分点、只持续一个季度：模型与局部投影"></div><figcaption><strong>图 14.1</strong> 短端利率意外上升 1 个百分点、只持续一个季度：模型与局部投影</figcaption></figure>
+<p>图 <a href="#f1">14.1</a> 是利率冲击。数据显示产出缺口在第 11 个季度后最低，约 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>−</mo></mrow><annotation encoding="application/x-tex">-</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.6667em;vertical-align:-0.0833em;"></span><span class="mord">−</span></span></span></span>0.53%；模型在同一时点是 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>−</mo></mrow><annotation encoding="application/x-tex">-</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.6667em;vertical-align:-0.0833em;"></span><span class="mord">−</span></span></span></span>0.26%，方向一致，但谷底偏浅。头几个季度数据为正，更像是央行在经济好时加息，不宜解读为因果。</p>
+<div class="center"><div class="wide"><table class="tabularx"><thead><tr><th>模块</th><th class=r>反应</th><th class=r>比较的点</th><th class=r>在 90% 区间内</th><th class=r>比例</th></tr></thead><tbody><tr><td>核心：利率 → 产出、CPI</td><td class=r>2</td><td class=r>24</td><td class=r>19</td><td class=r>79%</td></tr><tr><td>投资、房地产、财政</td><td class=r>14</td><td class=r>126</td><td class=r>82</td><td class=r>65%</td></tr><tr><td>货币、信贷、资本市场</td><td class=r>22</td><td class=r>198</td><td class=r>137</td><td class=r>69%</td></tr><tr><td>居民、工资、物价</td><td class=r>16</td><td class=r>144</td><td class=r>111</td><td class=r>77%</td></tr><tr><td>对外、世界经济</td><td class=r>20</td><td class=r>180</td><td class=r>127</td><td class=r>71%</td></tr></tbody></table></div></div>
+<p>后四行合计 648 个点，457 个在区间内，占 71%。如果模型完全正确，比例应当在九成左右，所以模型的动态还不够准。主要差距有：</p>
+<ul><li>新房销售冲击的影响消退太慢。数据里房价和开发投资约两年回到原位。</li><li>土地收入增加后，政府性基金支出头一年的反应偏弱。</li><li>利率上升后，M1 和企业中长期贷款在数据里降得更多，模型里贷款对利率的反应偏弱。</li><li>股价上涨后，数据里 GDP 和企业投资走强，模型几乎不动。股价也可能只是提前反映了经济好转。</li><li>人民币升值后，数据里 PPI 和投资价格头两个季度降得更多。</li><li>海外产出上升后，数据里出口先大涨、一年多后回落，模型的反应较小、消退较慢。</li><li>美元升值后，数据里大宗商品的跌幅更大。</li></ul>
+<p>这组对照不是独立检验。房价的误差修正、销售对涨价的反应、企业投资的先验、出口价格的汇率系数等少数设定，是看过结果后调整的。关税没有做对照，因为历次加税都提前公布、持续有效或很快部分撤回，不能当作一个季度的意外变动。</p>
+<h2 id="s2"><span class="no">14.2</span> 方程拟合</h2>
+<p>119 个估计方程中，56 个的 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>R</mi><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">R^2</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.8141em;"></span><span class="mord"><span class="mord mathnormal" style="margin-right:0.0077em;">R</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.8141em;"><span style="top:-3.063em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight">2</span></span></span></span></span></span></span></span></span></span></span> 高于 0.5，17 个低于零。低于零的方程里，13 个只有年度数或零散公布值，观测不超过二十个，例如“基建投资目标”、“基建投资：交通、仓储、邮政”、“基建投资：水利、环境、公共设施”。它们实际上由先验决定。逐条结果见附录 <a href="app-b.html">B</a>。差分形式的方程 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>R</mi><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">R^2</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.8141em;"></span><span class="mord"><span class="mord mathnormal" style="margin-right:0.0077em;">R</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.8141em;"><span style="top:-3.063em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight">2</span></span></span></span></span></span></span></span></span></span></span> 天然较低，不能与水平形式的方程直接比较。</p>
+<h2 id="s3"><span class="no">14.3</span> 内部一致性</h2>
+<p>测试程序对全部 75 种冲击逐季核对以下恒等关系：</p>
+<ul><li>支出法各项、分行业增加值都加总到 GDP；</li><li>出口按去向、进口按类别、消费按三类、收入按四类加总；</li><li>四本账的赤字与各类债务的变动对应；</li><li>社会融资规模的增量与存量对应，居民借款与杠杆率对应；</li><li>居民、企业、政府的净借贷之和等于经常账户差额；</li><li>国际收支各项之和等于外汇储备变动。</li></ul>
+<p>另有测试核对：全部模块关闭时与核心模型一致；每个阶段的模块关闭时与前一阶段一致；网页的求解结果与 Python 一致；本文档的公式与求解的方程一致。解的存在和唯一见第 7 章。</p>
+<nav class="turn"><a href="ch13.html"><small>上一页</small>第 13 章 模型性质</a><a href="ch15.html"><small>下一页</small>第 15 章 局限</a></nav>
+</main>
+</div>
+</body>
+</html>

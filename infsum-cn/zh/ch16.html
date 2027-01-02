@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>使用 · INFSUM/CN 模型文档</title>
+<meta name="description" content="中国宏观经济季度模型的方程、估计、数据与性质">
+<link rel="canonical" href="https://wenddymacro.github.io/Wenddy-XU/infsum-cn/zh/ch16.html">
+<link rel="alternate" hreflang="en" href="https://wenddymacro.github.io/Wenddy-XU/infsum-cn/en/ch16.html">
+<link rel="stylesheet" href="../assets/math/katex.min.css">
+<link rel="stylesheet" href="../assets/style.css">
+<script>try{const t=localStorage.getItem("infsum-theme");if(t)document.documentElement.dataset.theme=t}catch{}</script>
+<script src="../assets/find-zh.js" defer></script>
+<script src="../assets/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到正文</a>
+<header>
+<button type="button" id="menu" aria-expanded="false" aria-controls="side">目录</button>
+<a class="brand" href="index.html">INFSUM/CN 模型文档</a>
+<form role="search"><input type="search" id="q" placeholder="搜索变量、方程或章节" aria-label="搜索变量、方程或章节" autocomplete="off" data-none="没有找到"><ul id="hits" hidden></ul></form>
+<a id="other" href="../en/ch16.html" hreflang="en" lang="en">English</a>
+<button type="button" id="theme" aria-label="切换深浅色" title="切换深浅色">◐</button>
+</header>
+<div class="shell">
+<nav id="side" aria-label="目录"><ol><li><a href="ch01.html"><span class="no">1</span><span>概述</span></a></li><li><a href="ch02.html"><span class="no">2</span><span>模型结构与记号</span></a></li><li><a href="ch03.html"><span class="no">3</span><span>调整成本与预期</span></a></li><li><a href="ch04.html"><span class="no">4</span><span>政策设定</span></a></li><li><a href="ch05.html"><span class="no">5</span><span>数据</span></a></li><li><a href="ch06.html"><span class="no">6</span><span>估计</span></a></li><li><a href="ch07.html"><span class="no">7</span><span>求解</span></a></li><li><a href="ch08.html"><span class="no">8</span><span>核心模型</span></a></li><li><a href="ch09.html"><span class="no">9</span><span>投资、房地产与地方财政</span></a></li><li><a href="ch10.html"><span class="no">10</span><span>货币、信贷与资本市场</span></a></li><li><a href="ch11.html"><span class="no">11</span><span>居民、就业与物价</span></a></li><li><a href="ch12.html"><span class="no">12</span><span>供给、对外与预期</span></a></li><li><a href="ch13.html"><span class="no">13</span><span>模型性质</span></a></li><li><a href="ch14.html"><span class="no">14</span><span>检验</span></a></li><li><a href="ch15.html"><span class="no">15</span><span>局限</span></a></li><li><a href="ch16.html" aria-current=page><span class="no">16</span><span>使用</span></a><ul><li><a href="#s1"><span class="no">16.1</span><span>网页</span></a></li><li><a href="#s2"><span class="no">16.2</span><span>在 Python 里运行一个情景</span></a></li><li><a href="#s3"><span class="no">16.3</span><span>修改方程后更新文档</span></a></li></ul></li><li><a href="ch17.html"><span class="no">17</span><span>复现</span></a></li><li><a href="app-a.html"><span class="no">A</span><span>校准值</span></a></li><li><a href="app-b.html"><span class="no">B</span><span>估计结果一览</span></a></li><li><a href="app-c.html"><span class="no">C</span><span>冲击</span></a></li><li><a href="app-d.html"><span class="no">D</span><span>数据序列</span></a></li><li><a href="app-e.html"><span class="no">E</span><span>变量索引</span></a></li><li><a href="references.html"><span class="no"></span><span>参考文献</span></a></li></ol></nav>
+<main id="main">
+<h1><span class=no>第 16 章</span> 使用</h1>
+<h2 id="s1"><span class="no">16.1</span> 网页</h2>
+<p>网页“中国宏观经济模拟器”使用同一组方程，在浏览器里求解。网页暂未公开，公开的复现文件里也没有它的程序。可以选择冲击、幅度和持续时间，叠加多个冲击，切换利率规则、预期、财政闭合和模块开关，并把两个情景放在一起比较。结果可以按图、结论或数据表查看，也可以复制为 CSV。</p>
+<p>网页的横轴标为年份，假设冲击发生在 2027 年一季度。系数不随年份变化，换一个起始年份只改变标签。</p>
+<h2 id="s2"><span class="no">16.2</span> 在 Python 里运行一个情景</h2>
+<pre><code>import numpy as np
+from frbcn.model import BLOCKS, build
+from frbcn.solve import Model
+
+spec = build()
+m = Model(spec, rule=&quot;est&quot;, expect=&quot;var&quot;, fiscal=&quot;fixed&quot;, on=tuple(BLOCKS))
+
+# 政策利率压低 1 个百分点，维持四个季度
+r = m.run(pegs={&quot;i&quot;: np.full(4, -1.0)})
+print(r[&quot;y&quot;][:12])          # 实际 GDP，头 12 个季度
+
+# 对美关税永久提高 20 个百分点，只打开对外部门
+m = Model(spec, on=(&quot;ext&quot;,))
+r = m.run({&quot;tar&quot;: np.full(200, 20.0)})</code></pre>
+<p>冲击代码见附录 <a href="app-c.html">C</a>，变量代码见附录 <a href="app-e.html">E</a>。</p>
+<h2 id="s3"><span class="no">16.3</span> 修改方程后更新文档</h2>
+<p>公式和说明在 <code>data/catalog/equations.txt</code>，系数名称在 <code>coefficients.txt</code>，正文在 <code>docs/manual/</code>。模型的方程改变而公式没有跟着改时，生成程序会停下，并列出不一致的变量、滞后期和系数。英文版的文字在 <code>docs/manual/en/</code> 和 <code>data/catalog/english.txt</code>；中文条目没有对应的英文时，程序也会停下。</p>
+<nav class="turn"><a href="ch15.html"><small>上一页</small>第 15 章 局限</a><a href="ch17.html"><small>下一页</small>第 17 章 复现</a></nav>
+</main>
+</div>
+</body>
+</html>

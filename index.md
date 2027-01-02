@@ -135,6 +135,10 @@
       <p class="item-note">简介：写给使用者的上手指南——拿账号、建项目、Work 与 Code 两个工作面、自己安装 R 与 Octave、文件搬进搬出。不需要懂服务器，一个浏览器就够。</p>
     </li>
     <li>
+      <a href="./infsum-cn/zh/index.html">INFSUM/CN：中国宏观经济季度模型</a>（<a href="./infsum-cn/en/index.html">English</a>）
+      <p class="item-note">简介：按中国经济结构搭建的季度模型，52 个核心方程、十五个模块 282 个方程，用来分析政策和外部变化对产出、就业、物价、房地产和地方债务的影响。网页版模型文档逐条列出方程、系数和数据，可以搜索变量，也可下载 PDF（<a href="./infsum-cn/assets/INFSUM-CN.pdf">中文</a>、<a href="./infsum-cn/assets/INFSUM-CN-en.pdf">英文</a>）。复现代码与数据见 <a href="https://github.com/wenddymacro/infsum-cn-replication">GitHub</a>。</p>
+    </li>
+    <li>
       <a href="./workflow/zh.html">人机交互工作流架构</a>（<a href="./workflow/en.html">English</a>）
       <p class="item-note">简介：AI 辅助实证经济学的治理框架——从选题到复现的 9 个阶段中人类判断与 AI 执行的分工，以及 IRP 治理检查点。可点击各阶段卡片展开详情。</p>
     </li>
@@ -155,6 +159,10 @@
     <li>
       <a href="./cometrics/guide/">Co.Metrics User Manual</a>
       <p class="item-note">Summary: A getting-started guide for users — accounts, projects, the Work and Code panels, installing R and Octave yourself, and moving files in and out. No server knowledge needed; a browser is enough.</p>
+    </li>
+    <li>
+      <a href="./infsum-cn/en/index.html">INFSUM/CN: A Quarterly Macroeconomic Model of China</a> (<a href="./infsum-cn/zh/index.html">中文</a>)
+      <p class="item-note">Summary: A quarterly model built around the structure of China's economy, with 52 core equations and 282 equations in fifteen modules, for analysing how policies and external changes affect output, employment, prices, property and local government debt. The web edition of the documentation lists every equation, coefficient and data series and can be searched; PDFs are available in <a href="./infsum-cn/assets/INFSUM-CN-en.pdf">English</a> and <a href="./infsum-cn/assets/INFSUM-CN.pdf">Chinese</a>. Replication code and data are on <a href="https://github.com/wenddymacro/infsum-cn-replication">GitHub</a>.</p>
     </li>
     <li>
       <a href="./workflow/en.html">Human–AI Workflow Architecture</a> (<a href="./workflow/zh.html">中文</a>)

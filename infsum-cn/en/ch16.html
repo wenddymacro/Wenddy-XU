@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Use · INFSUM/CN Model Documentation</title>
+<meta name="description" content="Equations, estimation, data and properties of a quarterly macroeconomic model of China">
+<link rel="canonical" href="https://wenddymacro.github.io/Wenddy-XU/infsum-cn/en/ch16.html">
+<link rel="alternate" hreflang="zh-CN" href="https://wenddymacro.github.io/Wenddy-XU/infsum-cn/zh/ch16.html">
+<link rel="stylesheet" href="../assets/math/katex.min.css">
+<link rel="stylesheet" href="../assets/style.css">
+<script>try{const t=localStorage.getItem("infsum-theme");if(t)document.documentElement.dataset.theme=t}catch{}</script>
+<script src="../assets/find-en.js" defer></script>
+<script src="../assets/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header>
+<button type="button" id="menu" aria-expanded="false" aria-controls="side">Contents</button>
+<a class="brand" href="index.html">INFSUM/CN Model Documentation</a>
+<form role="search"><input type="search" id="q" placeholder="Search variables, equations or sections" aria-label="Search variables, equations or sections" autocomplete="off" data-none="Nothing found"><ul id="hits" hidden></ul></form>
+<a id="other" href="../zh/ch16.html" hreflang="zh-CN" lang="zh-CN">中文</a>
+<button type="button" id="theme" aria-label="Light or dark" title="Light or dark">◐</button>
+</header>
+<div class="shell">
+<nav id="side" aria-label="Contents"><ol><li><a href="ch01.html"><span class="no">1</span><span>Overview</span></a></li><li><a href="ch02.html"><span class="no">2</span><span>Structure and notation</span></a></li><li><a href="ch03.html"><span class="no">3</span><span>Adjustment costs and expectations</span></a></li><li><a href="ch04.html"><span class="no">4</span><span>Policy settings</span></a></li><li><a href="ch05.html"><span class="no">5</span><span>Data</span></a></li><li><a href="ch06.html"><span class="no">6</span><span>Estimation</span></a></li><li><a href="ch07.html"><span class="no">7</span><span>Solution</span></a></li><li><a href="ch08.html"><span class="no">8</span><span>The core model</span></a></li><li><a href="ch09.html"><span class="no">9</span><span>Investment, property and local public finance</span></a></li><li><a href="ch10.html"><span class="no">10</span><span>Money, credit and capital markets</span></a></li><li><a href="ch11.html"><span class="no">11</span><span>Households, employment and prices</span></a></li><li><a href="ch12.html"><span class="no">12</span><span>Supply, the external sector and expectations</span></a></li><li><a href="ch13.html"><span class="no">13</span><span>Properties of the model</span></a></li><li><a href="ch14.html"><span class="no">14</span><span>Checks</span></a></li><li><a href="ch15.html"><span class="no">15</span><span>Limitations</span></a></li><li><a href="ch16.html" aria-current=page><span class="no">16</span><span>Use</span></a><ul><li><a href="#s1"><span class="no">16.1</span><span>The web page</span></a></li><li><a href="#s2"><span class="no">16.2</span><span>Running a scenario in Python</span></a></li><li><a href="#s3"><span class="no">16.3</span><span>Updating the document after changing an equation</span></a></li></ul></li><li><a href="ch17.html"><span class="no">17</span><span>Replication</span></a></li><li><a href="app-a.html"><span class="no">A</span><span>Calibrated values</span></a></li><li><a href="app-b.html"><span class="no">B</span><span>Summary of estimation results</span></a></li><li><a href="app-c.html"><span class="no">C</span><span>Shocks</span></a></li><li><a href="app-d.html"><span class="no">D</span><span>Data series</span></a></li><li><a href="app-e.html"><span class="no">E</span><span>Index of variables</span></a></li><li><a href="references.html"><span class="no"></span><span>References</span></a></li></ol></nav>
+<main id="main">
+<h1><span class=no>Chapter 16</span> Use</h1>
+<h2 id="s1"><span class="no">16.1</span> The web page</h2>
+<p>The China Macroeconomic Simulator uses the same equations and solves them in the browser. The page is not yet public, and its programs are not in the public replication files. Its interface is in Chinese. You can choose the shock, its size and duration, combine several shocks, switch interest rate rules, expectations, fiscal closure and modules, and compare two scenarios side by side. Results can be viewed as charts, conclusions or data tables and copied as CSV.</p>
+<p>The horizontal axis of the page shows years and assumes that the shock occurs in 2027Q1. Coefficients do not change over time, so a different starting year changes only the labels.</p>
+<h2 id="s2"><span class="no">16.2</span> Running a scenario in Python</h2>
+<pre><code>import numpy as np
+from frbcn.model import BLOCKS, build
+from frbcn.solve import Model
+
+spec = build()
+m = Model(spec, rule=&quot;est&quot;, expect=&quot;var&quot;, fiscal=&quot;fixed&quot;, on=tuple(BLOCKS))
+
+# hold the policy rate 1 percentage point lower for four quarters
+r = m.run(pegs={&quot;i&quot;: np.full(4, -1.0)})
+print(r[&quot;y&quot;][:12])          # real GDP, first 12 quarters
+
+# raise US tariffs permanently by 20 points, with only the external module on
+m = Model(spec, on=(&quot;ext&quot;,))
+r = m.run({&quot;tar&quot;: np.full(200, 20.0)})</code></pre>
+<p>Shock codes are in Appendix <a href="app-c.html">C</a> and variable codes in Appendix <a href="app-e.html">E</a>.</p>
+<h2 id="s3"><span class="no">16.3</span> Updating the document after changing an equation</h2>
+<p>Formulas and notes are in <code>data/catalog/equations.txt</code>, the meanings of coefficients in <code>coefficients.txt</code>, and the text in <code>docs/manual/</code>. If an equation of the model changes and its formula does not, the program stops and lists the variables, lags and coefficients that disagree. The English text is in <code>docs/manual/en/</code> and <code>data/catalog/english.txt</code>; the program also stops when a Chinese entry has no English counterpart.</p>
+<nav class="turn"><a href="ch15.html"><small>Previous</small>Chapter 15 Limitations</a><a href="ch17.html"><small>Next</small>Chapter 17 Replication</a></nav>
+</main>
+</div>
+</body>
+</html>
