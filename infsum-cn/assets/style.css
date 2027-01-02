@@ -14,9 +14,9 @@ code, pre { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospac
 .skip:focus { left: 1rem; top: .5rem; z-index: 9; background: var(--bg); padding: .5rem; }
 
 header { position: sticky; top: 0; z-index: 5; height: var(--head); display: flex; align-items: center; gap: .9rem; padding: 0 1.2rem; background: var(--bg); border-bottom: 1px solid var(--line); }
-header button, #other { flex: none; white-space: nowrap; }
+header button, #other, #home { flex: none; white-space: nowrap; }
 header button { font: inherit; color: inherit; background: none; border: 1px solid var(--line); border-radius: 6px; padding: .2rem .6rem; cursor: pointer; }
-#menu { display: none; }
+#menu, #home .short { display: none; }
 .brand { font-weight: 650; color: var(--ink); white-space: nowrap; }
 header form { position: relative; margin-left: auto; flex: 0 1 21rem; min-width: 0; }
 #q { width: 100%; font: inherit; font-size: .92rem; color: inherit; background: var(--wash); border: 1px solid var(--line); border-radius: 6px; padding: .3rem .7rem; }
@@ -96,12 +96,13 @@ figcaption { font-size: .9rem; color: var(--soft); margin-top: .5rem; }
 @media (max-width: 62rem) {
   .shell { display: block; }
   #menu { display: block; }
-  #side { display: none; position: fixed; inset: var(--head) 0 0; height: auto; z-index: 4; background: var(--bg); border: 0; }
+  #side { display: none; position: fixed; inset: var(--head) 0 0; align-self: stretch; height: auto; z-index: 4; background: var(--bg); border: 0; }
   #side.open { display: block; }
 }
 @media (max-width: 40rem) {
   header { gap: .5rem; padding: 0 .8rem; }
-  .brand { display: none; }
+  .brand, #home .full { display: none; }
+  #home .short { display: inline; }
   #hits { position: fixed; top: var(--head); left: .6rem; right: .6rem; width: auto; max-width: none; }
   main { padding: 1.4rem 1rem 3rem; }
   h1 { font-size: 1.55rem; }
