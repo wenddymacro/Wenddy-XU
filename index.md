@@ -135,6 +135,10 @@
       <p class="item-note">简介：写给使用者的上手指南——拿账号、建项目、Work 与 Code 两个工作面、自己安装 R 与 Octave、文件搬进搬出。不需要懂服务器，一个浏览器就够。</p>
     </li>
     <li>
+      <a href="https://www.infsum.com/zh/products/china-macro">中国宏观经济模拟器</a>
+      <p class="item-note">INFSUM/CN 模型的网页版，浏览器打开即可使用，不需要账号：<a href="https://www.infsum.com/zh/products/china-macro">https://www.infsum.com/zh/products/china-macro</a>。从 75 种冲击里选一种，设定幅度和持续时间，就能看到产出、就业、物价、房价和地方债务等指标偏离基线多少。结果不是预测。</p>
+    </li>
+    <li>
       <a href="./infsum-cn/zh/index.html">INFSUM/CN：中国宏观经济季度模型</a>（<a href="./infsum-cn/en/index.html">English</a>）
       <p class="item-note">简介：按中国经济结构搭建的季度模型，52 个核心方程、十五个模块 282 个方程，用来分析政策和外部变化对产出、就业、物价、房地产和地方债务的影响。网页版模型文档逐条列出方程、系数和数据，可以搜索变量，也可下载 PDF（<a href="./infsum-cn/assets/INFSUM-CN.pdf">中文</a>、<a href="./infsum-cn/assets/INFSUM-CN-en.pdf">英文</a>）。复现代码与数据见 <a href="https://github.com/wenddymacro/infsum-cn-replication">GitHub</a>。</p>
     </li>
@@ -159,6 +163,10 @@
     <li>
       <a href="./cometrics/guide/">Co.Metrics User Manual</a>
       <p class="item-note">Summary: A getting-started guide for users — accounts, projects, the Work and Code panels, installing R and Octave yourself, and moving files in and out. No server knowledge needed; a browser is enough.</p>
+    </li>
+    <li>
+      <a href="https://www.infsum.com/en/products/china-macro">China Macro Simulator</a>
+      <p class="item-note">The web version of the INFSUM/CN model, available in the browser without an account at <a href="https://www.infsum.com/en/products/china-macro">https://www.infsum.com/en/products/china-macro</a>. Choose one of 75 shocks, set its size and duration, and see how far output, employment, prices, house prices, local government debt and other variables move from the baseline. The results are not forecasts. The simulator's interface is in Chinese.</p>
     </li>
     <li>
       <a href="./infsum-cn/en/index.html">INFSUM/CN: A Quarterly Macroeconomic Model of China</a> (<a href="./infsum-cn/zh/index.html">中文</a>)
