@@ -214,6 +214,10 @@
   <h3>专著</h3>
   <ul class="item-list">
     <li>
+      <a href="https://wenddymacro.github.io/A_first_course_dsge/zh/index.html">动态随机一般均衡模型第一课：从消费-储蓄到中等规模新凯恩斯模型</a>（<a href="https://wenddymacro.github.io/A_first_course_dsge/en/index.html">English</a>）
+      <p class="item-note">简介：从家庭的消费与储蓄讲起，逐步推导到实际经济周期模型，再到带价格粘性与工资粘性的中等规模新凯恩斯模型，每个模型都给出最优条件、稳态与完整的均衡系统。网页版可切换中英文，书中的 Dynare 代码能在<a href="https://wenddymacro.github.io/A_first_course_dsge/zh/lab.html">浏览器里直接运行</a>。中英文版 PDF 见 <a href="https://github.com/wenddymacro/A_first_course_dsge">GitHub</a>，复现代码与数据见 <a href="https://github.com/wenddymacro/A_first_course_dsge/tree/main/replication">replication</a>。</p>
+    </li>
+    <li>
       <a href="./from-rbc-to-hank/zh/index.html">从 RBC 到 HANK：用搭积木的方法学习动态随机一般均衡模型</a>（<a href="./from-rbc-to-hank/en/index.html">English</a>）
       <p class="item-note">简介：从实际经济周期模型出发，每章加一块积木，直到两资产的异质性家庭模型。网页版可切换中英文，书中的 Dynare 代码能在浏览器里直接运行。英文版 PDF 见 <a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7880598">SSRN</a>，代码与数据见 <a href="https://github.com/wenddymacro/from_rbc_to_hank">GitHub</a>。</p>
     </li>
@@ -244,6 +248,10 @@
   <h2>Book</h2>
   <h3>Monographs</h3>
   <ul class="item-list">
+    <li>
+      <a href="https://wenddymacro.github.io/A_first_course_dsge/en/index.html">A First Course of DSGE Models: From Consumption and Saving to a Medium-Scale New Keynesian Model</a> (<a href="https://wenddymacro.github.io/A_first_course_dsge/zh/index.html">中文</a>)
+      <p class="item-note">Summary: Starts from household consumption and saving, builds up to the real business cycle model, and then to a medium-scale New Keynesian model with sticky prices and wages. Every model comes with its optimality conditions, steady state and full equilibrium system. The web edition comes in English and Chinese, and its Dynare code <a href="https://wenddymacro.github.io/A_first_course_dsge/en/lab.html">runs in the browser</a>. The PDFs in both languages are on <a href="https://github.com/wenddymacro/A_first_course_dsge">GitHub</a>; replication code and data are in <a href="https://github.com/wenddymacro/A_first_course_dsge/tree/main/replication">replication</a>.</p>
+    </li>
     <li>
       <a href="./from-rbc-to-hank/en/index.html">From RBC to HANK: Building Dynamic Stochastic General Equilibrium Models Block by Block</a> (<a href="./from-rbc-to-hank/zh/index.html">中文</a>)
       <p class="item-note">Summary: Starts from the real business cycle model and adds one block per chapter, ending with a heterogeneous-household model with two assets. The web edition comes in English and Chinese, and its Dynare code runs in the browser. The English PDF is on <a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7880598">SSRN</a>; code and data are on <a href="https://github.com/wenddymacro/from_rbc_to_hank">GitHub</a>.</p>
